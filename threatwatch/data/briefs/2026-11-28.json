@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 1,
+  "edition": "2026-11-28",
+  "publishedAt": "2026-11-28T18:31:35Z",
+  "window": {
+    "start": "2026-11-27T19:41:32Z",
+    "end": "2026-11-28T18:31:35Z",
+    "note": "KEV additions not present in the previous edition’s catalog snapshot."
+  },
+  "executive": {
+    "summary": "CISA published no new Known Exploited Vulnerabilities since the previous edition. That does not mean no new threats emerged — KEV is one confirmed-exploitation source, and campaigns or zero-days outside it are not covered by today’s automated feeds.",
+    "summarySource": "generated",
+    "counts": {
+      "kevAdded": 0,
+      "kevRansomware": 0,
+      "emergency": 0,
+      "urgent": 0,
+      "criticalHigh": 0,
+      "materialChanges": 4,
+      "kevTotal": 1808
+    },
+    "developments": [
+      "CVE-2026-133968: EPSS rose from 0.27 to 0.63 (score date 2026-11-28).",
+      "CVE-2026-104286: EPSS rose from 0.01 to 0.16 (score date 2026-11-28)."
+    ]
+  },
+  "kevLatest": {
+    "date": "2026-11-27",
+    "dueDate": "2026-11-30",
+    "catalogVersion": "2026.11.27",
+    "released": "2026-11-27T18:03:12.5733Z",
+    "items": [
+      {
+        "cve": "CVE-2026-120705",
+        "vendor": "OSGeo",
+        "product": "GeoServer"
+      },
+      {
+        "cve": "CVE-2026-129243",
+        "vendor": "OSGeo",
+        "product": "GeoServer"
+      },
+      {
+        "cve": "CVE-2026-136716",
+        "vendor": "Drupal",
+        "product": "Core"
+      }
+    ]
+  },
+  "actions": [],
+  "cves": [],
+  "overflow": 0,
+  "campaigns": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "industries": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "actors": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "remediation": {
+    "groups": {
+      "emergency": [],
+      "urgent": [],
+      "routine": [],
+      "monitor": []
+    },
+    "guidance": {
+      "emergency": "Mitigate exposed instances within 24–72 hours (guidance, not policy).",
+      "urgent": "Remediate within the CISA due date or your next emergency change window.",
+      "routine": "Remediate in the normal patch cycle; prerequisites limit exposure.",
+      "monitor": "Track for exploitation or scope changes."
+    }
+  },
+  "changes": [
+    {
+      "cve": "CVE-2026-133968",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.27 to 0.63 (score date 2026-11-28)."
+    },
+    {
+      "cve": "CVE-2026-104286",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.01 to 0.16 (score date 2026-11-28)."
+    },
+    {
+      "cve": "CVE-2026-90817",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.19 to 0.38 (score date 2026-11-28)."
+    },
+    {
+      "cve": "CVE-2026-72898",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.19 to 0.98 (score date 2026-11-28)."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CISA Known Exploited Vulnerabilities",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "version": "2026.11.27",
+      "released": "2026-11-27T18:03:12.5733Z",
+      "fetchedAt": "2026-11-28T18:31:35Z",
+      "status": "ok"
+    },
+    {
+      "name": "FIRST EPSS",
+      "url": "https://www.first.org/epss/",
+      "fetchedAt": "2026-11-28T18:31:35Z",
+      "status": "ok",
+      "note": "Probability estimate; not evidence of exploitation."
+    },
+    {
+      "name": "NVD CVE API 2.0",
+      "url": "https://nvd.nist.gov/",
+      "fetchedAt": "2026-11-28T18:31:35Z",
+      "status": "no data",
+      "note": "Enrichment can lag publication by days."
+    }
+  ],
+  "coverage": {
+    "covered": [
+      "CISA KEV additions",
+      "FIRST EPSS",
+      "NVD CVSS and references"
+    ],
+    "notCovered": [
+      "Campaign, threat actor and industry analysis (requires reviewed editorial input)",
+      "Zero-days not yet in CISA KEV",
+      "Vendor-specific fixed-version validation"
+    ],
+    "unknownFields": [],
+    "editorial": {
+      "present": false,
+      "reviewedBy": null,
+      "reviewedAt": null
+    }
+  },
+  "report": {
+    "version": 1,
+    "title": [
+      "DAILY ENTERPRISE CYBERSECURITY",
+      "THREAT INTELLIGENCE BRIEF"
+    ],
+    "dateLabel": "Saturday, November 28, 2026",
+    "window": "Reporting window: November 27-28, 2026",
+    "prepared": "Automated edition, issued 7:00 AM ET",
+    "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
+    "sections": [
+      {
+        "id": "summary",
+        "num": 1,
+        "title": "Executive Intelligence Summary",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The leading newly prioritized issue is **CVE-2026-138005 (TRENDnet TEW-751DR)**, a critical command injection flaw. Malicious exploitation was not confirmed by tracked sources. No fixed release is mapped in NVD data yet. **CVE-2026-137721 (Platform)** is another important newly highlighted issue; malicious exploitation was not confirmed."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Metric",
+              "Assessment"
+            ],
+            "rows": [
+              [
+                "Newly prioritized CVEs",
+                "3: TRENDnet TEW-751DR, Platform and Platform"
+              ],
+              [
+                "Latest KEV baseline",
+                "1,808 (catalog version 2026.11.27, released 2026-11-27)"
+              ],
+              [
+                "New KEV additions",
+                "None verified in reporting window"
+              ],
+              [
+                "Emergency candidates",
+                "None newly highlighted"
+              ],
+              [
+                "Complete worldwide High/Critical count",
+                "Not established; 173 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**Top five actions:** (1) Apply the vendor fix for TRENDnet TEW-751DR (CVE-2026-138005); (2) apply the vendor fix for Platform (CVE-2026-137721); (3) apply the vendor fix for Platform (CVE-2026-137723); (4) close previously reported Project MONAI MONAI Label, Vates Xen Orchestra, N-able MailAssure and Idunno AntiCsrf KEV exposure; (5) examine TRENDnet TEW-751DR hosts for unexpected child processes and outbound connections."
+          }
+        ]
+      },
+      {
+        "id": "critical",
+        "num": 2,
+        "title": "Critical Vulnerability Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**CVE-2026-138005 - TRENDnet TEW-751DR command injection (CVSS 9.3).** A vulnerability was detected in TRENDnet TEW-751DR 1.03B01. Affected by this vulnerability is the function gena.php::GENA_notify_init of the file htdocs/upnpinc/gena.php of the component UPnP Event Handler. Performing a manipulation of the argument uri results in os command injection. It is possible to initiate the attack remotely. The exploit is now public and may be used. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "3.3% probability / 89th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Not listed in latest verified baseline"
+              ],
+              [
+                "Exploitation",
+                "No malicious exploitation confirmed by tracked sources"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-137721 - Platform OS command injection (CVSS 10).** A vulnerability in the Platform component of Mitel OpenScape 4000 and OpenScape 4000 Manager could allow an attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 3.2% probability / 89th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. No public exploit or proof-of-concept identified in tracked sources. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-137723 - Platform OS command injection (CVSS 9.6).** A vulnerability in the Platform component of Mitel OpenScape 4000 and OpenScape 4000 Manager could allow an attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: adjacent-network; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 2.6% probability / 86th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. No public exploit or proof-of-concept identified in tracked sources. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; monitor for exploitation."
+          }
+        ]
+      },
+      {
+        "id": "exploitation",
+        "num": 3,
+        "title": "Active Exploitation and Threat Campaigns",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "No new zero-day or in-the-wild exploitation reports beyond CISA KEV were identified for newly prioritized CVEs in tracked sources (Google Project Zero, ENISA EUVD, VulnCheck KEV). No reliable campaign-specific IP addresses, hashes or domains were identified."
+          },
+          {
+            "type": "p",
+            "text": "No new CISA KEV additions were verified in the reporting window. The latest additions remain the 3 entries added November 27, 2026: OSGeo GeoServer, OSGeo GeoServer and Drupal Core. The federal remediation deadline for those entries is **November 30, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+          },
+          {
+            "type": "p",
+            "text": "**Defensive hunting:** for TRENDnet TEW-751DR (CVE-2026-138005), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Platform (CVE-2026-137721), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Platform (CVE-2026-137723), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host."
+          }
+        ]
+      },
+      {
+        "id": "industry",
+        "num": 4,
+        "title": "Industry and Market Threat Landscape",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Industry / market",
+              "Observed activity vs. possible exposure"
+            ],
+            "rows": [
+              [
+                "Healthcare / medical imaging",
+                "Possible Platform and TRENDnet TEW-751DR exposure; targeting unknown"
+              ],
+              [
+                "Education / research",
+                "Possible Platform and TRENDnet TEW-751DR exposure; targeting unknown"
+              ],
+              [
+                "Technology / software",
+                "Potential Platform and TRENDnet TEW-751DR dependency exposure"
+              ],
+              [
+                "Government / defense",
+                "Possible Platform and TRENDnet TEW-751DR exposure; no new sector-specific targeting confirmed"
+              ],
+              [
+                "Financial services",
+                "Possible Platform and TRENDnet TEW-751DR exposure; targeting unknown"
+              ],
+              [
+                "Manufacturing / energy / utilities",
+                "Possible Platform and TRENDnet TEW-751DR exposure; targeting unknown"
+              ],
+              [
+                "Retail / transportation",
+                "Possible Platform and TRENDnet TEW-751DR exposure; targeting unknown"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Geography and organization-size targeting were not reliably established. Product use indicates possible exposure, not observed attacker selection."
+          }
+        ]
+      },
+      {
+        "id": "actors",
+        "num": 5,
+        "title": "Threat Actor Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Actor / cluster",
+              "Attribution and activity"
+            ],
+            "rows": [
+              [
+                "TRENDnet TEW-751DR operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "Platform operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "Platform operators",
+                "No confirmed malicious exploitation or attribution."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed TRENDnet TEW-751DR, Platform and Platform services. These mappings support defensive detection and do not establish actor attribution."
+          }
+        ]
+      },
+      {
+        "id": "remediation",
+        "num": 6,
+        "title": "Enterprise Risk and Remediation Decisions",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Priority",
+              "Scenario",
+              "Suggested window"
+            ],
+            "rows": [
+              [
+                "Emergency",
+                "Unremediated confirmed-exploited Danfoss AK-SM 800A Series, Drupal Core, Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router, Idunno AntiCsrf or Mitel MiCollab exposure",
+                "Immediate containment and applicable forensic triage"
+              ],
+              [
+                "Urgent",
+                "Vulnerable TRENDnet TEW-751DR (CVE-2026-138005)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Platform (CVE-2026-137721)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Routine",
+                "Affected but effectively restricted software",
+                "Controlled maintenance window"
+              ],
+              [
+                "Monitor",
+                "Verified fixed or nonaffected software",
+                "Watch for material new evidence"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Response windows are recommendations, not mandatory policy. No organization-specific exposure, compromise, asset criticality or patch status was established."
+          }
+        ]
+      },
+      {
+        "id": "changes",
+        "num": 7,
+        "title": "Significant Changes to Previously Reported Issues",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Issue",
+              "Material development"
+            ],
+            "rows": [
+              [
+                "Drupal Core CVE-2026-136716",
+                "Fixed-version or patch reference added"
+              ],
+              [
+                "OSGeo GeoServer CVE-2026-120705",
+                "No significant new development established since November 27"
+              ],
+              [
+                "OSGeo GeoServer CVE-2026-129243",
+                "No significant new development established since November 27"
+              ],
+              [
+                "VMware Directory Service CVE-2026-123903",
+                "No significant new development established since November 27"
+              ],
+              [
+                "TOTOLINK N350RT CVE-2026-137043",
+                "No significant new development established since November 27"
+              ],
+              [
+                "CVE-2026-133336 CVE-2026-133336",
+                "No significant new development established since November 27"
+              ],
+              [
+                "Camunda CVE-2026-77230",
+                "No significant new development established since November 26"
+              ],
+              [
+                "In Eclipse Ditto CVE-2026-135150",
+                "No significant new development established since November 26"
+              ],
+              [
+                "WP Media WP Rocket CVE-2026-125812",
+                "No significant new development established since November 26"
+              ],
+              [
+                "Engeniustech Esr600 Firmware CVE-2025-34035",
+                "No significant new development established since November 25"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "CVE-2026-138005 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138005"
+      },
+      {
+        "label": "CVE-2026-137721 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137721"
+      },
+      {
+        "label": "CVE-2026-137723 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137723"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "FIRST EPSS",
+        "url": "https://www.first.org/epss/"
+      }
+    ],
+    "footer": "Enterprise Cyber Threat Intelligence | 28 Nov 2026",
+    "reviewedBy": null,
+    "generatedAt": "2026-11-28T18:33:22Z",
+    "prioritized": [
+      "CVE-2026-138005",
+      "CVE-2026-137721",
+      "CVE-2026-137723"
+    ]
+  }
+}
