@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-11-28",
-  "publishedAt": "2026-11-28T18:31:35Z",
+  "edition": "2026-11-29",
+  "publishedAt": "2026-11-29T18:54:57Z",
   "window": {
-    "start": "2026-11-27T19:41:32Z",
-    "end": "2026-11-28T18:31:35Z",
+    "start": "2026-11-28T18:31:35Z",
+    "end": "2026-11-29T18:54:57Z",
     "note": "KEV additions not present in the previous edition’s catalog snapshot."
   },
   "executive": {
@@ -16,13 +16,10 @@
       "emergency": 0,
       "urgent": 0,
       "criticalHigh": 0,
-      "materialChanges": 4,
+      "materialChanges": 0,
       "kevTotal": 1808
     },
-    "developments": [
-      "CVE-2026-133968: EPSS rose from 0.27 to 0.63 (score date 2026-11-28).",
-      "CVE-2026-104286: EPSS rose from 0.01 to 0.16 (score date 2026-11-28)."
-    ]
+    "developments": []
   },
   "kevLatest": {
     "date": "2026-11-27",
@@ -79,48 +76,27 @@
       "monitor": "Track for exploitation or scope changes."
     }
   },
-  "changes": [
-    {
-      "cve": "CVE-2026-133968",
-      "type": "epss_change",
-      "detail": "EPSS rose from 0.27 to 0.63 (score date 2026-11-28)."
-    },
-    {
-      "cve": "CVE-2026-104286",
-      "type": "epss_change",
-      "detail": "EPSS rose from 0.01 to 0.16 (score date 2026-11-28)."
-    },
-    {
-      "cve": "CVE-2026-90817",
-      "type": "epss_change",
-      "detail": "EPSS rose from 0.19 to 0.38 (score date 2026-11-28)."
-    },
-    {
-      "cve": "CVE-2026-72898",
-      "type": "epss_change",
-      "detail": "EPSS rose from 0.19 to 0.98 (score date 2026-11-28)."
-    }
-  ],
+  "changes": [],
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "version": "2026.11.27",
       "released": "2026-11-27T18:03:12.5733Z",
-      "fetchedAt": "2026-11-28T18:31:35Z",
+      "fetchedAt": "2026-11-29T18:54:57Z",
       "status": "ok"
     },
     {
       "name": "FIRST EPSS",
       "url": "https://www.first.org/epss/",
-      "fetchedAt": "2026-11-28T18:31:35Z",
+      "fetchedAt": "2026-11-29T18:54:57Z",
       "status": "ok",
       "note": "Probability estimate; not evidence of exploitation."
     },
     {
       "name": "NVD CVE API 2.0",
       "url": "https://nvd.nist.gov/",
-      "fetchedAt": "2026-11-28T18:31:35Z",
+      "fetchedAt": "2026-11-29T18:54:57Z",
       "status": "no data",
       "note": "Enrichment can lag publication by days."
     }
@@ -149,8 +125,8 @@
       "DAILY ENTERPRISE CYBERSECURITY",
       "THREAT INTELLIGENCE BRIEF"
     ],
-    "dateLabel": "Saturday, November 28, 2026",
-    "window": "Reporting window: November 27-28, 2026",
+    "dateLabel": "Sunday, November 29, 2026",
+    "window": "Reporting window: November 28-29, 2026",
     "prepared": "Automated edition, issued 7:00 AM ET",
     "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
     "sections": [
@@ -162,7 +138,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "The leading newly prioritized issue is **CVE-2026-138005 (TRENDnet TEW-751DR)**, a critical command injection flaw. Malicious exploitation was not confirmed by tracked sources. No fixed release is mapped in NVD data yet. **CVE-2026-137721 (Platform)** is another important newly highlighted issue; malicious exploitation was not confirmed."
+            "text": "The leading newly prioritized issue is **CVE-2026-138165 (D-Link R15)**, a critical command injection flaw. Malicious exploitation was not confirmed by tracked sources. No fixed release is mapped in NVD data yet. **CVE-2026-138090 (Tenda AC10U)** is another important newly highlighted issue; malicious exploitation was not confirmed."
           },
           {
             "type": "table",
@@ -173,7 +149,7 @@
             "rows": [
               [
                 "Newly prioritized CVEs",
-                "3: TRENDnet TEW-751DR, Platform and Platform"
+                "3: D-Link R15, Tenda AC10U and Tenda AC10U"
               ],
               [
                 "Latest KEV baseline",
@@ -189,13 +165,13 @@
               ],
               [
                 "Complete worldwide High/Critical count",
-                "Not established; 173 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+                "Not established; 51 High/Critical CVEs published to NVD in the window (NVD-scored only)"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**Top five actions:** (1) Apply the vendor fix for TRENDnet TEW-751DR (CVE-2026-138005); (2) apply the vendor fix for Platform (CVE-2026-137721); (3) apply the vendor fix for Platform (CVE-2026-137723); (4) close previously reported Project MONAI MONAI Label, Vates Xen Orchestra, N-able MailAssure and Idunno AntiCsrf KEV exposure; (5) examine TRENDnet TEW-751DR hosts for unexpected child processes and outbound connections."
+            "text": "**Top five actions:** (1) Apply the vendor fix for D-Link R15 (CVE-2026-138165); (2) apply the vendor fix for Tenda AC10U (CVE-2026-138090); (3) apply the vendor fix for Tenda AC10U (CVE-2026-138082); (4) close previously reported Project MONAI MONAI Label, Vates Xen Orchestra, N-able MailAssure and Idunno AntiCsrf KEV exposure; (5) examine D-Link R15 hosts for unexpected child processes and outbound connections."
           }
         ]
       },
@@ -207,7 +183,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "**CVE-2026-138005 - TRENDnet TEW-751DR command injection (CVSS 9.3).** A vulnerability was detected in TRENDnet TEW-751DR 1.03B01. Affected by this vulnerability is the function gena.php::GENA_notify_init of the file htdocs/upnpinc/gena.php of the component UPnP Event Handler. Performing a manipulation of the argument uri results in os command injection. It is possible to initiate the attack remotely. The exploit is now public and may be used. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-138165 - D-Link R15 command injection (CVSS 9.3).** A flaw has been found in D-Link R15 up to 1.22. Affected is an unknown function of the file /flupl/nodered of the component Upload Handler. Executing a manipulation of the argument filename can lead to os command injection. The attack may be performed from remote. The exploit has been published and may be used. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "table",
@@ -218,7 +194,7 @@
             "rows": [
               [
                 "EPSS / percentile",
-                "3.3% probability / 89th percentile (FIRST EPSS)"
+                "2.5% probability / 85th percentile (FIRST EPSS)"
               ],
               [
                 "CISA KEV",
@@ -240,19 +216,19 @@
           },
           {
             "type": "p",
-            "text": "**CVE-2026-137721 - Platform OS command injection (CVSS 10).** A vulnerability in the Platform component of Mitel OpenScape 4000 and OpenScape 4000 Manager could allow an attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-138090 - Tenda AC10U command injection (CVSS 9.3).** A vulnerability was determined in Tenda AC10U 15.03.06.48. Affected by this issue is the function ate_ifconfig_set of the file /bin/httpd of the component ATE Service. Executing a manipulation can lead to os command injection. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "p",
-            "text": "EPSS: 3.2% probability / 89th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. No public exploit or proof-of-concept identified in tracked sources. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+            "text": "EPSS: 2.3% probability / 83rd percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. No public exploit or proof-of-concept identified in tracked sources. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
           },
           {
             "type": "p",
-            "text": "**CVE-2026-137723 - Platform OS command injection (CVSS 9.6).** A vulnerability in the Platform component of Mitel OpenScape 4000 and OpenScape 4000 Manager could allow an attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: adjacent-network; no authentication required; no user interaction required."
+            "text": "**CVE-2026-138082 - Tenda AC10U command injection (CVSS 9.3).** A vulnerability has been found in Tenda AC10U 15.03.06.48_multi_TDE01. This vulnerability affects the function ate_ifconfig_set of the file /bin/httpd of the component ATE Service. Such manipulation leads to os command injection. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "p",
-            "text": "EPSS: 2.6% probability / 86th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. No public exploit or proof-of-concept identified in tracked sources. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; monitor for exploitation."
+            "text": "EPSS: 2.2% probability / 83rd percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. No public exploit or proof-of-concept identified in tracked sources. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
           }
         ]
       },
@@ -272,7 +248,7 @@
           },
           {
             "type": "p",
-            "text": "**Defensive hunting:** for TRENDnet TEW-751DR (CVE-2026-138005), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Platform (CVE-2026-137721), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Platform (CVE-2026-137723), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host."
+            "text": "**Defensive hunting:** for D-Link R15 (CVE-2026-138165), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Tenda AC10U (CVE-2026-138090), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Tenda AC10U (CVE-2026-138082), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host."
           }
         ]
       },
@@ -291,31 +267,31 @@
             "rows": [
               [
                 "Healthcare / medical imaging",
-                "Possible Platform and TRENDnet TEW-751DR exposure; targeting unknown"
+                "Possible D-Link R15 and Tenda AC10U exposure; targeting unknown"
               ],
               [
                 "Education / research",
-                "Possible Platform and TRENDnet TEW-751DR exposure; targeting unknown"
+                "Possible D-Link R15 and Tenda AC10U exposure; targeting unknown"
               ],
               [
                 "Technology / software",
-                "Potential Platform and TRENDnet TEW-751DR dependency exposure"
+                "Potential D-Link R15 and Tenda AC10U dependency exposure"
               ],
               [
                 "Government / defense",
-                "Possible Platform and TRENDnet TEW-751DR exposure; no new sector-specific targeting confirmed"
+                "Possible D-Link R15 and Tenda AC10U exposure; no new sector-specific targeting confirmed"
               ],
               [
                 "Financial services",
-                "Possible Platform and TRENDnet TEW-751DR exposure; targeting unknown"
+                "Possible D-Link R15 and Tenda AC10U exposure; targeting unknown"
               ],
               [
                 "Manufacturing / energy / utilities",
-                "Possible Platform and TRENDnet TEW-751DR exposure; targeting unknown"
+                "Possible D-Link R15 and Tenda AC10U exposure; targeting unknown"
               ],
               [
                 "Retail / transportation",
-                "Possible Platform and TRENDnet TEW-751DR exposure; targeting unknown"
+                "Possible D-Link R15 and Tenda AC10U exposure; targeting unknown"
               ]
             ]
           },
@@ -339,22 +315,22 @@
             ],
             "rows": [
               [
-                "TRENDnet TEW-751DR operators",
+                "D-Link R15 operators",
                 "No confirmed malicious exploitation or attribution."
               ],
               [
-                "Platform operators",
+                "Tenda AC10U operators",
                 "No confirmed malicious exploitation or attribution."
               ],
               [
-                "Platform operators",
+                "Tenda AC10U operators",
                 "No confirmed malicious exploitation or attribution."
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed TRENDnet TEW-751DR, Platform and Platform services. These mappings support defensive detection and do not establish actor attribution."
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed D-Link R15, Tenda AC10U and Tenda AC10U services. These mappings support defensive detection and do not establish actor attribution."
           }
         ]
       },
@@ -379,12 +355,17 @@
               ],
               [
                 "Urgent",
-                "Vulnerable TRENDnet TEW-751DR (CVE-2026-138005)",
+                "Vulnerable D-Link R15 (CVE-2026-138165)",
                 "Apply applicable vendor fix in 24-72 hours"
               ],
               [
                 "Urgent",
-                "Vulnerable Platform (CVE-2026-137721)",
+                "Vulnerable Tenda AC10U (CVE-2026-138090)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Tenda AC10U (CVE-2026-138082)",
                 "Apply applicable vendor fix in 24-72 hours"
               ],
               [
@@ -419,8 +400,20 @@
             ],
             "rows": [
               [
+                "TRENDnet TEW-751DR CVE-2026-138005",
+                "No significant new development established since November 28"
+              ],
+              [
+                "Platform CVE-2026-137721",
+                "No significant new development established since November 28"
+              ],
+              [
+                "Platform CVE-2026-137723",
+                "No significant new development established since November 28"
+              ],
+              [
                 "Drupal Core CVE-2026-136716",
-                "Fixed-version or patch reference added"
+                "No significant new development established since November 27"
               ],
               [
                 "OSGeo GeoServer CVE-2026-120705",
@@ -445,18 +438,6 @@
               [
                 "Camunda CVE-2026-77230",
                 "No significant new development established since November 26"
-              ],
-              [
-                "In Eclipse Ditto CVE-2026-135150",
-                "No significant new development established since November 26"
-              ],
-              [
-                "WP Media WP Rocket CVE-2026-125812",
-                "No significant new development established since November 26"
-              ],
-              [
-                "Engeniustech Esr600 Firmware CVE-2025-34035",
-                "No significant new development established since November 25"
               ]
             ]
           }
@@ -465,16 +446,16 @@
     ],
     "references": [
       {
-        "label": "CVE-2026-138005 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138005"
+        "label": "CVE-2026-138165 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138165"
       },
       {
-        "label": "CVE-2026-137721 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137721"
+        "label": "CVE-2026-138090 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138090"
       },
       {
-        "label": "CVE-2026-137723 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137723"
+        "label": "CVE-2026-138082 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138082"
       },
       {
         "label": "CISA KEV catalog",
@@ -485,13 +466,13 @@
         "url": "https://www.first.org/epss/"
       }
     ],
-    "footer": "Enterprise Cyber Threat Intelligence | 28 Nov 2026",
+    "footer": "Enterprise Cyber Threat Intelligence | 29 Nov 2026",
     "reviewedBy": null,
-    "generatedAt": "2026-11-28T18:33:22Z",
+    "generatedAt": "2026-11-29T18:56:58Z",
     "prioritized": [
-      "CVE-2026-138005",
-      "CVE-2026-137721",
-      "CVE-2026-137723"
+      "CVE-2026-138165",
+      "CVE-2026-138090",
+      "CVE-2026-138082"
     ]
   }
 }
