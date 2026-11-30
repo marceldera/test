@@ -1,8 +1,8 @@
 {
   "repo": "projectdiscovery/nuclei-templates",
-  "commit": "18266de",
-  "indexedAt": "2026-11-29T18:54:59Z",
-  "count": 4887,
+  "commit": "11bd5c8",
+  "indexedAt": "2026-11-30T23:46:07Z",
+  "count": 4913,
   "templates": {
     "CVE-2014-0160": [
       {
@@ -17554,6 +17554,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2019-5513": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2019-5513",
+        "name": "VMware Horizon Connection Server - Information Disclosure",
+        "path": "http/cves/2019/CVE-2019-5513.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2019/CVE-2019-5513.yaml",
+        "templateSeverity": "medium",
+        "upstreamVerified": false,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2019-5591": [
       {
         "method": "nuclei",
@@ -25449,6 +25467,24 @@
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2021/CVE-2021-23241.yaml",
         "templateSeverity": "medium",
         "upstreamVerified": false,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2021-23263": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2021-23263",
+        "name": "CrafterCMS < 3.1.15 - Unauthenticated Arbitrary File Read",
+        "path": "http/cves/2021/CVE-2021-23263.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2021/CVE-2021-23263.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
@@ -44320,6 +44356,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2022-4972": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2022-4972",
+        "name": "Download Monitor <= 4.7.51 - Unauthenticated Information Disclosure",
+        "path": "http/cves/2022/CVE-2022-4972.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2022/CVE-2022-4972.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2022-51031": [
       {
         "method": "nuclei",
@@ -48722,6 +48776,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2023/CVE-2023-34537.yaml",
         "templateSeverity": "medium",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2023-34545": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2023-34545",
+        "name": "CSZ CMS 1.3.0 - SQL Injection",
+        "path": "http/cves/2023/CVE-2023-34545.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2023/CVE-2023-34545.yaml",
+        "templateSeverity": "critical",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
@@ -53572,6 +53644,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2023-6019": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2023-6019",
+        "name": "Ray <= 2.6.3 - Unauthenticated Command Injection",
+        "path": "http/cves/2023/CVE-2023-6019.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2023/CVE-2023-6019.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2023-6020": [
       {
         "method": "nuclei",
@@ -53978,6 +54068,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2023/CVE-2023-6592.yaml",
         "templateSeverity": "medium",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2023-6600": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2023-6600",
+        "name": "OMGF <= 5.7.6 - Missing Authorization to Unauthenticated Settings Update",
+        "path": "http/cves/2023/CVE-2023-6600.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2023/CVE-2023-6600.yaml",
+        "templateSeverity": "high",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
@@ -54934,6 +55042,24 @@
         "templateSeverity": "critical",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2024-10781": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2024-10781",
+        "name": "Anti-Spam by CleanTalk <= 6.44 - Unauthenticated Arbitrary Plugin Installation",
+        "path": "http/cves/2024/CVE-2024-10781.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2024/CVE-2024-10781.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "intrusive",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
         "lastReviewed": null,
@@ -66082,6 +66208,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2025-11924": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2025-11924",
+        "name": "Ninja Forms <= 3.13.2 - Unauthenticated Form Submissions Disclosure",
+        "path": "http/cves/2025/CVE-2025-11924.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-11924.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2025-11953": [
       {
         "method": "nuclei",
@@ -70438,6 +70582,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2025-50201": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2025-50201",
+        "name": "WeGIA < 3.4.2 - Unauthenticated OS Command Injection",
+        "path": "http/cves/2025/CVE-2025-50201.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-50201.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2025-50578": [
       {
         "method": "nuclei",
@@ -73516,6 +73678,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-102359": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-102359",
+        "name": "Kroki TikZ Backend < 0.31.2 - Local File Read",
+        "path": "http/cves/2026/CVE-2026-102359.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-102359.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-102657": [
       {
         "method": "nuclei",
@@ -73822,6 +74002,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-107328": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-107328",
+        "name": "IBM Langflow OSS - Remote Code Execution",
+        "path": "http/cves/2026/CVE-2026-107328.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-107328.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-10768": [
       {
         "method": "nuclei",
@@ -73921,6 +74119,24 @@
         "protocol": "http",
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-108578.yaml",
+        "templateSeverity": "medium",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-109367": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-109367",
+        "name": "All in One SEO <= 5.0.3 - Unauthenticated Smart Tag Injection via Search Term",
+        "path": "http/cves/2026/CVE-2026-109367.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-109367.yaml",
         "templateSeverity": "medium",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
@@ -74051,6 +74267,24 @@
         "upstreamVerified": true,
         "invasiveness": "intrusive",
         "outOfBand": true,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-110706": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-110706",
+        "name": "Postie <= 1.9.89 - Unauthenticated Debug Output Exposure",
+        "path": "http/cves/2026/CVE-2026-110706.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-110706.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
         "reviewStatus": "unreviewed",
         "lastReviewed": null,
         "reviewNote": null
@@ -74326,6 +74560,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-116192": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-116192",
+        "name": "rclone - Server-Side Request Forgery",
+        "path": "http/cves/2026/CVE-2026-116192.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-116192.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": true,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-116205": [
       {
         "method": "nuclei",
@@ -74578,6 +74830,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-118168": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-118168",
+        "name": "MapPress < 2.97.15 - Unauthenticated User Email Disclosure",
+        "path": "http/cves/2026/CVE-2026-118168.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-118168.yaml",
+        "templateSeverity": "medium",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-118267": [
       {
         "method": "nuclei",
@@ -74715,6 +74985,24 @@
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-119495.yaml",
         "templateSeverity": "medium",
         "upstreamVerified": false,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-119757": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-119757",
+        "name": "BTCPay Server < 2.4.2 - Unauthenticated LND REST API Exposure",
+        "path": "http/cves/2026/CVE-2026-119757.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-119757.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
@@ -75208,6 +75496,42 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-125799": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-125799",
+        "name": "Flow-Flow Social Stream - Information Disclosure",
+        "path": "http/cves/2026/CVE-2026-125799.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-125799.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-125812": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-125812",
+        "name": "WP Media WP Rocket - Path Traversal",
+        "path": "http/cves/2026/CVE-2026-125812.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-125812.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-12583": [
       {
         "method": "nuclei",
@@ -75416,6 +75740,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-129448.yaml",
         "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-129484": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-129484",
+        "name": "Kroki < 0.36.0 - Cross-Site Scripting",
+        "path": "http/cves/2026/CVE-2026-129484.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-129484.yaml",
+        "templateSeverity": "medium",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
@@ -76713,6 +77055,24 @@
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-21643.yaml",
         "templateSeverity": "critical",
         "upstreamVerified": false,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-21726": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-21726",
+        "name": "Grafana Loki < 3.6.4 - Path Traversal",
+        "path": "http/cves/2026/CVE-2026-21726.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-21726.yaml",
+        "templateSeverity": "medium",
+        "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
@@ -79780,6 +80140,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-37004": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-37004",
+        "name": "LiteLLM <= 1.82.4 - Server-Side Template Injection to RCE",
+        "path": "http/cves/2026/CVE-2026-37004.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-37004.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "intrusive",
+        "outOfBand": true,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-38360": [
       {
         "method": "nuclei",
@@ -80960,6 +81338,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-44343.yaml",
         "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-44373": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-44373",
+        "name": "Nitro < 2.13.4 / < 3.0.260429-beta - routeRules Proxy Scope Bypass",
+        "path": "http/cves/2026/CVE-2026-44373.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-44373.yaml",
+        "templateSeverity": "medium",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
@@ -82258,6 +82654,24 @@
         "templateSeverity": "critical",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-53998": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-53998",
+        "name": "Arize Phoenix 13.0.0 - 15.6.x - Format String Injection",
+        "path": "http/cves/2026/CVE-2026-53998.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-53998.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "intrusive",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
         "lastReviewed": null,
@@ -84442,6 +84856,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-77367": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-77367",
+        "name": "Daptin <= 0.12.29 - SQL Injection",
+        "path": "http/cves/2026/CVE-2026-77367.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-77367.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-77606": [
       {
         "method": "nuclei",
@@ -85444,6 +85876,24 @@
         "templateSeverity": "critical",
         "upstreamVerified": true,
         "invasiveness": "intrusive",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-90436": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-90436",
+        "name": "Apache Axis 1.x <= 1.4 - SOAP Fault Remote Class Instantiation",
+        "path": "http/cves/2026/CVE-2026-90436.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-90436.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": false,
+        "invasiveness": "safe-probe",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
         "lastReviewed": null,
@@ -87947,6 +88397,24 @@
         "upstreamVerified": false,
         "invasiveness": "safe-probe",
         "outOfBand": true,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-99362": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-99362",
+        "name": "Linux nfsd - NFSv4.1 SEQUENCE Reply Cache Out-of-Bounds Write and Read",
+        "path": "network/cves/2026/CVE-2026-99362.yaml",
+        "protocol": "network",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/network/cves/2026/CVE-2026-99362.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "intrusive",
+        "outOfBand": false,
         "reviewStatus": "unreviewed",
         "lastReviewed": null,
         "reviewNote": null

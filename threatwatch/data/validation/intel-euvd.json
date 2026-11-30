@@ -1,7 +1,127 @@
 {
   "source": "ENISA EUVD exploited",
-  "count": 1827,
+  "count": 1834,
   "data": {
+    "CVE-2026-61500": {
+      "euvdId": "EUVD-2026-43505",
+      "exploitedSince": "2026-11-30",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-43505"
+    },
+    "CVE-2026-125160": {
+      "euvdId": "EUVD-2026-126977",
+      "exploitedSince": "2026-11-30",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-126977"
+    },
+    "CVE-2026-129243": {
+      "euvdId": "EUVD-2026-139619",
+      "exploitedSince": "2026-11-27",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-139619"
+    },
+    "CVE-2026-120705": {
+      "euvdId": "EUVD-2026-139618",
+      "exploitedSince": "2026-11-27",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-139618"
+    },
+    "CVE-2026-41091": {
+      "euvdId": "EUVD-2026-31101",
+      "exploitedSince": "2026-05-20",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-31101"
+    },
+    "CVE-2026-45659": {
+      "euvdId": "EUVD-2026-31518",
+      "exploitedSince": "2026-07-01",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-31518"
+    },
+    "CVE-2026-33824": {
+      "euvdId": "EUVD-2026-22641",
+      "exploitedSince": "2026-08-18",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-22641"
+    },
+    "CVE-2026-32201": {
+      "euvdId": "EUVD-2026-22587",
+      "exploitedSince": "2026-04-14",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-22587"
+    },
+    "CVE-2026-45498": {
+      "euvdId": "EUVD-2026-31102",
+      "exploitedSince": "2026-05-20",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-31102"
+    },
+    "CVE-2026-42897": {
+      "euvdId": "EUVD-2026-30343",
+      "exploitedSince": "2026-05-15",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-30343"
+    },
+    "CVE-2026-33825": {
+      "euvdId": "EUVD-2026-22643",
+      "exploitedSince": "2026-04-22",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-22643"
+    },
+    "CVE-2026-32202": {
+      "euvdId": "EUVD-2026-22589",
+      "exploitedSince": "2026-04-28",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-22589"
+    },
+    "CVE-2026-124194": {
+      "euvdId": "EUVD-2026-122310",
+      "exploitedSince": "2026-11-10",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-122310"
+    },
+    "CVE-2026-21514": {
+      "euvdId": "EUVD-2026-7334",
+      "exploitedSince": "2026-02-10",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-7334"
+    },
+    "CVE-2026-21525": {
+      "euvdId": "EUVD-2026-7329",
+      "exploitedSince": "2026-02-10",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-7329"
+    },
+    "CVE-2026-21510": {
+      "euvdId": "EUVD-2026-7337",
+      "exploitedSince": "2026-02-10",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-7337"
+    },
+    "CVE-2026-21533": {
+      "euvdId": "EUVD-2026-7343",
+      "exploitedSince": "2026-02-10",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-7343"
+    },
+    "CVE-2026-21513": {
+      "euvdId": "EUVD-2026-7342",
+      "exploitedSince": "2026-02-10",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-7342"
+    },
+    "CVE-2026-21519": {
+      "euvdId": "EUVD-2026-7358",
+      "exploitedSince": "2026-02-10",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-7358"
+    },
+    "CVE-2026-21509": {
+      "euvdId": "EUVD-2026-4666",
+      "exploitedSince": "2026-01-26",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-4666"
+    },
+    "CVE-2026-20963": {
+      "euvdId": "EUVD-2026-2114",
+      "exploitedSince": "2026-03-12",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-2114"
+    },
+    "CVE-2026-20805": {
+      "euvdId": "EUVD-2026-2073",
+      "exploitedSince": "2026-01-13",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-2073"
+    },
+    "CVE-2023-25915": {
+      "euvdId": "EUVD-2023-29803",
+      "exploitedSince": "2026-11-25",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2023-29803"
+    },
+    "CVE-2023-25914": {
+      "euvdId": "EUVD-2023-29802",
+      "exploitedSince": "2026-11-25",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2023-29802"
+    },
     "CVE-2026-136716": {
       "euvdId": "EUVD-2026-135954",
       "exploitedSince": "2026-11-27",
@@ -36,16 +156,6 @@
       "euvdId": "EUVD-2026-130381",
       "exploitedSince": "2026-11-25",
       "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-130381"
-    },
-    "CVE-2023-25915": {
-      "euvdId": "EUVD-2023-29803",
-      "exploitedSince": "2026-11-25",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2023-29803"
-    },
-    "CVE-2023-25914": {
-      "euvdId": "EUVD-2023-29802",
-      "exploitedSince": "2026-11-25",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2023-29802"
     },
     "CVE-2026-133275": {
       "euvdId": "EUVD-2026-130372",
@@ -86,11 +196,6 @@
       "euvdId": "EUVD-2026-129010",
       "exploitedSince": "2026-11-24",
       "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-129010"
-    },
-    "CVE-2026-124194": {
-      "euvdId": "EUVD-2026-122310",
-      "exploitedSince": "2026-11-10",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-122310"
     },
     "CVE-2026-134624": {
       "euvdId": "EUVD-2026-132805",
@@ -466,26 +571,6 @@
       "euvdId": "EUVD-2025-209452",
       "exploitedSince": "2026-10-16",
       "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2025-209452"
-    },
-    "CVE-2026-33824": {
-      "euvdId": "EUVD-2026-22641",
-      "exploitedSince": "2026-08-18",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-22641"
-    },
-    "CVE-2026-32201": {
-      "euvdId": "EUVD-2026-22587",
-      "exploitedSince": "2026-04-14",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-22587"
-    },
-    "CVE-2026-33825": {
-      "euvdId": "EUVD-2026-22643",
-      "exploitedSince": "2026-04-22",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-22643"
-    },
-    "CVE-2026-32202": {
-      "euvdId": "EUVD-2026-22589",
-      "exploitedSince": "2026-04-28",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-22589"
     },
     "CVE-2026-8037": {
       "euvdId": "EUVD-2026-34260",
@@ -1447,36 +1532,6 @@
       "exploitedSince": "2024-10-08",
       "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2024-40327"
     },
-    "CVE-2026-21514": {
-      "euvdId": "EUVD-2026-7334",
-      "exploitedSince": "2026-02-10",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-7334"
-    },
-    "CVE-2026-21525": {
-      "euvdId": "EUVD-2026-7329",
-      "exploitedSince": "2026-02-10",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-7329"
-    },
-    "CVE-2026-21510": {
-      "euvdId": "EUVD-2026-7337",
-      "exploitedSince": "2026-02-10",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-7337"
-    },
-    "CVE-2026-21513": {
-      "euvdId": "EUVD-2026-7342",
-      "exploitedSince": "2026-02-10",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-7342"
-    },
-    "CVE-2026-21533": {
-      "euvdId": "EUVD-2026-7343",
-      "exploitedSince": "2026-02-10",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-7343"
-    },
-    "CVE-2026-21519": {
-      "euvdId": "EUVD-2026-7358",
-      "exploitedSince": "2026-02-10",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-7358"
-    },
     "CVE-2026-40478": {
       "euvdId": "EUVD-2026-23573",
       "exploitedSince": "2026-10-10",
@@ -1787,11 +1842,6 @@
       "exploitedSince": "2021-11-03",
       "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2021-10025"
     },
-    "CVE-2026-45659": {
-      "euvdId": "EUVD-2026-31518",
-      "exploitedSince": "2026-07-01",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-31518"
-    },
     "CVE-2025-8088": {
       "euvdId": "EUVD-2025-23983",
       "exploitedSince": "2025-08-12",
@@ -1836,21 +1886,6 @@
       "euvdId": "EUVD-2025-29699",
       "exploitedSince": "2025-11-12",
       "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2025-29699"
-    },
-    "CVE-2026-42897": {
-      "euvdId": "EUVD-2026-30343",
-      "exploitedSince": "2026-05-15",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-30343"
-    },
-    "CVE-2026-41091": {
-      "euvdId": "EUVD-2026-31101",
-      "exploitedSince": "2026-05-20",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-31101"
-    },
-    "CVE-2026-45498": {
-      "euvdId": "EUVD-2026-31102",
-      "exploitedSince": "2026-05-20",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-31102"
     },
     "CVE-2025-29824": {
       "euvdId": "EUVD-2025-10122",
@@ -2381,21 +2416,6 @@
       "euvdId": "EUVD-2022-50684",
       "exploitedSince": "2023-01-23",
       "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2022-50684"
-    },
-    "CVE-2026-21509": {
-      "euvdId": "EUVD-2026-4666",
-      "exploitedSince": "2026-01-26",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-4666"
-    },
-    "CVE-2026-20963": {
-      "euvdId": "EUVD-2026-2114",
-      "exploitedSince": "2026-03-12",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-2114"
-    },
-    "CVE-2026-20805": {
-      "euvdId": "EUVD-2026-2073",
-      "exploitedSince": "2026-01-13",
-      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-2073"
     },
     "CVE-2026-16812": {
       "euvdId": "EUVD-2026-49334",
@@ -9127,6 +9147,11 @@
       "exploitedSince": "2025-07-14",
       "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2011-4036"
     },
+    "CVE-2011-3192": {
+      "euvdId": "EUVD-2011-3156",
+      "exploitedSince": "2026-11-23",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2011-3156"
+    },
     "CVE-2015-7501": {
       "euvdId": "EUVD-2022-3799",
       "exploitedSince": "2025-07-14",
@@ -9136,6 +9161,16 @@
       "euvdId": "EUVD-2015-0292",
       "exploitedSince": "2026-10-25",
       "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2015-0292"
+    },
+    "CVE-2017-9833": {
+      "euvdId": "EUVD-2017-18747",
+      "exploitedSince": "2026-11-23",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2017-18747"
+    },
+    "CVE-2018-9995": {
+      "euvdId": "EUVD-2018-21587",
+      "exploitedSince": "2026-11-23",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2018-21587"
     }
   }
 }

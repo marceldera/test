@@ -1,51 +1,212 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-11-29",
-  "publishedAt": "2026-11-29T18:54:57Z",
+  "edition": "2026-11-30",
+  "publishedAt": "2026-11-30T23:46:03Z",
   "window": {
-    "start": "2026-11-28T18:31:35Z",
-    "end": "2026-11-29T18:54:57Z",
+    "start": "2026-11-29T18:54:57Z",
+    "end": "2026-11-30T23:46:03Z",
     "note": "KEV additions not present in the previous edition’s catalog snapshot."
   },
   "executive": {
-    "summary": "CISA published no new Known Exploited Vulnerabilities since the previous edition. That does not mean no new threats emerged — KEV is one confirmed-exploitation source, and campaigns or zero-days outside it are not covered by today’s automated feeds.",
+    "summary": "CISA added 2 vulnerabilities to the Known Exploited Vulnerabilities catalog since the previous edition, affecting Rejetto, TYPO3. 2 meet the emergency criteria (confirmed exploitation plus critical severity or unauthenticated network exposure).",
     "summarySource": "generated",
     "counts": {
-      "kevAdded": 0,
+      "kevAdded": 2,
       "kevRansomware": 0,
-      "emergency": 0,
+      "emergency": 2,
       "urgent": 0,
-      "criticalHigh": 0,
-      "materialChanges": 0,
-      "kevTotal": 1808
+      "criticalHigh": 1,
+      "materialChanges": 1,
+      "kevTotal": 1810
     },
-    "developments": []
+    "developments": [
+      "CVE-2026-61500 — Rejetto HTTP File Server (HFS): Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability (emergency)",
+      "CVE-2026-125160 — TYPO3 TYPO3 CMS: TYPO3 CMS Information Disclosure Vulnerability (emergency)",
+      "CVE-2026-46300: EPSS rose from 0.03 to 0.24 (score date 2026-11-30)."
+    ]
   },
   "kevLatest": {
-    "date": "2026-11-27",
-    "dueDate": "2026-11-30",
-    "catalogVersion": "2026.11.27",
-    "released": "2026-11-27T18:03:12.5733Z",
+    "date": "2026-11-30",
+    "dueDate": "2026-12-03",
+    "catalogVersion": "2026.11.30",
+    "released": "2026-11-30T19:44:39.2733Z",
     "items": [
       {
-        "cve": "CVE-2026-120705",
-        "vendor": "OSGeo",
-        "product": "GeoServer"
+        "cve": "CVE-2026-125160",
+        "vendor": "TYPO3",
+        "product": "TYPO3 CMS"
       },
       {
-        "cve": "CVE-2026-129243",
-        "vendor": "OSGeo",
-        "product": "GeoServer"
-      },
-      {
-        "cve": "CVE-2026-136716",
-        "vendor": "Drupal",
-        "product": "Core"
+        "cve": "CVE-2026-61500",
+        "vendor": "Rejetto",
+        "product": "HTTP File Server (HFS)"
       }
     ]
   },
-  "actions": [],
-  "cves": [],
+  "actions": [
+    {
+      "rank": 1,
+      "cve": "CVE-2026-61500",
+      "priority": "emergency",
+      "title": "Patch or mitigate Rejetto HTTP File Server (HFS) (CVE-2026-61500)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.3; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal Rejetto HTTP File Server (HFS) instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-03."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+        "https://www.first.org/epss/"
+      ]
+    },
+    {
+      "rank": 2,
+      "cve": "CVE-2026-125160",
+      "priority": "emergency",
+      "title": "Patch or mitigate TYPO3 TYPO3 CMS (CVE-2026-125160)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 4.0 6.3; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal TYPO3 TYPO3 CMS instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-14."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+        "https://www.first.org/epss/"
+      ]
+    }
+  ],
+  "cves": [
+    {
+      "cve": "CVE-2026-61500",
+      "vendor": "Rejetto",
+      "product": "HTTP File Server (HFS)",
+      "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+      "kev": {
+        "dateAdded": "2026-11-30",
+        "dueDate": "2026-12-03",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "4.0",
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "NONE",
+        "source": "disclosure@vulncheck.com"
+      },
+      "epss": {
+        "score": 0.02274,
+        "percentile": 0.8382,
+        "date": "2026-11-30"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-338"
+      ],
+      "nvdStatus": "Undergoing Analysis",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.3; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    },
+    {
+      "cve": "CVE-2026-125160",
+      "vendor": "TYPO3",
+      "product": "TYPO3 CMS",
+      "name": "TYPO3 CMS Information Disclosure Vulnerability",
+      "description": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+      "kev": {
+        "dateAdded": "2026-11-30",
+        "dueDate": "2026-12-14",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "4.0",
+        "score": 6.3,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "NONE",
+        "source": "f4fb688c-4412-4426-b4b8-421ecf27b14a"
+      },
+      "epss": {
+        "score": 0.00524,
+        "percentile": 0.37827,
+        "date": "2026-11-30"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-209"
+      ],
+      "nvdStatus": "Undergoing Analysis",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 6.3; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "KEV reference",
+          "url": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    }
+  ],
   "overflow": 0,
   "campaigns": {
     "status": "not_covered",
@@ -64,7 +225,10 @@
   },
   "remediation": {
     "groups": {
-      "emergency": [],
+      "emergency": [
+        "CVE-2026-61500",
+        "CVE-2026-125160"
+      ],
       "urgent": [],
       "routine": [],
       "monitor": []
@@ -76,28 +240,44 @@
       "monitor": "Track for exploitation or scope changes."
     }
   },
-  "changes": [],
+  "changes": [
+    {
+      "cve": "CVE-2026-61500",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-11-30."
+    },
+    {
+      "cve": "CVE-2026-125160",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-11-30."
+    },
+    {
+      "cve": "CVE-2026-46300",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.03 to 0.24 (score date 2026-11-30)."
+    }
+  ],
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "version": "2026.11.27",
-      "released": "2026-11-27T18:03:12.5733Z",
-      "fetchedAt": "2026-11-29T18:54:57Z",
+      "version": "2026.11.30",
+      "released": "2026-11-30T19:44:39.2733Z",
+      "fetchedAt": "2026-11-30T23:46:03Z",
       "status": "ok"
     },
     {
       "name": "FIRST EPSS",
       "url": "https://www.first.org/epss/",
-      "fetchedAt": "2026-11-29T18:54:57Z",
+      "fetchedAt": "2026-11-30T23:46:03Z",
       "status": "ok",
       "note": "Probability estimate; not evidence of exploitation."
     },
     {
       "name": "NVD CVE API 2.0",
       "url": "https://nvd.nist.gov/",
-      "fetchedAt": "2026-11-29T18:54:57Z",
-      "status": "no data",
+      "fetchedAt": "2026-11-30T23:46:03Z",
+      "status": "ok",
       "note": "Enrichment can lag publication by days."
     }
   ],
@@ -112,7 +292,11 @@
       "Zero-days not yet in CISA KEV",
       "Vendor-specific fixed-version validation"
     ],
-    "unknownFields": [],
+    "unknownFields": [
+      "Affected versions",
+      "Exploit maturity",
+      "Fixed versions"
+    ],
     "editorial": {
       "present": false,
       "reviewedBy": null,
@@ -125,8 +309,8 @@
       "DAILY ENTERPRISE CYBERSECURITY",
       "THREAT INTELLIGENCE BRIEF"
     ],
-    "dateLabel": "Sunday, November 29, 2026",
-    "window": "Reporting window: November 28-29, 2026",
+    "dateLabel": "Monday, November 30, 2026",
+    "window": "Reporting window: November 29-30, 2026",
     "prepared": "Automated edition, issued 7:00 AM ET",
     "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
     "sections": [
@@ -138,7 +322,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "The leading newly prioritized issue is **CVE-2026-138165 (D-Link R15)**, a critical command injection flaw. Malicious exploitation was not confirmed by tracked sources. No fixed release is mapped in NVD data yet. **CVE-2026-138090 (Tenda AC10U)** is another important newly highlighted issue; malicious exploitation was not confirmed."
+            "text": "The leading newly prioritized issue is **CVE-2026-61500 (Rejetto HTTP File Server (HFS))**, a critical remote code execution flaw; it is listed in CISA KEV on 2026-11-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-11-30. No fixed release is mapped in NVD data yet. **CVE-2026-125160 (TYPO3 CMS)** is another important newly highlighted issue; it is listed in CISA KEV on 2026-11-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-11-30."
           },
           {
             "type": "table",
@@ -149,29 +333,33 @@
             "rows": [
               [
                 "Newly prioritized CVEs",
-                "3: D-Link R15, Tenda AC10U and Tenda AC10U"
+                "7: Rejetto HTTP File Server (HFS), TYPO3 CMS, CVE-2026-80278, CVE-2026-80279, CVE-2026-138286, CVE-2026-138223 and 1 more"
               ],
               [
                 "Latest KEV baseline",
-                "1,808 (catalog version 2026.11.27, released 2026-11-27)"
+                "1,810 (catalog version 2026.11.30, released 2026-11-30)"
               ],
               [
                 "New KEV additions",
-                "None verified in reporting window"
+                "CVE-2026-61500 (Rejetto HTTP File Server (HFS)) and CVE-2026-125160 (TYPO3 CMS)"
+              ],
+              [
+                "New zero-day / in-the-wild reports",
+                "CVE-2026-61500 (Rejetto HTTP File Server (HFS)), CVE-2026-125160 (TYPO3 CMS), CVE-2026-80278 (CVE-2026-80278) and CVE-2026-80279 (CVE-2026-80279)"
               ],
               [
                 "Emergency candidates",
-                "None newly highlighted"
+                "4 newly highlighted: exposed Rejetto HTTP File Server (HFS), exposed TYPO3 CMS, exposed CVE-2026-80278 and exposed CVE-2026-80279"
               ],
               [
                 "Complete worldwide High/Critical count",
-                "Not established; 51 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+                "Not established; 183 High/Critical CVEs published to NVD in the window (NVD-scored only)"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**Top five actions:** (1) Apply the vendor fix for D-Link R15 (CVE-2026-138165); (2) apply the vendor fix for Tenda AC10U (CVE-2026-138090); (3) apply the vendor fix for Tenda AC10U (CVE-2026-138082); (4) close previously reported Project MONAI MONAI Label, Vates Xen Orchestra, N-able MailAssure and Idunno AntiCsrf KEV exposure; (5) examine D-Link R15 hosts for unexpected child processes and outbound connections."
+            "text": "**Top five actions:** (1) Isolate or patch exposed Rejetto HTTP File Server (HFS) (CVE-2026-61500); (2) isolate or patch exposed TYPO3 CMS (CVE-2026-125160); (3) isolate or patch exposed CVE-2026-80278 (CVE-2026-80278); (4) close previously reported Project MONAI MONAI Label, Vates Xen Orchestra, N-able MailAssure and Idunno AntiCsrf KEV exposure; (5) examine Rejetto HTTP File Server (HFS) hosts for unexpected child processes and outbound connections."
           }
         ]
       },
@@ -183,7 +371,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "**CVE-2026-138165 - D-Link R15 command injection (CVSS 9.3).** A flaw has been found in D-Link R15 up to 1.22. Affected is an unknown function of the file /flupl/nodered of the component Upload Handler. Executing a manipulation of the argument filename can lead to os command injection. The attack may be performed from remote. The exploit has been published and may be used. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-61500 - Rejetto HTTP File Server (HFS) remote code execution (CVSS 9.3).** Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access… Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "table",
@@ -194,15 +382,48 @@
             "rows": [
               [
                 "EPSS / percentile",
-                "2.5% probability / 85th percentile (FIRST EPSS)"
+                "2.3% probability / 83rd percentile (FIRST EPSS)"
               ],
               [
                 "CISA KEV",
-                "Not listed in latest verified baseline"
+                "Listed 2026-11-30; federal due date 2026-12-03"
               ],
               [
                 "Exploitation",
-                "No malicious exploitation confirmed by tracked sources"
+                "Listed in CISA KEV on 2026-11-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-11-30; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified"
+              ],
+              [
+                "Mitigation",
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-125160 - TYPO3 CMS cross-site scripting (CVSS 6.3).** Files uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw error message was shown to the frontend user disclosing the storage path including the unguessable folder name and the server's temporary upload… Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "0.5% probability / 37th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Listed 2026-11-30; federal due date 2026-12-14"
+              ],
+              [
+                "Exploitation",
+                "Listed in CISA KEV on 2026-11-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-11-30; independently corroborated victim evidence not established"
               ],
               [
                 "Public exploit",
@@ -210,25 +431,95 @@
               ],
               [
                 "Mitigation",
-                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation"
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**CVE-2026-138090 - Tenda AC10U command injection (CVSS 9.3).** A vulnerability was determined in Tenda AC10U 15.03.06.48. Affected by this issue is the function ate_ifconfig_set of the file /bin/httpd of the component ATE Service. Executing a manipulation can lead to os command injection. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-80278 - CVE-2026-80278 authorization bypass (CVSS 9.3).** The Bluetooth connection is secured by a secret retrieved from Elecq’s cloud platform. Due to missing authorization, this secret could be retrieved for a charging station based on its serial number. The issues were identified through coordinated testing by ElaadNL. There is no indication of exploitation in the wild prior to remediation. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "0.4% probability / 28th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Not listed in latest verified baseline"
+              ],
+              [
+                "Exploitation",
+                "Described in its CVE record as exploited in the wild (not yet corroborated by CISA KEV, Project Zero, EUVD or VulnCheck); independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; investigate for signs of prior compromise"
+              ]
+            ]
           },
           {
             "type": "p",
-            "text": "EPSS: 2.3% probability / 83rd percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. No public exploit or proof-of-concept identified in tracked sources. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+            "text": "**CVE-2026-80279 - CVE-2026-80279 authorization bypass (CVSS 9.3).** Due to missing authorization on Elecq’s cloud platform, the PIN code of a charging station could be retrieved based on its serial number. The issues were identified through coordinated testing by ElaadNL. There is no indication of exploitation in the wild prior to remediation. The affected Elecq Cloud Platform API has since been fixed in production for all users. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "0.4% probability / 28th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Not listed in latest verified baseline"
+              ],
+              [
+                "Exploitation",
+                "Described in its CVE record as exploited in the wild (not yet corroborated by CISA KEV, Project Zero, EUVD or VulnCheck); independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; investigate for signs of prior compromise"
+              ]
+            ]
           },
           {
             "type": "p",
-            "text": "**CVE-2026-138082 - Tenda AC10U command injection (CVSS 9.3).** A vulnerability has been found in Tenda AC10U 15.03.06.48_multi_TDE01. This vulnerability affects the function ate_ifconfig_set of the file /bin/httpd of the component ATE Service. Such manipulation leads to os command injection. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-138286 - CVE-2026-138286 authentication bypass (CVSS 10).** A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is possible to launch the attack remotely. Upgrading to version 0.2.0 is sufficient to fix this issue. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "p",
-            "text": "EPSS: 2.2% probability / 83rd percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. No public exploit or proof-of-concept identified in tracked sources. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+            "text": "EPSS: 1.5% probability / 74th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-138223 - CVE-2026-138223 template injection (CVSS 10).** A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper neutralization of special elements used in a template engine. The attack can be initiated remotely. Upgrading to version 1.7.13 will fix this issue. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 1.0% probability / 62nd percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "Also prioritized: CVE-2026-138445 (Umami, urgent). Details are in the Vulnerability Validation catalog."
           }
         ]
       },
@@ -240,15 +531,15 @@
         "blocks": [
           {
             "type": "p",
-            "text": "No new zero-day or in-the-wild exploitation reports beyond CISA KEV were identified for newly prioritized CVEs in tracked sources (Google Project Zero, ENISA EUVD, VulnCheck KEV). No reliable campaign-specific IP addresses, hashes or domains were identified."
+            "text": "CVE-2026-61500 (Rejetto HTTP File Server (HFS)): listed in CISA KEV on 2026-11-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-11-30. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-125160 (TYPO3 CMS): listed in CISA KEV on 2026-11-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-11-30. No named actor, verified victim count or campaign is established in tracked sources. No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds."
           },
           {
             "type": "p",
-            "text": "No new CISA KEV additions were verified in the reporting window. The latest additions remain the 3 entries added November 27, 2026: OSGeo GeoServer, OSGeo GeoServer and Drupal Core. The federal remediation deadline for those entries is **November 30, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+            "text": "CISA added 2 vulnerabilities to the KEV catalog in the reporting window: Rejetto HTTP File Server (HFS) and TYPO3 TYPO3 CMS. The federal remediation deadline is **December 3, 2026** (latest December 14, 2026). This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
           },
           {
             "type": "p",
-            "text": "**Defensive hunting:** for D-Link R15 (CVE-2026-138165), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Tenda AC10U (CVE-2026-138090), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Tenda AC10U (CVE-2026-138082), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host."
+            "text": "**Defensive hunting:** for Rejetto HTTP File Server (HFS) (CVE-2026-61500), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for TYPO3 CMS (CVE-2026-125160), review the affected service's logs for unusual requests and changes around the disclosure date; for CVE-2026-80278 (CVE-2026-80278), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for CVE-2026-80279 (CVE-2026-80279), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record."
           }
         ]
       },
@@ -267,31 +558,31 @@
             "rows": [
               [
                 "Healthcare / medical imaging",
-                "Possible D-Link R15 and Tenda AC10U exposure; targeting unknown"
+                "Possible CVE-2026-138223, CVE-2026-138286 and CVE-2026-80278 exposure; targeting unknown"
               ],
               [
                 "Education / research",
-                "Possible D-Link R15 and Tenda AC10U exposure; targeting unknown"
+                "Possible CVE-2026-138223, CVE-2026-138286 and CVE-2026-80278 exposure; targeting unknown"
               ],
               [
                 "Technology / software",
-                "Potential D-Link R15 and Tenda AC10U dependency exposure"
+                "Potential CVE-2026-138223, CVE-2026-138286, CVE-2026-80278 and CVE-2026-80279 dependency exposure"
               ],
               [
                 "Government / defense",
-                "Possible D-Link R15 and Tenda AC10U exposure; no new sector-specific targeting confirmed"
+                "Possible CVE-2026-138223, CVE-2026-138286 and CVE-2026-80278 exposure; no new sector-specific targeting confirmed"
               ],
               [
                 "Financial services",
-                "Possible D-Link R15 and Tenda AC10U exposure; targeting unknown"
+                "Possible CVE-2026-138223, CVE-2026-138286 and CVE-2026-80278 exposure; targeting unknown"
               ],
               [
                 "Manufacturing / energy / utilities",
-                "Possible D-Link R15 and Tenda AC10U exposure; targeting unknown"
+                "Possible CVE-2026-138223, CVE-2026-138286 and CVE-2026-80278 exposure; targeting unknown"
               ],
               [
                 "Retail / transportation",
-                "Possible D-Link R15 and Tenda AC10U exposure; targeting unknown"
+                "Possible CVE-2026-138223, CVE-2026-138286 and CVE-2026-80278 exposure; targeting unknown"
               ]
             ]
           },
@@ -315,22 +606,34 @@
             ],
             "rows": [
               [
-                "D-Link R15 operators",
+                "Rejetto HTTP File Server (HFS) operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "TYPO3 CMS operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "CVE-2026-80278 operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "CVE-2026-80279 operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "CVE-2026-138286 operators",
                 "No confirmed malicious exploitation or attribution."
               ],
               [
-                "Tenda AC10U operators",
-                "No confirmed malicious exploitation or attribution."
-              ],
-              [
-                "Tenda AC10U operators",
+                "CVE-2026-138223 operators",
                 "No confirmed malicious exploitation or attribution."
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed D-Link R15, Tenda AC10U and Tenda AC10U services. These mappings support defensive detection and do not establish actor attribution."
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Rejetto HTTP File Server (HFS), TYPO3 CMS, CVE-2026-80278 and CVE-2026-80279 services. These mappings support defensive detection and do not establish actor attribution."
           }
         ]
       },
@@ -350,22 +653,37 @@
             "rows": [
               [
                 "Emergency",
+                "Rejetto HTTP File Server (HFS) (CVE-2026-61500) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "TYPO3 CMS (CVE-2026-125160) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "CVE-2026-80278 reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "CVE-2026-80279 reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
                 "Unremediated confirmed-exploited Danfoss AK-SM 800A Series, Drupal Core, Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router, Idunno AntiCsrf or Mitel MiCollab exposure",
                 "Immediate containment and applicable forensic triage"
               ],
               [
                 "Urgent",
-                "Vulnerable D-Link R15 (CVE-2026-138165)",
+                "Vulnerable CVE-2026-138286 (CVE-2026-138286)",
                 "Apply applicable vendor fix in 24-72 hours"
               ],
               [
                 "Urgent",
-                "Vulnerable Tenda AC10U (CVE-2026-138090)",
-                "Apply applicable vendor fix in 24-72 hours"
-              ],
-              [
-                "Urgent",
-                "Vulnerable Tenda AC10U (CVE-2026-138082)",
+                "Vulnerable CVE-2026-138223 (CVE-2026-138223)",
                 "Apply applicable vendor fix in 24-72 hours"
               ],
               [
@@ -400,6 +718,18 @@
             ],
             "rows": [
               [
+                "D-Link R15 CVE-2026-138165",
+                "No significant new development established since November 29"
+              ],
+              [
+                "Tenda AC10U CVE-2026-138090",
+                "No significant new development established since November 29"
+              ],
+              [
+                "Tenda AC10U CVE-2026-138082",
+                "No significant new development established since November 29"
+              ],
+              [
                 "TRENDnet TEW-751DR CVE-2026-138005",
                 "No significant new development established since November 28"
               ],
@@ -417,27 +747,15 @@
               ],
               [
                 "OSGeo GeoServer CVE-2026-120705",
-                "No significant new development established since November 27"
+                "Exploitation now reported by ENISA EUVD; NVD scored it CVSS 8.6; fixed-version or patch reference added"
               ],
               [
                 "OSGeo GeoServer CVE-2026-129243",
-                "No significant new development established since November 27"
+                "Exploitation now reported by ENISA EUVD; NVD scored it CVSS 8.8; fixed-version or patch reference added"
               ],
               [
                 "VMware Directory Service CVE-2026-123903",
                 "No significant new development established since November 27"
-              ],
-              [
-                "TOTOLINK N350RT CVE-2026-137043",
-                "No significant new development established since November 27"
-              ],
-              [
-                "CVE-2026-133336 CVE-2026-133336",
-                "No significant new development established since November 27"
-              ],
-              [
-                "Camunda CVE-2026-77230",
-                "No significant new development established since November 26"
               ]
             ]
           }
@@ -446,16 +764,28 @@
     ],
     "references": [
       {
-        "label": "CVE-2026-138165 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138165"
+        "label": "CVE-2026-61500 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
       },
       {
-        "label": "CVE-2026-138090 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138090"
+        "label": "CVE-2026-125160 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
       },
       {
-        "label": "CVE-2026-138082 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138082"
+        "label": "CVE-2026-80278 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80278"
+      },
+      {
+        "label": "CVE-2026-80279 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80279"
+      },
+      {
+        "label": "CVE-2026-138286 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286"
+      },
+      {
+        "label": "CVE-2026-138223 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223"
       },
       {
         "label": "CISA KEV catalog",
@@ -466,13 +796,17 @@
         "url": "https://www.first.org/epss/"
       }
     ],
-    "footer": "Enterprise Cyber Threat Intelligence | 29 Nov 2026",
+    "footer": "Enterprise Cyber Threat Intelligence | 30 Nov 2026",
     "reviewedBy": null,
-    "generatedAt": "2026-11-29T18:56:58Z",
+    "generatedAt": "2026-11-30T23:48:57Z",
     "prioritized": [
-      "CVE-2026-138165",
-      "CVE-2026-138090",
-      "CVE-2026-138082"
+      "CVE-2026-61500",
+      "CVE-2026-125160",
+      "CVE-2026-80278",
+      "CVE-2026-80279",
+      "CVE-2026-138286",
+      "CVE-2026-138223",
+      "CVE-2026-138445"
     ]
   }
 }
