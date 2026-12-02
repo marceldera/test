@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "month": "2026-11",
-  "complete": false,
-  "updatedAt": "2026-11-30T23:46:03Z",
+  "complete": true,
+  "updatedAt": "2026-12-02T11:58:14Z",
   "metrics": [
     {
       "id": "kev_added",
@@ -11,7 +11,7 @@
       "rule": "CVE entries whose CISA dateAdded falls in the month.",
       "source": "CISA KEV",
       "window": "2026-11-01 to 2026-11-30 (dateAdded, ET calendar)",
-      "updatedAt": "2026-11-30T23:46:03Z"
+      "updatedAt": "2026-12-02T11:58:14Z"
     },
     {
       "id": "vendors",
@@ -20,7 +20,7 @@
       "rule": "Unique vendorProject values among the month’s KEV entries.",
       "source": "CISA KEV",
       "window": "2026-11-01 to 2026-11-30 (dateAdded, ET calendar)",
-      "updatedAt": "2026-11-30T23:46:03Z"
+      "updatedAt": "2026-12-02T11:58:14Z"
     },
     {
       "id": "ransomware",
@@ -29,16 +29,16 @@
       "rule": "Month’s KEV entries where CISA sets knownRansomwareCampaignUse = Known.",
       "source": "CISA KEV",
       "window": "2026-11-01 to 2026-11-30 (dateAdded, ET calendar)",
-      "updatedAt": "2026-11-30T23:46:03Z"
+      "updatedAt": "2026-12-02T11:58:14Z"
     },
     {
       "id": "epss90",
       "label": "EPSS ≥ 90th percentile",
-      "value": 20,
-      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-11-30).",
+      "value": 26,
+      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-01).",
       "source": "FIRST EPSS",
       "window": "2026-11-01 to 2026-11-30 (dateAdded, ET calendar)",
-      "updatedAt": "2026-11-30T23:46:03Z"
+      "updatedAt": "2026-12-02T11:58:14Z"
     }
   ],
   "notice": "These are CISA KEV catalog counts, not a count of total cyber incidents.",
@@ -50,7 +50,7 @@
       "product": "WordPress Core",
       "concern": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.82812,
+      "epssPercentile": 0.94915,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -61,7 +61,7 @@
       "product": "Multiple Products",
       "concern": "Apple Multiple Products Improper Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.52828,
+      "epssPercentile": 0.64698,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -72,7 +72,7 @@
       "product": "SonicOS SSLVPN",
       "concern": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.38964,
+      "epssPercentile": 0.94909,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -83,7 +83,7 @@
       "product": "GPUStack",
       "concern": "GPUStack Improper Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.95819,
+      "epssPercentile": 0.97515,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -94,7 +94,7 @@
       "product": "FreeSwitch",
       "concern": "SignalWire FreeSwitch Code Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.9905,
+      "epssPercentile": 0.98767,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -105,7 +105,7 @@
       "product": "OpenSSH",
       "concern": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.9986,
+      "epssPercentile": 0.99787,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -116,7 +116,7 @@
       "product": "Aspera Faspex",
       "concern": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.52464,
+      "epssPercentile": 0.64211,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -127,7 +127,7 @@
       "product": "Multiple Products",
       "concern": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.96575,
+      "epssPercentile": 0.99296,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -138,7 +138,7 @@
       "product": "Webtop Media Transcoder",
       "concern": "Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.61234,
+      "epssPercentile": 0.71616,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -149,7 +149,7 @@
       "product": "Barracuda Email Security Gateway (ESG)",
       "concern": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.97184,
+      "epssPercentile": 0.99557,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -160,7 +160,7 @@
       "product": "Office",
       "concern": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.63399,
+      "epssPercentile": 0.9795,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -171,7 +171,7 @@
       "product": "Chromium",
       "concern": "Google Chromium Use-After-Free Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.94778,
+      "epssPercentile": 0.94136,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -182,7 +182,7 @@
       "product": "BroadWorks",
       "concern": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.70569,
+      "epssPercentile": 0.86217,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -193,7 +193,7 @@
       "product": "UnrealIRCd",
       "concern": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.96409,
+      "epssPercentile": 0.95776,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -204,7 +204,7 @@
       "product": "Multiple Products",
       "concern": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.08397,
+      "epssPercentile": 0.88729,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -215,7 +215,7 @@
       "product": "Puppet Enterprise",
       "concern": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.96936,
+      "epssPercentile": 0.96333,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -226,7 +226,7 @@
       "product": "DiskStation Manager (DSM)",
       "concern": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
       "ransomware": "known",
-      "epssPercentile": 0.87023,
+      "epssPercentile": 0.88062,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -237,7 +237,7 @@
       "product": "LiteLLM",
       "concern": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.9806,
+      "epssPercentile": 0.99678,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -248,7 +248,7 @@
       "product": "Axis",
       "concern": "Apache Axis Unsafe Reflection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.94592,
+      "epssPercentile": 0.99155,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -259,7 +259,7 @@
       "product": "Research Electronic Data Capture (REDCap)",
       "concern": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98889,
+      "epssPercentile": 0.98566,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -270,7 +270,7 @@
       "product": "NetWeaver",
       "concern": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.6536,
+      "epssPercentile": 0.6664,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -281,7 +281,7 @@
       "product": "VMware vCenter",
       "concern": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.93029,
+      "epssPercentile": 0.92321,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -292,7 +292,7 @@
       "product": "Roller",
       "concern": "Apache Roller Deserialization of Untrusted Data Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98333,
+      "epssPercentile": 0.98969,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -303,7 +303,7 @@
       "product": "Expressway Series",
       "concern": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.86681,
+      "epssPercentile": 0.86323,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -314,7 +314,7 @@
       "product": "MONAI Label",
       "concern": "Project MONAI MONAI Label Path Traversal Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99404,
+      "epssPercentile": 0.99212,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -325,7 +325,7 @@
       "product": "MailAssure",
       "concern": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.79805,
+      "epssPercentile": 0.79847,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -336,7 +336,7 @@
       "product": "AntiCsrf",
       "concern": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.9181,
+      "epssPercentile": 0.91252,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -347,7 +347,7 @@
       "product": "Core",
       "concern": "Drupal Core Remote Code Execution Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.97216,
+      "epssPercentile": 0.96634,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -358,7 +358,7 @@
       "product": "Web Experimentation",
       "concern": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.63867,
+      "epssPercentile": 0.65356,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -369,7 +369,7 @@
       "product": "AK-SM 800A Series",
       "concern": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.83108,
+      "epssPercentile": 0.82906,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -380,7 +380,7 @@
       "product": "AK-SM 800A Series",
       "concern": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.87882,
+      "epssPercentile": 0.87486,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -391,7 +391,7 @@
       "product": "AK-SM 800A Series",
       "concern": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.93144,
+      "epssPercentile": 0.92538,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -402,7 +402,7 @@
       "product": "Juniper Session Smart Conductor and Session Smart Router",
       "concern": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.75199,
+      "epssPercentile": 0.7855,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -413,7 +413,7 @@
       "product": "MiCollab",
       "concern": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.57819,
+      "epssPercentile": 0.60813,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -424,7 +424,7 @@
       "product": "MiCollab",
       "concern": "Mitel MiCollab XML Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.75462,
+      "epssPercentile": 0.75832,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -435,7 +435,7 @@
       "product": "MiCollab",
       "concern": "Mitel MiCollab Weak Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.66098,
+      "epssPercentile": 0.67267,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -446,7 +446,7 @@
       "product": "MiCollab",
       "concern": "Mitel MiCollab OS Command Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.9691,
+      "epssPercentile": 0.96304,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -457,7 +457,7 @@
       "product": "MiCollab",
       "concern": "Mitel MiCollab Not Failing Securely Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.60816,
+      "epssPercentile": 0.63053,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -468,7 +468,7 @@
       "product": "Xen Orchestra",
       "concern": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.9876,
+      "epssPercentile": 0.98403,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -479,7 +479,7 @@
       "product": "GeoServer",
       "concern": "OSGeo GeoServer XML Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": null,
+      "epssPercentile": 0.97648,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -490,7 +490,7 @@
       "product": "GeoServer",
       "concern": "OSGeo GeoServer Incorrect Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": null,
+      "epssPercentile": 0.99417,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -501,7 +501,7 @@
       "product": "Core",
       "concern": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.93556,
+      "epssPercentile": 0.93024,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -512,7 +512,7 @@
       "product": "TYPO3 CMS",
       "concern": "TYPO3 CMS Information Disclosure Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.37827,
+      "epssPercentile": 0.67056,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -523,7 +523,7 @@
       "product": "HTTP File Server (HFS)",
       "concern": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.8382,
+      "epssPercentile": 0.9346,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     }
@@ -536,8 +536,8 @@
       "THREAT INTELLIGENCE SUMMARY"
     ],
     "dateLabel": "November 2026",
-    "window": "Reporting period: November 1-30, 2026 (month to date)",
-    "prepared": "Automated summary, refreshed daily at 7:00 AM ET",
+    "window": "Reporting period: November 1-30, 2026",
+    "prepared": "Final monthly summary",
     "sourceNote": "Compiled automatically from CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, VulnCheck, Metasploit, Exploit-DB, PoC-in-GitHub and MITRE ATT&CK. Counts are catalog counts, not a count of cyber incidents; anything the sources do not establish is stated as not established.",
     "sections": [
       {
@@ -548,7 +548,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "CISA added **44 vulnerabilities** to the KEV catalog in November 2026 (month to date through November 30, 2026), spanning 33 vendors. CISA flags known ransomware use for 1 of them. The highest-likelihood additions by EPSS were **CVE-2026-123158 (OpenBSD OpenSSH)** and **CVE-2026-133968 (Project MONAI MONAI Label)**. Outside KEV, 7 further CVEs were reported exploited or tracked as zero-days by Google Project Zero, ENISA EUVD or VulnCheck."
+            "text": "CISA added **44 vulnerabilities** to the KEV catalog in November 2026, spanning 33 vendors. CISA flags known ransomware use for 1 of them. The highest-likelihood additions by EPSS were **CVE-2026-123158 (OpenBSD OpenSSH)** and **CVE-2026-40217 (BerriAI LiteLLM)**. Outside KEV, 21 further CVEs were reported exploited or tracked as zero-days by Google Project Zero, ENISA EUVD or VulnCheck."
           },
           {
             "type": "table",
@@ -571,19 +571,19 @@
               ],
               [
                 "EPSS ≥ 90th percentile",
-                "20 of the month's KEV entries"
+                "26 of the month's KEV entries"
               ],
               [
                 "Exploited or zero-day outside KEV",
-                "7 (Project Zero, ENISA EUVD, VulnCheck)"
+                "21 (Project Zero, ENISA EUVD, VulnCheck)"
               ],
               [
                 "Public exploit code referenced",
-                "33 of the month's KEV entries"
+                "34 of the month's KEV entries"
               ],
               [
                 "CVEs published to NVD",
-                "17,233 (7,731 High/Critical)"
+                "17,233 (7,962 High/Critical)"
               ]
             ]
           },
@@ -593,7 +593,7 @@
           },
           {
             "type": "p",
-            "text": "**Top five actions:** (1) Isolate or patch exposed OpenBSD OpenSSH (CVE-2026-123158); (2) isolate or patch exposed Project MONAI MONAI Label (CVE-2026-133968); (3) isolate or patch exposed SignalWire FreeSwitch (CVE-2026-116779); (4) isolate or patch exposed Vanderbilt University Research Electronic Data Capture (REDCap) (CVE-2026-90817); (5) examine OpenBSD OpenSSH hosts for unauthorized administrative access and configuration changes."
+            "text": "**Top five actions:** (1) Isolate or patch exposed OpenBSD OpenSSH (CVE-2026-123158); (2) isolate or patch exposed BerriAI LiteLLM (CVE-2026-40217); (3) isolate or patch exposed Barracuda Networks Barracuda Email Security Gateway (ESG) (CVE-2026-116606); (4) isolate or patch exposed OSGeo GeoServer (CVE-2026-129243); (5) examine OpenBSD OpenSSH hosts for unauthorized administrative access and configuration changes."
           }
         ]
       },
@@ -619,28 +619,40 @@
                 "CISA KEV 2026-11-09; ENISA EUVD; EPSS 99th pct; public exploit"
               ],
               [
+                "CVE-2026-40217",
+                "BerriAI LiteLLM",
+                "code injection",
+                "CISA KEV 2026-11-18; ENISA EUVD; EPSS 99th pct; public exploit"
+              ],
+              [
+                "CVE-2026-116606",
+                "Barracuda Networks Barracuda Email Security Gateway (ESG)",
+                "authentication bypass",
+                "CISA KEV 2026-11-10; ENISA EUVD; EPSS 99th pct; public exploit"
+              ],
+              [
+                "CVE-2026-129243",
+                "OSGeo GeoServer",
+                "incorrect authorization",
+                "CISA KEV 2026-11-27; ENISA EUVD; EPSS 99th pct; no public exploit identified"
+              ],
+              [
+                "CVE-2026-111560",
+                "Barracuda Networks Multiple Products",
+                "OS command injection",
+                "CISA KEV 2026-11-10; ENISA EUVD; EPSS 99th pct; public exploit"
+              ],
+              [
                 "CVE-2026-133968",
                 "Project MONAI MONAI Label",
                 "path traversal",
                 "CISA KEV 2026-11-23; ENISA EUVD; EPSS 99th pct; public exploit"
               ],
               [
-                "CVE-2026-116779",
-                "SignalWire FreeSwitch",
-                "command injection",
-                "CISA KEV 2026-11-09; ENISA EUVD; EPSS 99th pct; public exploit"
-              ],
-              [
-                "CVE-2026-90817",
-                "Vanderbilt University Research Electronic Data Capture (REDCap)",
-                "arbitrary file write",
-                "CISA KEV 2026-11-18; ENISA EUVD; EPSS 98th pct; public exploit"
-              ],
-              [
-                "CVE-2026-133469",
-                "Vates Xen Orchestra",
-                "authentication bypass",
-                "CISA KEV 2026-11-25; ENISA EUVD; EPSS 98th pct; public exploit"
+                "CVE-2026-90436",
+                "Apache Axis",
+                "unsafe deserialization",
+                "CISA KEV 2026-11-18; ENISA EUVD; EPSS 99th pct; public exploit"
               ],
               [
                 "CVE-2026-129448",
@@ -649,22 +661,10 @@
                 "CISA KEV 2026-11-20; ENISA EUVD; EPSS 98th pct; public exploit"
               ],
               [
-                "CVE-2026-40217",
-                "BerriAI LiteLLM",
-                "code injection",
-                "CISA KEV 2026-11-18; ENISA EUVD; EPSS 98th pct; public exploit"
-              ],
-              [
-                "CVE-2026-132165",
-                "Drupal Core",
-                "missing authentication",
-                "CISA KEV 2026-11-24; ENISA EUVD; EPSS 97th pct; public exploit"
-              ],
-              [
                 "CVE-2026-127057",
                 "CVE-2026-127057",
                 "vulnerability",
-                "ENISA EUVD; EPSS 39th pct; no public exploit identified"
+                "ENISA EUVD; EPSS 53rd pct; no public exploit identified"
               ],
               [
                 "CVE-2011-3192",
@@ -680,11 +680,11 @@
           },
           {
             "type": "p",
-            "text": "**CVE-2026-133968 - Project MONAI MONAI Label path traversal (CVSS 9.8).** monailabel (aka MONAI Label) before 0.8.6 allows directory traversal, with resultant remote code execution, via the image parameter to the PUT /datastore/image endpoint, as exploited in the wild starting in September 2026. Fixed version (first unaffected release per NVD ranges): monai label 0.8.6. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-40217 - BerriAI LiteLLM code injection (CVSS 8.8).** LiteLLM through 2026-04-08 allows remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI. Fixed version (first unaffected release per NVD ranges): litellm 1.83.10, ansible automation platform 2.6-9, openshift ai 3.3.4. Attack path: network-accessible; low-privileged authentication required; no user interaction required."
           },
           {
             "type": "p",
-            "text": "**CVE-2026-116779 - SignalWire FreeSwitch command injection (CVSS 9.8).** FreeSWITCH is a Software Defined Telecom Stack enabling the digital transformation from proprietary telecom switches to a software implementation that runs on any commodity hardware. Prior to 1.11.3, sofia_presence_handle_sip_i_message() split the To user of an inbound SIP MESSAGE on a plus sign and treated the left side as a chat protocol selector. Fixed version (first unaffected release per NVD ranges): freeswitch 1.11.3. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-116606 - Barracuda Networks Barracuda Email Security Gateway (ESG) authentication bypass (CVSS 9.3).** An authentication bypass in Barracuda Email Security Gateway versions earlier than 9.4.0.030 allows an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration. Fixed version (first unaffected release per NVD ranges): email security gateway 300 firmware 9.4.0.030, email security gateway 400 firmware 9.4.0.030, email security gateway 600 firmware 9.4.0.030, email security gateway 800 firmware 9.4.0.030. Attack path: network-accessible; no authentication required; no user interaction required."
           }
         ]
       },
@@ -731,18 +731,58 @@
                 "ENISA EUVD"
               ],
               [
-                "2026-11-25",
-                "CVE-2025-34035 (Engeniustech Esr600 Firmware)",
+                "2026-11-23",
+                "CVE-2023-2296 (Loginizer)",
                 "ENISA EUVD"
               ],
               [
-                "2026-11-25",
-                "CVE-2025-49931 (Crocoblock JetSearch)",
+                "2026-11-23",
+                "CVE-2023-45648 (Apache Tomcat)",
                 "ENISA EUVD"
               ],
               [
-                "2026-11-25",
-                "CVE-2026-3496 (JetBooking WordPress plugin)",
+                "2026-11-23",
+                "CVE-2024-25608 (Liferay Digital Experience Platform)",
+                "ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2024-37152 (Argoproj Argo Cd)",
+                "ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2024-38474 (Apache Http Server)",
+                "ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2025-29927 (Vercel Next.Js)",
+                "ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2025-4123 (Grafana)",
+                "ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2025-4388 (Liferay Digital Experience Platform)",
+                "ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2025-4576 (Liferay Digital Experience Platform)",
+                "ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2025-46337 (CVE-2025-46337)",
+                "ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2025-54249 (Adobe Experience Manager)",
                 "ENISA EUVD"
               ]
             ]
@@ -753,7 +793,7 @@
           },
           {
             "type": "p",
-            "text": "**Defensive hunting focus:** unusual requests and changes (16 CVEs); unexpected child processes and outbound connections (13 CVEs); unauthorized administrative access and configuration changes (13 CVEs)."
+            "text": "**Defensive hunting focus:** unusual requests and changes (23 CVEs); unauthorized administrative access and configuration changes (16 CVEs); unexpected child processes and outbound connections (13 CVEs)."
           }
         ]
       },
@@ -836,27 +876,27 @@
               ],
               [
                 "Education / research",
-                "Project MONAI MONAI Label and Vanderbilt University Research Electronic Data Capture (REDCap) relevant to this sector; confirmed sector targeting not established"
+                "Project MONAI MONAI Label relevant to this sector; confirmed sector targeting not established"
               ],
               [
                 "Technology / software",
-                "Potential Apache Roller, BerriAI LiteLLM, Boa and CVE-2026-127057 dependency exposure"
+                "Potential Apache Axis, Apache Roller, Barracuda Networks Barracuda Email Security Gateway (ESG) and Barracuda Networks Multiple Products dependency exposure"
               ],
               [
                 "Government / defense",
-                "Possible Apache Roller, BerriAI LiteLLM and Boa exposure; no new sector-specific targeting confirmed"
+                "Possible Apache Axis, Apache Roller and Barracuda Networks Barracuda Email Security Gateway (ESG) exposure; no new sector-specific targeting confirmed"
               ],
               [
                 "Financial services",
-                "Possible Apache Roller, BerriAI LiteLLM and Boa exposure; targeting unknown"
+                "Possible Apache Axis, Apache Roller and Barracuda Networks Barracuda Email Security Gateway (ESG) exposure; targeting unknown"
               ],
               [
                 "Manufacturing / energy / utilities",
-                "Possible Apache Roller, BerriAI LiteLLM and Boa exposure; targeting unknown"
+                "Possible Apache Axis, Apache Roller and Barracuda Networks Barracuda Email Security Gateway (ESG) exposure; targeting unknown"
               ],
               [
                 "Retail / transportation",
-                "Possible Apache Roller, BerriAI LiteLLM and Boa exposure; targeting unknown"
+                "Possible Apache Axis, Apache Roller and Barracuda Networks Barracuda Email Security Gateway (ESG) exposure; targeting unknown"
               ]
             ]
           },
@@ -880,7 +920,7 @@
             ],
             "rows": [
               [
-                "Remaining 51 exploited CVEs",
+                "Remaining 65 exploited CVEs",
                 "Unknown; identity, motivation and geographic targeting not established in tracked sources."
               ]
             ]
@@ -912,7 +952,7 @@
               ],
               [
                 "Urgent",
-                "Products with exploitation reported outside KEV: Boa, CVE-2026-127057, Canonical Ubuntu Linux, Crocoblock JetSearch and Engeniustech Esr600 Firmware",
+                "Products with exploitation reported outside KEV: Adobe Experience Manager, Apache Http Server, Apache Tomcat, Argoproj Argo Cd and Boa",
                 "Apply vendor fixes in 24-72 hours"
               ],
               [
@@ -940,26 +980,6 @@
               "Product"
             ],
             "rows": [
-              [
-                "November 30, 2026",
-                "CVE-2026-120705",
-                "OSGeo GeoServer"
-              ],
-              [
-                "November 30, 2026",
-                "CVE-2026-129243",
-                "OSGeo GeoServer"
-              ],
-              [
-                "November 30, 2026",
-                "CVE-2026-136716",
-                "Drupal Core"
-              ],
-              [
-                "December 1, 2026",
-                "CVE-2026-115731",
-                "Perforce Puppet Enterprise"
-              ],
               [
                 "December 2, 2026",
                 "CVE-2026-40217",
@@ -1149,6 +1169,61 @@
               ],
               [
                 "2026-11-23",
+                "CVE-2023-2296",
+                "Loginizer: exploitation reported by ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2023-45648",
+                "Apache Tomcat: exploitation reported by ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2024-25608",
+                "Liferay Digital Experience Platform: exploitation reported by ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2024-37152",
+                "Argoproj Argo Cd: exploitation reported by ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2024-38474",
+                "Apache Http Server: exploitation reported by ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2025-29927",
+                "Vercel Next.Js: exploitation reported by ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2025-4123",
+                "Grafana: exploitation reported by ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2025-4388",
+                "Liferay Digital Experience Platform: exploitation reported by ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2025-4576",
+                "Liferay Digital Experience Platform: exploitation reported by ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2025-46337",
+                "CVE-2025-46337: exploitation reported by ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2025-54249",
+                "Adobe Experience Manager: exploitation reported by ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
                 "CVE-2026-133968",
                 "Project MONAI MONAI Label Path Traversal Vulnerability"
               ],
@@ -1156,6 +1231,21 @@
                 "2026-11-23",
                 "CVE-2026-134624",
                 "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2026-41225",
+                "F5 Big-Ip Access Policy Manager: exploitation reported by ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2026-58072",
+                "Veeam Service Provider Console: exploitation reported by ENISA EUVD"
+              ],
+              [
+                "2026-11-23",
+                "CVE-2026-58073",
+                "Veeam Service Provider Console: exploitation reported by ENISA EUVD"
               ],
               [
                 "2026-11-24",
@@ -1273,20 +1363,20 @@
         "url": "https://marc.info/?l=openssh-unix-dev&m=179388064263131&w=2"
       },
       {
+        "label": "BerriAI LiteLLM vendor advisory",
+        "url": "https://www.x41-dsec.de/lab/advisories/x41-2026-001-litellm/"
+      },
+      {
+        "label": "Barracuda Networks Barracuda Email Security Gateway (ESG) vendor advisory",
+        "url": "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection"
+      },
+      {
+        "label": "OSGeo GeoServer vendor advisory",
+        "url": "https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj"
+      },
+      {
         "label": "Project MONAI MONAI Label vendor advisory",
         "url": "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94"
-      },
-      {
-        "label": "SignalWire FreeSwitch vendor advisory",
-        "url": "https://github.com/signalwire/freeswitch/commit/7015f6a73ab3d67fed5fbfc277ecfb88a74c2a86"
-      },
-      {
-        "label": "Vates Xen Orchestra vendor advisory",
-        "url": "https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-062"
-      },
-      {
-        "label": "Apache Roller vendor advisory",
-        "url": "https://lists.apache.org/thread.html/lnz4s26tv6hdo03wngtdbpfj4hg4gtds"
       },
       {
         "label": "CISA KEV catalog",
@@ -1302,6 +1392,6 @@
       }
     ],
     "footer": "Enterprise Cyber Threat Intelligence | November 2026",
-    "generatedAt": "2026-11-30T23:48:57Z"
+    "generatedAt": "2026-12-02T11:59:52Z"
   }
 }

@@ -1,28 +1,27 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-11-30",
-  "publishedAt": "2026-11-30T23:46:03Z",
+  "edition": "2026-12-02",
+  "publishedAt": "2026-12-02T11:58:14Z",
   "window": {
-    "start": "2026-11-29T18:54:57Z",
-    "end": "2026-11-30T23:46:03Z",
+    "start": "2026-11-30T23:46:03Z",
+    "end": "2026-12-02T11:58:14Z",
     "note": "KEV additions not present in the previous edition’s catalog snapshot."
   },
   "executive": {
-    "summary": "CISA added 2 vulnerabilities to the Known Exploited Vulnerabilities catalog since the previous edition, affecting Rejetto, TYPO3. 2 meet the emergency criteria (confirmed exploitation plus critical severity or unauthenticated network exposure).",
+    "summary": "CISA published no new Known Exploited Vulnerabilities since the previous edition. That does not mean no new threats emerged — KEV is one confirmed-exploitation source, and campaigns or zero-days outside it are not covered by today’s automated feeds.",
     "summarySource": "generated",
     "counts": {
-      "kevAdded": 2,
+      "kevAdded": 0,
       "kevRansomware": 0,
-      "emergency": 2,
+      "emergency": 0,
       "urgent": 0,
-      "criticalHigh": 1,
-      "materialChanges": 1,
+      "criticalHigh": 0,
+      "materialChanges": 85,
       "kevTotal": 1810
     },
     "developments": [
-      "CVE-2026-61500 — Rejetto HTTP File Server (HFS): Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability (emergency)",
-      "CVE-2026-125160 — TYPO3 TYPO3 CMS: TYPO3 CMS Information Disclosure Vulnerability (emergency)",
-      "CVE-2026-46300: EPSS rose from 0.03 to 0.24 (score date 2026-11-30)."
+      "CVE-2026-46817: EPSS rose from 0.01 to 0.14 (score date 2026-12-01).",
+      "CVE-2026-45659: EPSS rose from 0.03 to 0.79 (score date 2026-12-01)."
     ]
   },
   "kevLatest": {
@@ -43,170 +42,8 @@
       }
     ]
   },
-  "actions": [
-    {
-      "rank": 1,
-      "cve": "CVE-2026-61500",
-      "priority": "emergency",
-      "title": "Patch or mitigate Rejetto HTTP File Server (HFS) (CVE-2026-61500)",
-      "why": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.3; network-reachable without authentication.",
-      "steps": [
-        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Identify internet-facing and internal Rejetto HTTP File Server (HFS) instances.",
-        "Confirm fixed versions in the vendor advisory before closing the action.",
-        "CISA due date for federal agencies: 2026-12-03."
-      ],
-      "evidence": [
-        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
-        "https://www.first.org/epss/"
-      ]
-    },
-    {
-      "rank": 2,
-      "cve": "CVE-2026-125160",
-      "priority": "emergency",
-      "title": "Patch or mitigate TYPO3 TYPO3 CMS (CVE-2026-125160)",
-      "why": "Exploitation confirmed by CISA KEV; CVSS 4.0 6.3; network-reachable without authentication.",
-      "steps": [
-        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Identify internet-facing and internal TYPO3 TYPO3 CMS instances.",
-        "Confirm fixed versions in the vendor advisory before closing the action.",
-        "CISA due date for federal agencies: 2026-12-14."
-      ],
-      "evidence": [
-        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
-        "https://www.first.org/epss/"
-      ]
-    }
-  ],
-  "cves": [
-    {
-      "cve": "CVE-2026-61500",
-      "vendor": "Rejetto",
-      "product": "HTTP File Server (HFS)",
-      "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-      "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
-      "kev": {
-        "dateAdded": "2026-11-30",
-        "dueDate": "2026-12-03",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "4.0",
-        "score": 9.3,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-        "attackVector": "NETWORK",
-        "privileges": "NONE",
-        "userInteraction": "NONE",
-        "source": "disclosure@vulncheck.com"
-      },
-      "epss": {
-        "score": 0.02274,
-        "percentile": 0.8382,
-        "date": "2026-11-30"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-338"
-      ],
-      "nvdStatus": "Undergoing Analysis",
-      "priority": "emergency",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.3; network-reachable without authentication.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-125160",
-      "vendor": "TYPO3",
-      "product": "TYPO3 CMS",
-      "name": "TYPO3 CMS Information Disclosure Vulnerability",
-      "description": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
-      "kev": {
-        "dateAdded": "2026-11-30",
-        "dueDate": "2026-12-14",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "4.0",
-        "score": 6.3,
-        "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-        "attackVector": "NETWORK",
-        "privileges": "NONE",
-        "userInteraction": "NONE",
-        "source": "f4fb688c-4412-4426-b4b8-421ecf27b14a"
-      },
-      "epss": {
-        "score": 0.00524,
-        "percentile": 0.37827,
-        "date": "2026-11-30"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-209"
-      ],
-      "nvdStatus": "Undergoing Analysis",
-      "priority": "emergency",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 6.3; network-reachable without authentication.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    }
-  ],
+  "actions": [],
+  "cves": [],
   "overflow": 0,
   "campaigns": {
     "status": "not_covered",
@@ -225,10 +62,7 @@
   },
   "remediation": {
     "groups": {
-      "emergency": [
-        "CVE-2026-61500",
-        "CVE-2026-125160"
-      ],
+      "emergency": [],
       "urgent": [],
       "routine": [],
       "monitor": []
@@ -242,19 +76,429 @@
   },
   "changes": [
     {
-      "cve": "CVE-2026-61500",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-11-30."
-    },
-    {
-      "cve": "CVE-2026-125160",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-11-30."
-    },
-    {
-      "cve": "CVE-2026-46300",
+      "cve": "CVE-2026-46817",
       "type": "epss_change",
-      "detail": "EPSS rose from 0.03 to 0.24 (score date 2026-11-30)."
+      "detail": "EPSS rose from 0.01 to 0.14 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-45659",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.03 to 0.79 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-42018",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.10 to 0.51 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-42016",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.09 to 0.20 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-40217",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.21 to 0.83 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-39808",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.47 to 0.94 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-34486",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.07 to 0.99 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-33824",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.02 to 0.77 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-25089",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.04 to 0.77 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-21962",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.01 to 0.74 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-21589",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.04 to 0.91 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-20316",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.01 to 0.35 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-20079",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.13 to 0.89 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-19490",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.01 to 0.33 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-18577",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.15 to 0.48 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-18556",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.08 to 0.44 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-15410",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.12 to 0.83 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-15409",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.07 to 0.91 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-129448",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.24 to 0.52 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-124194",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.01 to 0.25 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-116606",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.14 to 0.77 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-111560",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.11 to 0.66 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-110447",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.33 to 0.77 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.21 to 1.00 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.45 to 1.00 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-105134",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.55 to 0.87 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-105133",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.09 to 0.84 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-104935",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.25 to 0.93 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-104286",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.16 to 0.48 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-102895",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.09 to 0.20 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-102764",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.03 to 0.61 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-102489",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.15 to 0.50 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-0770",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.41 to 0.63 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2025-68686",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.01 to 0.29 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2025-62593",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.03 to 0.60 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2023-49105",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.36 to 0.47 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-96951",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.01 to 0.13 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-96656",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.15 to 0.30 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-96655",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.05 to 0.16 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-96654",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.06 to 0.19 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-96652",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.05 to 0.21 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-9586",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.19 to 0.44 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-94127",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.01 to 0.26 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-9198",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.29 to 0.71 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-90436",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.07 to 0.60 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-88779",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.01 to 0.11 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-88772",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.01 to 0.77 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-88771",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.02 to 0.83 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-87902",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.27 to 0.96 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-86950",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.01 to 0.27 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-86218",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.04 to 0.15 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-86060",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.36 to 0.89 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-85706",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.09 to 0.97 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-85102",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.10 to 0.43 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-85046",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.02 to 0.60 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-83549",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.10 to 0.63 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-83548",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.08 to 0.76 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-82329",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.14 to 0.90 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-82078",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.04 to 0.61 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-81578",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.04 to 0.84 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-8037",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.70 to 1.00 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-76504",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.01 to 0.44 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-76461",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.03 to 0.40 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-76460",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.12 to 0.76 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-75650",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.35 to 1.00 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-73570",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.12 to 0.77 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-71362",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.24 to 0.92 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-65400",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.02 to 0.18 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-64849",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.11 to 0.54 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-63077",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.10 to 0.94 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-63030",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.11 to 0.96 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-60137",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.05 to 0.89 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-60004",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.24 to 0.99 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-58644",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.16 to 0.61 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-56290",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.31 to 0.85 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-56164",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.08 to 0.77 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-55255",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.01 to 0.31 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-55040",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.18 to 0.70 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-5430",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.06 to 0.80 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-50522",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.22 to 0.99 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-49869",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.20 to 0.50 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-48908",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.15 to 0.88 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-48710",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.07 to 0.74 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-48356",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.08 to 0.82 (score date 2026-12-01)."
+    },
+    {
+      "cve": "CVE-2026-48282",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.42 to 1.00 (score date 2026-12-01)."
     }
   ],
   "sources": [
@@ -263,21 +507,21 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "version": "2026.11.30",
       "released": "2026-11-30T19:44:39.2733Z",
-      "fetchedAt": "2026-11-30T23:46:03Z",
+      "fetchedAt": "2026-12-02T11:58:14Z",
       "status": "ok"
     },
     {
       "name": "FIRST EPSS",
       "url": "https://www.first.org/epss/",
-      "fetchedAt": "2026-11-30T23:46:03Z",
+      "fetchedAt": "2026-12-02T11:58:14Z",
       "status": "ok",
       "note": "Probability estimate; not evidence of exploitation."
     },
     {
       "name": "NVD CVE API 2.0",
       "url": "https://nvd.nist.gov/",
-      "fetchedAt": "2026-11-30T23:46:03Z",
-      "status": "ok",
+      "fetchedAt": "2026-12-02T11:58:14Z",
+      "status": "no data",
       "note": "Enrichment can lag publication by days."
     }
   ],
@@ -292,11 +536,7 @@
       "Zero-days not yet in CISA KEV",
       "Vendor-specific fixed-version validation"
     ],
-    "unknownFields": [
-      "Affected versions",
-      "Exploit maturity",
-      "Fixed versions"
-    ],
+    "unknownFields": [],
     "editorial": {
       "present": false,
       "reviewedBy": null,
@@ -309,8 +549,8 @@
       "DAILY ENTERPRISE CYBERSECURITY",
       "THREAT INTELLIGENCE BRIEF"
     ],
-    "dateLabel": "Monday, November 30, 2026",
-    "window": "Reporting window: November 29-30, 2026",
+    "dateLabel": "Wednesday, December 2, 2026",
+    "window": "Reporting window: November 30 - December 2, 2026",
     "prepared": "Automated edition, issued 7:00 AM ET",
     "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
     "sections": [
@@ -322,7 +562,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "The leading newly prioritized issue is **CVE-2026-61500 (Rejetto HTTP File Server (HFS))**, a critical remote code execution flaw; it is listed in CISA KEV on 2026-11-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-11-30. No fixed release is mapped in NVD data yet. **CVE-2026-125160 (TYPO3 CMS)** is another important newly highlighted issue; it is listed in CISA KEV on 2026-11-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-11-30."
+            "text": "The leading newly prioritized issue is **CVE-2026-125615 (CVE-2026-125615)**, a critical OS command injection flaw. Malicious exploitation was not confirmed by tracked sources. No fixed release is mapped in NVD data yet. **CVE-2026-124997 (WP Remote Users Sync WordPress plugin)** is another important newly highlighted issue; malicious exploitation was not confirmed."
           },
           {
             "type": "table",
@@ -333,7 +573,7 @@
             "rows": [
               [
                 "Newly prioritized CVEs",
-                "7: Rejetto HTTP File Server (HFS), TYPO3 CMS, CVE-2026-80278, CVE-2026-80279, CVE-2026-138286, CVE-2026-138223 and 1 more"
+                "3: CVE-2026-125615, WP Remote Users Sync WordPress plugin and Connection"
               ],
               [
                 "Latest KEV baseline",
@@ -341,25 +581,21 @@
               ],
               [
                 "New KEV additions",
-                "CVE-2026-61500 (Rejetto HTTP File Server (HFS)) and CVE-2026-125160 (TYPO3 CMS)"
-              ],
-              [
-                "New zero-day / in-the-wild reports",
-                "CVE-2026-61500 (Rejetto HTTP File Server (HFS)), CVE-2026-125160 (TYPO3 CMS), CVE-2026-80278 (CVE-2026-80278) and CVE-2026-80279 (CVE-2026-80279)"
+                "None verified in reporting window"
               ],
               [
                 "Emergency candidates",
-                "4 newly highlighted: exposed Rejetto HTTP File Server (HFS), exposed TYPO3 CMS, exposed CVE-2026-80278 and exposed CVE-2026-80279"
+                "None newly highlighted"
               ],
               [
                 "Complete worldwide High/Critical count",
-                "Not established; 183 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+                "Not established; 692 High/Critical CVEs published to NVD in the window (NVD-scored only)"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**Top five actions:** (1) Isolate or patch exposed Rejetto HTTP File Server (HFS) (CVE-2026-61500); (2) isolate or patch exposed TYPO3 CMS (CVE-2026-125160); (3) isolate or patch exposed CVE-2026-80278 (CVE-2026-80278); (4) close previously reported Project MONAI MONAI Label, Vates Xen Orchestra, N-able MailAssure and Idunno AntiCsrf KEV exposure; (5) examine Rejetto HTTP File Server (HFS) hosts for unexpected child processes and outbound connections."
+            "text": "**Top five actions:** (1) Apply the vendor fix for CVE-2026-125615 (CVE-2026-125615); (2) apply the vendor fix for WP Remote Users Sync WordPress plugin (CVE-2026-124997); (3) apply the vendor fix for Connection (CVE-2026-139877); (4) close previously reported Project MONAI MONAI Label, Vates Xen Orchestra, N-able MailAssure and Idunno AntiCsrf KEV exposure; (5) examine CVE-2026-125615 hosts for unexpected child processes and outbound connections."
           }
         ]
       },
@@ -371,7 +607,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "**CVE-2026-61500 - Rejetto HTTP File Server (HFS) remote code execution (CVSS 9.3).** Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access… Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-125615 - CVE-2026-125615 OS command injection (CVSS 9.3).** Movable Type contains an OS command injection vulnerability. Arbitrary OS commands may be executed by sending a specially crafted request to mt-wizard.cgi. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "table",
@@ -382,15 +618,15 @@
             "rows": [
               [
                 "EPSS / percentile",
-                "2.3% probability / 83rd percentile (FIRST EPSS)"
+                "2.1% probability / 82nd percentile (FIRST EPSS)"
               ],
               [
                 "CISA KEV",
-                "Listed 2026-11-30; federal due date 2026-12-03"
+                "Not listed in latest verified baseline"
               ],
               [
                 "Exploitation",
-                "Listed in CISA KEV on 2026-11-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-11-30; independently corroborated victim evidence not established"
+                "No malicious exploitation confirmed by tracked sources"
               ],
               [
                 "Public exploit",
@@ -398,128 +634,25 @@
               ],
               [
                 "Mitigation",
-                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**CVE-2026-125160 - TYPO3 CMS cross-site scripting (CVSS 6.3).** Files uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw error message was shown to the frontend user disclosing the storage path including the unguessable folder name and the server's temporary upload… Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
-          },
-          {
-            "type": "table",
-            "columns": [
-              "Field",
-              "Status"
-            ],
-            "rows": [
-              [
-                "EPSS / percentile",
-                "0.5% probability / 37th percentile (FIRST EPSS)"
-              ],
-              [
-                "CISA KEV",
-                "Listed 2026-11-30; federal due date 2026-12-14"
-              ],
-              [
-                "Exploitation",
-                "Listed in CISA KEV on 2026-11-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-11-30; independently corroborated victim evidence not established"
-              ],
-              [
-                "Public exploit",
-                "No public exploit or proof-of-concept identified in tracked sources"
-              ],
-              [
-                "Mitigation",
-                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
-              ]
-            ]
+            "text": "**CVE-2026-124997 - WP Remote Users Sync WordPress plugin privilege escalation (CVSS 9.8).** The WP Remote Users Sync plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in versions up to, and including, 2.3.0. The `handle_notification()` function in the Password sync action resolves the target user exclusively by login string via `get_user_by('login', $data['username'])` and performs no cross-site identity attestation — such as email, numeric ID, or UUID mapping — and no role… Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "p",
-            "text": "**CVE-2026-80278 - CVE-2026-80278 authorization bypass (CVSS 9.3).** The Bluetooth connection is secured by a secret retrieved from Elecq’s cloud platform. Due to missing authorization, this secret could be retrieved for a charging station based on its serial number. The issues were identified through coordinated testing by ElaadNL. There is no indication of exploitation in the wild prior to remediation. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
-          },
-          {
-            "type": "table",
-            "columns": [
-              "Field",
-              "Status"
-            ],
-            "rows": [
-              [
-                "EPSS / percentile",
-                "0.4% probability / 28th percentile (FIRST EPSS)"
-              ],
-              [
-                "CISA KEV",
-                "Not listed in latest verified baseline"
-              ],
-              [
-                "Exploitation",
-                "Described in its CVE record as exploited in the wild (not yet corroborated by CISA KEV, Project Zero, EUVD or VulnCheck); independently corroborated victim evidence not established"
-              ],
-              [
-                "Public exploit",
-                "No public exploit or proof-of-concept identified in tracked sources"
-              ],
-              [
-                "Mitigation",
-                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; investigate for signs of prior compromise"
-              ]
-            ]
+            "text": "EPSS: 0.7% probability / 53rd percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
           },
           {
             "type": "p",
-            "text": "**CVE-2026-80279 - CVE-2026-80279 authorization bypass (CVSS 9.3).** Due to missing authorization on Elecq’s cloud platform, the PIN code of a charging station could be retrieved based on its serial number. The issues were identified through coordinated testing by ElaadNL. There is no indication of exploitation in the wild prior to remediation. The affected Elecq Cloud Platform API has since been fixed in production for all users. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
-          },
-          {
-            "type": "table",
-            "columns": [
-              "Field",
-              "Status"
-            ],
-            "rows": [
-              [
-                "EPSS / percentile",
-                "0.4% probability / 28th percentile (FIRST EPSS)"
-              ],
-              [
-                "CISA KEV",
-                "Not listed in latest verified baseline"
-              ],
-              [
-                "Exploitation",
-                "Described in its CVE record as exploited in the wild (not yet corroborated by CISA KEV, Project Zero, EUVD or VulnCheck); independently corroborated victim evidence not established"
-              ],
-              [
-                "Public exploit",
-                "No public exploit or proof-of-concept identified in tracked sources"
-              ],
-              [
-                "Mitigation",
-                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; investigate for signs of prior compromise"
-              ]
-            ]
+            "text": "**CVE-2026-139877 - Connection SQL injection (CVSS 9.1).** mysql2 before 3.25.0 contains an sql injection vulnerability in Connection.format() and Connection.escape() because quotes are always backslash-escaped regardless of session SQL mode. When NO_BACKSLASH_ESCAPES is enabled, attackers can pass crafted values through ? placeholders in connection.query() to close string literals and append SQL, disclosing or modifying data. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "p",
-            "text": "**CVE-2026-138286 - CVE-2026-138286 authentication bypass (CVSS 10).** A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is possible to launch the attack remotely. Upgrading to version 0.2.0 is sufficient to fix this issue. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
-          },
-          {
-            "type": "p",
-            "text": "EPSS: 1.5% probability / 74th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
-          },
-          {
-            "type": "p",
-            "text": "**CVE-2026-138223 - CVE-2026-138223 template injection (CVSS 10).** A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper neutralization of special elements used in a template engine. The attack can be initiated remotely. Upgrading to version 1.7.13 will fix this issue. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
-          },
-          {
-            "type": "p",
-            "text": "EPSS: 1.0% probability / 62nd percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
-          },
-          {
-            "type": "p",
-            "text": "Also prioritized: CVE-2026-138445 (Umami, urgent). Details are in the Vulnerability Validation catalog."
+            "text": "EPSS: 0.6% probability / 51st percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
           }
         ]
       },
@@ -531,15 +664,15 @@
         "blocks": [
           {
             "type": "p",
-            "text": "CVE-2026-61500 (Rejetto HTTP File Server (HFS)): listed in CISA KEV on 2026-11-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-11-30. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-125160 (TYPO3 CMS): listed in CISA KEV on 2026-11-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-11-30. No named actor, verified victim count or campaign is established in tracked sources. No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds."
+            "text": "No new zero-day or in-the-wild exploitation reports beyond CISA KEV were identified for newly prioritized CVEs in tracked sources (Google Project Zero, ENISA EUVD, VulnCheck KEV). No reliable campaign-specific IP addresses, hashes or domains were identified."
           },
           {
             "type": "p",
-            "text": "CISA added 2 vulnerabilities to the KEV catalog in the reporting window: Rejetto HTTP File Server (HFS) and TYPO3 TYPO3 CMS. The federal remediation deadline is **December 3, 2026** (latest December 14, 2026). This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+            "text": "No new CISA KEV additions were verified in the reporting window. The latest additions remain the 2 entries added November 30, 2026: TYPO3 TYPO3 CMS and Rejetto HTTP File Server (HFS). The federal remediation deadline for those entries is **December 3, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
           },
           {
             "type": "p",
-            "text": "**Defensive hunting:** for Rejetto HTTP File Server (HFS) (CVE-2026-61500), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for TYPO3 CMS (CVE-2026-125160), review the affected service's logs for unusual requests and changes around the disclosure date; for CVE-2026-80278 (CVE-2026-80278), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for CVE-2026-80279 (CVE-2026-80279), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record."
+            "text": "**Defensive hunting:** for CVE-2026-125615 (CVE-2026-125615), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for WP Remote Users Sync WordPress plugin (CVE-2026-124997), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for Connection (CVE-2026-139877), review database errors and anomalous queries originating from the application."
           }
         ]
       },
@@ -558,31 +691,31 @@
             "rows": [
               [
                 "Healthcare / medical imaging",
-                "Possible CVE-2026-138223, CVE-2026-138286 and CVE-2026-80278 exposure; targeting unknown"
+                "Possible CVE-2026-125615, Connection and WP Remote Users Sync WordPress plugin exposure; targeting unknown"
               ],
               [
                 "Education / research",
-                "Possible CVE-2026-138223, CVE-2026-138286 and CVE-2026-80278 exposure; targeting unknown"
+                "Possible CVE-2026-125615, Connection and WP Remote Users Sync WordPress plugin exposure; targeting unknown"
               ],
               [
                 "Technology / software",
-                "Potential CVE-2026-138223, CVE-2026-138286, CVE-2026-80278 and CVE-2026-80279 dependency exposure"
+                "Potential CVE-2026-125615, Connection and WP Remote Users Sync WordPress plugin dependency exposure"
               ],
               [
                 "Government / defense",
-                "Possible CVE-2026-138223, CVE-2026-138286 and CVE-2026-80278 exposure; no new sector-specific targeting confirmed"
+                "Possible CVE-2026-125615, Connection and WP Remote Users Sync WordPress plugin exposure; no new sector-specific targeting confirmed"
               ],
               [
                 "Financial services",
-                "Possible CVE-2026-138223, CVE-2026-138286 and CVE-2026-80278 exposure; targeting unknown"
+                "Possible CVE-2026-125615, Connection and WP Remote Users Sync WordPress plugin exposure; targeting unknown"
               ],
               [
                 "Manufacturing / energy / utilities",
-                "Possible CVE-2026-138223, CVE-2026-138286 and CVE-2026-80278 exposure; targeting unknown"
+                "Possible CVE-2026-125615, Connection and WP Remote Users Sync WordPress plugin exposure; targeting unknown"
               ],
               [
                 "Retail / transportation",
-                "Possible CVE-2026-138223, CVE-2026-138286 and CVE-2026-80278 exposure; targeting unknown"
+                "Possible CVE-2026-125615, Connection and WP Remote Users Sync WordPress plugin exposure; targeting unknown"
               ]
             ]
           },
@@ -606,34 +739,22 @@
             ],
             "rows": [
               [
-                "Rejetto HTTP File Server (HFS) operators",
-                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
-              ],
-              [
-                "TYPO3 CMS operators",
-                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
-              ],
-              [
-                "CVE-2026-80278 operators",
-                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
-              ],
-              [
-                "CVE-2026-80279 operators",
-                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
-              ],
-              [
-                "CVE-2026-138286 operators",
+                "CVE-2026-125615 operators",
                 "No confirmed malicious exploitation or attribution."
               ],
               [
-                "CVE-2026-138223 operators",
+                "WP Remote Users Sync WordPress plugin operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "Connection operators",
                 "No confirmed malicious exploitation or attribution."
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Rejetto HTTP File Server (HFS), TYPO3 CMS, CVE-2026-80278 and CVE-2026-80279 services. These mappings support defensive detection and do not establish actor attribution."
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed CVE-2026-125615, WP Remote Users Sync WordPress plugin and Connection services. These mappings support defensive detection and do not establish actor attribution."
           }
         ]
       },
@@ -653,37 +774,22 @@
             "rows": [
               [
                 "Emergency",
-                "Rejetto HTTP File Server (HFS) (CVE-2026-61500) reachable from untrusted networks",
-                "Isolate immediately; investigate and mitigate within 24 hours"
-              ],
-              [
-                "Emergency",
-                "TYPO3 CMS (CVE-2026-125160) reachable from untrusted networks",
-                "Isolate immediately; investigate and mitigate within 24 hours"
-              ],
-              [
-                "Emergency",
-                "CVE-2026-80278 reachable from untrusted networks",
-                "Isolate immediately; investigate and mitigate within 24 hours"
-              ],
-              [
-                "Emergency",
-                "CVE-2026-80279 reachable from untrusted networks",
-                "Isolate immediately; investigate and mitigate within 24 hours"
-              ],
-              [
-                "Emergency",
                 "Unremediated confirmed-exploited Danfoss AK-SM 800A Series, Drupal Core, Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router, Idunno AntiCsrf or Mitel MiCollab exposure",
                 "Immediate containment and applicable forensic triage"
               ],
               [
                 "Urgent",
-                "Vulnerable CVE-2026-138286 (CVE-2026-138286)",
+                "Vulnerable CVE-2026-125615 (CVE-2026-125615)",
                 "Apply applicable vendor fix in 24-72 hours"
               ],
               [
                 "Urgent",
-                "Vulnerable CVE-2026-138223 (CVE-2026-138223)",
+                "Vulnerable WP Remote Users Sync WordPress plugin (CVE-2026-124997)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Connection (CVE-2026-139877)",
                 "Apply applicable vendor fix in 24-72 hours"
               ],
               [
@@ -718,6 +824,34 @@
             ],
             "rows": [
               [
+                "Rejetto HTTP File Server (HFS) CVE-2026-61500",
+                "Fixed-version or patch reference added"
+              ],
+              [
+                "TYPO3 CMS CVE-2026-125160",
+                "Fixed-version or patch reference added"
+              ],
+              [
+                "CVE-2026-80278 CVE-2026-80278",
+                "No significant new development established since November 30"
+              ],
+              [
+                "CVE-2026-80279 CVE-2026-80279",
+                "No significant new development established since November 30"
+              ],
+              [
+                "CVE-2026-138286 CVE-2026-138286",
+                "No significant new development established since November 30"
+              ],
+              [
+                "CVE-2026-138223 CVE-2026-138223",
+                "No significant new development established since November 30"
+              ],
+              [
+                "Umami CVE-2026-138445",
+                "No significant new development established since November 30"
+              ],
+              [
                 "D-Link R15 CVE-2026-138165",
                 "No significant new development established since November 29"
               ],
@@ -728,34 +862,6 @@
               [
                 "Tenda AC10U CVE-2026-138082",
                 "No significant new development established since November 29"
-              ],
-              [
-                "TRENDnet TEW-751DR CVE-2026-138005",
-                "No significant new development established since November 28"
-              ],
-              [
-                "Platform CVE-2026-137721",
-                "No significant new development established since November 28"
-              ],
-              [
-                "Platform CVE-2026-137723",
-                "No significant new development established since November 28"
-              ],
-              [
-                "Drupal Core CVE-2026-136716",
-                "No significant new development established since November 27"
-              ],
-              [
-                "OSGeo GeoServer CVE-2026-120705",
-                "Exploitation now reported by ENISA EUVD; NVD scored it CVSS 8.6; fixed-version or patch reference added"
-              ],
-              [
-                "OSGeo GeoServer CVE-2026-129243",
-                "Exploitation now reported by ENISA EUVD; NVD scored it CVSS 8.8; fixed-version or patch reference added"
-              ],
-              [
-                "VMware Directory Service CVE-2026-123903",
-                "No significant new development established since November 27"
               ]
             ]
           }
@@ -764,28 +870,16 @@
     ],
     "references": [
       {
-        "label": "CVE-2026-61500 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+        "label": "CVE-2026-125615 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
       },
       {
-        "label": "CVE-2026-125160 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+        "label": "CVE-2026-124997 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124997"
       },
       {
-        "label": "CVE-2026-80278 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80278"
-      },
-      {
-        "label": "CVE-2026-80279 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80279"
-      },
-      {
-        "label": "CVE-2026-138286 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286"
-      },
-      {
-        "label": "CVE-2026-138223 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223"
+        "label": "CVE-2026-139877 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139877"
       },
       {
         "label": "CISA KEV catalog",
@@ -796,17 +890,13 @@
         "url": "https://www.first.org/epss/"
       }
     ],
-    "footer": "Enterprise Cyber Threat Intelligence | 30 Nov 2026",
+    "footer": "Enterprise Cyber Threat Intelligence | 2 Dec 2026",
     "reviewedBy": null,
-    "generatedAt": "2026-11-30T23:48:57Z",
+    "generatedAt": "2026-12-02T11:59:51Z",
     "prioritized": [
-      "CVE-2026-61500",
-      "CVE-2026-125160",
-      "CVE-2026-80278",
-      "CVE-2026-80279",
-      "CVE-2026-138286",
-      "CVE-2026-138223",
-      "CVE-2026-138445"
+      "CVE-2026-125615",
+      "CVE-2026-124997",
+      "CVE-2026-139877"
     ]
   }
 }

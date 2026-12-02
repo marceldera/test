@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "month": "2026-12",
+  "complete": false,
+  "updatedAt": "2026-12-02T11:58:14Z",
+  "metrics": [
+    {
+      "id": "kev_added",
+      "label": "New KEV entries",
+      "value": 0,
+      "rule": "CVE entries whose CISA dateAdded falls in the month.",
+      "source": "CISA KEV",
+      "window": "2026-12-01 to 2026-12-02 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-02T11:58:14Z"
+    },
+    {
+      "id": "vendors",
+      "label": "Distinct vendors",
+      "value": 0,
+      "rule": "Unique vendorProject values among the month’s KEV entries.",
+      "source": "CISA KEV",
+      "window": "2026-12-01 to 2026-12-02 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-02T11:58:14Z"
+    },
+    {
+      "id": "ransomware",
+      "label": "Known ransomware use",
+      "value": 0,
+      "rule": "Month’s KEV entries where CISA sets knownRansomwareCampaignUse = Known.",
+      "source": "CISA KEV",
+      "window": "2026-12-01 to 2026-12-02 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-02T11:58:14Z"
+    },
+    {
+      "id": "epss90",
+      "label": "EPSS ≥ 90th percentile",
+      "value": 0,
+      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-01).",
+      "source": "FIRST EPSS",
+      "window": "2026-12-01 to 2026-12-02 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-02T11:58:14Z"
+    }
+  ],
+  "notice": "These are CISA KEV catalog counts, not a count of total cyber incidents.",
+  "events": [],
+  "report": {
+    "version": 1,
+    "kind": "monthly",
+    "title": [
+      "MONTHLY ENTERPRISE CYBERSECURITY",
+      "THREAT INTELLIGENCE SUMMARY"
+    ],
+    "dateLabel": "December 2026",
+    "window": "Reporting period: December 1-2, 2026 (month to date)",
+    "prepared": "Automated summary, refreshed daily at 7:00 AM ET",
+    "sourceNote": "Compiled automatically from CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, VulnCheck, Metasploit, Exploit-DB, PoC-in-GitHub and MITRE ATT&CK. Counts are catalog counts, not a count of cyber incidents; anything the sources do not establish is stated as not established.",
+    "sections": [
+      {
+        "id": "summary",
+        "num": 1,
+        "title": "Executive Intelligence Summary",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "No CISA KEV additions or other exploited-vulnerability reports were recorded for December 2026 yet."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Metric",
+              "Value"
+            ],
+            "rows": [
+              [
+                "New KEV entries",
+                "0"
+              ],
+              [
+                "Distinct vendors",
+                "0"
+              ],
+              [
+                "Known ransomware use",
+                "0"
+              ],
+              [
+                "EPSS ≥ 90th percentile",
+                "0 of the month's KEV entries"
+              ],
+              [
+                "Exploited or zero-day outside KEV",
+                "0 (Project Zero, ENISA EUVD, VulnCheck)"
+              ],
+              [
+                "Public exploit code referenced",
+                "0 of the month's KEV entries"
+              ],
+              [
+                "CVEs published to NVD",
+                "864 (348 High/Critical)"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "These are CISA KEV catalog counts, not a count of total cyber incidents."
+          },
+          {
+            "type": "p",
+            "text": "**Top five actions:** (1) Confirm remediation of CISA KEV entries in scope for your environment; (2) review EPSS movers for internet-facing assets."
+          }
+        ]
+      },
+      {
+        "id": "critical",
+        "num": 2,
+        "title": "Most Significant Vulnerabilities",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "No exploited vulnerabilities were recorded for December 2026 yet."
+          }
+        ]
+      },
+      {
+        "id": "exploitation",
+        "num": 3,
+        "title": "Exploitation and Zero-Day Activity",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds. Victim counts and campaign scope are not established unless cited in section 5."
+          }
+        ]
+      },
+      {
+        "id": "industry",
+        "num": 4,
+        "title": "Vendor and Industry Concentration",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Industry / market",
+              "Observed activity vs. possible exposure"
+            ],
+            "rows": [
+              [
+                "Healthcare / medical imaging",
+                "No newly prioritized exposure identified; targeting unknown"
+              ],
+              [
+                "Education / research",
+                "No newly prioritized exposure identified; targeting unknown"
+              ],
+              [
+                "Technology / software",
+                "No newly prioritized product exposure"
+              ],
+              [
+                "Government / defense",
+                "No newly prioritized exposure identified; targeting unknown"
+              ],
+              [
+                "Financial services",
+                "No newly prioritized exposure identified; targeting unknown"
+              ],
+              [
+                "Manufacturing / energy / utilities",
+                "No newly prioritized exposure identified; targeting unknown"
+              ],
+              [
+                "Retail / transportation",
+                "No newly prioritized exposure identified; targeting unknown"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Geography and organization-size targeting were not reliably established. Product use indicates possible exposure, not observed attacker selection."
+          }
+        ]
+      },
+      {
+        "id": "actors",
+        "num": 5,
+        "title": "Threat Actor Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Actor / cluster",
+              "Attribution and activity"
+            ],
+            "rows": [
+              [
+                "None",
+                "No exploited CVEs recorded."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**MITRE ATT&CK defensive mapping:** No ATT&CK technique mappings published yet for this month's CVEs. These mappings support defensive detection and do not establish actor attribution."
+          }
+        ]
+      },
+      {
+        "id": "remediation",
+        "num": 6,
+        "title": "Enterprise Risk and Remediation Decisions",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Priority",
+              "Scenario",
+              "Suggested window"
+            ],
+            "rows": [
+              [
+                "Routine",
+                "Affected but effectively restricted software",
+                "Controlled maintenance window"
+              ],
+              [
+                "Monitor",
+                "Verified fixed or nonaffected software",
+                "Watch for material new evidence"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Federal due dates apply to covered agencies under applicable requirements; they are not a universal private-sector mandate. Response windows are recommendations, not mandatory policy."
+          }
+        ]
+      },
+      {
+        "id": "chronology",
+        "num": 7,
+        "title": "Monthly Chronology",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "No exploitation events recorded for this month yet."
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "FIRST EPSS",
+        "url": "https://www.first.org/epss/"
+      }
+    ],
+    "footer": "Enterprise Cyber Threat Intelligence | December 2026",
+    "generatedAt": "2026-12-02T11:59:52Z"
+  }
+}
