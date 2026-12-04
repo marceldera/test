@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "month": "2026-12",
   "complete": false,
-  "updatedAt": "2026-12-03T12:57:32Z",
+  "updatedAt": "2026-12-04T19:29:00Z",
   "metrics": [
     {
       "id": "kev_added",
       "label": "New KEV entries",
-      "value": 0,
+      "value": 1,
       "rule": "CVE entries whose CISA dateAdded falls in the month.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-03 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-03T12:57:32Z"
+      "window": "2026-12-01 to 2026-12-04 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-04T19:29:00Z"
     },
     {
       "id": "vendors",
       "label": "Distinct vendors",
-      "value": 0,
+      "value": 1,
       "rule": "Unique vendorProject values among the month’s KEV entries.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-03 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-03T12:57:32Z"
+      "window": "2026-12-01 to 2026-12-04 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-04T19:29:00Z"
     },
     {
       "id": "ransomware",
@@ -28,21 +28,33 @@
       "value": 0,
       "rule": "Month’s KEV entries where CISA sets knownRansomwareCampaignUse = Known.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-03 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-03T12:57:32Z"
+      "window": "2026-12-01 to 2026-12-04 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-04T19:29:00Z"
     },
     {
       "id": "epss90",
       "label": "EPSS ≥ 90th percentile",
       "value": 0,
-      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-02).",
+      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-04).",
       "source": "FIRST EPSS",
-      "window": "2026-12-01 to 2026-12-03 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-03T12:57:32Z"
+      "window": "2026-12-01 to 2026-12-04 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-04T19:29:00Z"
     }
   ],
   "notice": "These are CISA KEV catalog counts, not a count of total cyber incidents.",
-  "events": [],
+  "events": [
+    {
+      "date": "2026-12-03",
+      "cve": "CVE-2026-87887",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "concern": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.79733,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    }
+  ],
   "report": {
     "version": 1,
     "kind": "monthly",
@@ -51,7 +63,7 @@
       "THREAT INTELLIGENCE SUMMARY"
     ],
     "dateLabel": "December 2026",
-    "window": "Reporting period: December 1-3, 2026 (month to date)",
+    "window": "Reporting period: December 1-4, 2026 (month to date)",
     "prepared": "Automated summary, refreshed daily at 7:00 AM ET",
     "sourceNote": "Compiled automatically from CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, VulnCheck, Metasploit, Exploit-DB, PoC-in-GitHub and MITRE ATT&CK. Counts are catalog counts, not a count of cyber incidents; anything the sources do not establish is stated as not established.",
     "sections": [
@@ -63,7 +75,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "No CISA KEV additions or other exploited-vulnerability reports were recorded for December 2026 yet."
+            "text": "CISA added **1 vulnerability** to the KEV catalog in December 2026 (month to date through December 4, 2026), spanning 1 vendor. The highest-likelihood additions by EPSS were **CVE-2026-87887 (Acronis Backup)**."
           },
           {
             "type": "table",
@@ -74,11 +86,11 @@
             "rows": [
               [
                 "New KEV entries",
-                "0"
+                "1"
               ],
               [
                 "Distinct vendors",
-                "0"
+                "1"
               ],
               [
                 "Known ransomware use",
@@ -98,7 +110,7 @@
               ],
               [
                 "CVEs published to NVD",
-                "2,317 (705 High/Critical)"
+                "3,061 (1,102 High/Critical)"
               ]
             ]
           },
@@ -108,7 +120,7 @@
           },
           {
             "type": "p",
-            "text": "**Top five actions:** (1) Confirm remediation of CISA KEV entries in scope for your environment; (2) review EPSS movers for internet-facing assets."
+            "text": "**Top five actions:** (1) Isolate or patch exposed Acronis Backup (CVE-2026-87887); (2) examine Acronis Backup hosts for unauthorized administrative access and configuration changes."
           }
         ]
       },
@@ -119,8 +131,25 @@
         "source": "generated",
         "blocks": [
           {
+            "type": "table",
+            "columns": [
+              "CVE",
+              "Product",
+              "Issue",
+              "Status"
+            ],
+            "rows": [
+              [
+                "CVE-2026-87887",
+                "Acronis Backup",
+                "incorrect authorization",
+                "CISA KEV 2026-12-03; ENISA EUVD; EPSS 79th pct; no public exploit identified"
+              ]
+            ]
+          },
+          {
             "type": "p",
-            "text": "No exploited vulnerabilities were recorded for December 2026 yet."
+            "text": "**CVE-2026-87887 - Acronis Backup incorrect authorization (CVSS 7.5).** Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659. Fixed version (first unaffected release per NVD ranges): acronis backup 1.8.12, acronis backup 1.9.3. Attack path: network-accessible; no authentication required; no user interaction required."
           }
         ]
       },
@@ -132,7 +161,15 @@
         "blocks": [
           {
             "type": "p",
+            "text": "KEV additions by week: week of Nov 30: 1."
+          },
+          {
+            "type": "p",
             "text": "No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds. Victim counts and campaign scope are not established unless cited in section 5."
+          },
+          {
+            "type": "p",
+            "text": "**Defensive hunting focus:** unauthorized administrative access and configuration changes (1 CVEs)."
           }
         ]
       },
@@ -145,37 +182,52 @@
           {
             "type": "table",
             "columns": [
+              "Vendor",
+              "KEV entries",
+              "Products"
+            ],
+            "rows": [
+              [
+                "Acronis",
+                "1",
+                "Acronis Backup"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
               "Industry / market",
               "Observed activity vs. possible exposure"
             ],
             "rows": [
               [
                 "Healthcare / medical imaging",
-                "No newly prioritized exposure identified; targeting unknown"
+                "Possible Acronis Backup exposure; targeting unknown"
               ],
               [
                 "Education / research",
-                "No newly prioritized exposure identified; targeting unknown"
+                "Possible Acronis Backup exposure; targeting unknown"
               ],
               [
                 "Technology / software",
-                "No newly prioritized product exposure"
+                "Potential Acronis Backup dependency exposure"
               ],
               [
                 "Government / defense",
-                "No newly prioritized exposure identified; targeting unknown"
+                "Possible Acronis Backup exposure; no new sector-specific targeting confirmed"
               ],
               [
                 "Financial services",
-                "No newly prioritized exposure identified; targeting unknown"
+                "Possible Acronis Backup exposure; targeting unknown"
               ],
               [
                 "Manufacturing / energy / utilities",
-                "No newly prioritized exposure identified; targeting unknown"
+                "Possible Acronis Backup exposure; targeting unknown"
               ],
               [
                 "Retail / transportation",
-                "No newly prioritized exposure identified; targeting unknown"
+                "Possible Acronis Backup exposure; targeting unknown"
               ]
             ]
           },
@@ -199,8 +251,8 @@
             ],
             "rows": [
               [
-                "None",
-                "No exploited CVEs recorded."
+                "Remaining 1 exploited CVE",
+                "Unknown; identity, motivation and geographic targeting not established in tracked sources."
               ]
             ]
           },
@@ -225,6 +277,11 @@
             ],
             "rows": [
               [
+                "Emergency",
+                "Unremediated internet-facing Acronis Backup",
+                "Immediate containment and applicable forensic triage"
+              ],
+              [
                 "Routine",
                 "Affected but effectively restricted software",
                 "Controlled maintenance window"
@@ -233,6 +290,21 @@
                 "Monitor",
                 "Verified fixed or nonaffected software",
                 "Watch for material new evidence"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Federal due date",
+              "CVE",
+              "Product"
+            ],
+            "rows": [
+              [
+                "December 17, 2026",
+                "CVE-2026-87887",
+                "Acronis Backup"
               ]
             ]
           },
@@ -249,13 +321,28 @@
         "source": "generated",
         "blocks": [
           {
-            "type": "p",
-            "text": "No exploitation events recorded for this month yet."
+            "type": "table",
+            "columns": [
+              "Date",
+              "CVE",
+              "Development"
+            ],
+            "rows": [
+              [
+                "2026-12-03",
+                "CVE-2026-87887",
+                "Acronis Acronis Backup Incorrect Authorization Vulnerability"
+              ]
+            ]
           }
         ]
       }
     ],
     "references": [
+      {
+        "label": "Acronis Backup vendor advisory",
+        "url": "https://security-advisory.acronis.com/advisories/SEC-12645"
+      },
       {
         "label": "CISA KEV catalog",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
@@ -266,6 +353,6 @@
       }
     ],
     "footer": "Enterprise Cyber Threat Intelligence | December 2026",
-    "generatedAt": "2026-12-03T13:00:04Z"
+    "generatedAt": "2026-12-04T19:31:30Z"
   }
 }

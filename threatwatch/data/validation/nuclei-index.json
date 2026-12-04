@@ -1,8 +1,8 @@
 {
   "repo": "projectdiscovery/nuclei-templates",
-  "commit": "cd16b85",
-  "indexedAt": "2026-12-03T12:57:34Z",
-  "count": 4971,
+  "commit": "0790c92",
+  "indexedAt": "2026-12-04T19:29:03Z",
+  "count": 4982,
   "templates": {
     "CVE-2014-0160": [
       {
@@ -37948,24 +37948,6 @@
         "reviewNote": null
       }
     ],
-    "CVE-2022-24816": [
-      {
-        "method": "nuclei",
-        "id": "CVE-2022-24816",
-        "name": "GeoServer <1.2.2 - Remote Code Execution",
-        "path": "http/cves/2022/CVE-2022-24816.yaml",
-        "protocol": "http",
-        "publisher": "ProjectDiscovery nuclei-templates (community)",
-        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2022/CVE-2022-24816.yaml",
-        "templateSeverity": "critical",
-        "upstreamVerified": true,
-        "invasiveness": "safe-probe",
-        "outOfBand": false,
-        "reviewStatus": "unreviewed",
-        "lastReviewed": null,
-        "reviewNote": null
-      }
-    ],
     "CVE-2022-24819": [
       {
         "method": "nuclei",
@@ -39057,6 +39039,24 @@
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2022/CVE-2022-27985.yaml",
         "templateSeverity": "critical",
         "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2022-28005": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2022-28005",
+        "name": "3CX Management Console - Local File Inclusion",
+        "path": "http/cves/2022/CVE-2022-28005.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2022/CVE-2022-28005.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": false,
         "invasiveness": "safe-probe",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
@@ -49162,6 +49162,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2023-35042": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2023-35042",
+        "name": "GeoServer <1.2.2 - Remote Code Execution",
+        "path": "http/cves/2023/CVE-2023-35042.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2023/CVE-2023-35042.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2023-35078": [
       {
         "method": "nuclei",
@@ -58828,6 +58846,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2024-30265": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2024-30265",
+        "name": "Collabora Online - File Inclusion",
+        "path": "http/cves/2024/CVE-2024-30265.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2024/CVE-2024-30265.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2024-30269": [
       {
         "method": "nuclei",
@@ -60934,6 +60970,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2024-39205": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2024-39205",
+        "name": "pyLoad <= 0.5.0b3.dev85 - Remote Code Execution",
+        "path": "http/cves/2024/CVE-2024-39205.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2024/CVE-2024-39205.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": false,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2024-3922": [
       {
         "method": "nuclei",
@@ -62241,6 +62295,24 @@
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2024/CVE-2024-47533.yaml",
         "templateSeverity": "critical",
         "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2024-47769": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2024-47769",
+        "name": "IDURAR ERP CRM < 2.1.0 - Path Traversal",
+        "path": "http/cves/2024/CVE-2024-47769.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2024/CVE-2024-47769.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": false,
         "invasiveness": "safe-probe",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
@@ -72112,6 +72184,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2025-57773": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2025-57773",
+        "name": "DataEase - JNDI Injection",
+        "path": "http/cves/2025/CVE-2025-57773.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-57773.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": true,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2025-57788": [
       {
         "method": "nuclei",
@@ -72220,6 +72310,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2025-58045": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2025-58045",
+        "name": "Dataease - Server Side Request Forgery",
+        "path": "http/cves/2025/CVE-2025-58045.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-58045.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": true,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2025-58179": [
       {
         "method": "nuclei",
@@ -72305,6 +72413,24 @@
         "upstreamVerified": false,
         "invasiveness": "safe-probe",
         "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2025-58748": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2025-58748",
+        "name": "Dataease - Remote Code Execution",
+        "path": "http/cves/2025/CVE-2025-58748.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-58748.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": true,
         "reviewStatus": "unreviewed",
         "lastReviewed": null,
         "reviewNote": null
@@ -73147,6 +73273,24 @@
         "protocol": "http",
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-68043.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2025-68155": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2025-68155",
+        "name": "Vite RSC Plugin <= 0.5.7 - Arbitrary File Read",
+        "path": "http/cves/2025/CVE-2025-68155.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-68155.yaml",
         "templateSeverity": "high",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
@@ -76198,6 +76342,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-126752": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-126752",
+        "name": "Dagu - Command Injection",
+        "path": "http/cves/2026/CVE-2026-126752.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-126752.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": true,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-126997": [
       {
         "method": "nuclei",
@@ -76748,6 +76910,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-134748.yaml",
         "templateSeverity": "medium",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-135273": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-135273",
+        "name": "WP Directory Kit - SQL Injection",
+        "path": "http/cves/2026/CVE-2026-135273.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-135273.yaml",
+        "templateSeverity": "high",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
@@ -77792,6 +77972,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-21589.yaml",
         "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-21606": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-21606",
+        "name": "Atlassian Jira Software Data Center - Unauthenticated Path Traversal",
+        "path": "http/cves/2026/CVE-2026-21606.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-21606.yaml",
+        "templateSeverity": "high",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,

@@ -1,49 +1,129 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-03",
-  "publishedAt": "2026-12-03T12:57:32Z",
+  "edition": "2026-12-04",
+  "publishedAt": "2026-12-04T19:29:00Z",
   "window": {
-    "start": "2026-12-02T11:58:14Z",
-    "end": "2026-12-03T12:57:32Z",
+    "start": "2026-12-03T12:57:32Z",
+    "end": "2026-12-04T19:29:00Z",
     "note": "KEV additions not present in the previous edition’s catalog snapshot."
   },
   "executive": {
-    "summary": "CISA published no new Known Exploited Vulnerabilities since the previous edition. That does not mean no new threats emerged — KEV is one confirmed-exploitation source, and campaigns or zero-days outside it are not covered by today’s automated feeds.",
+    "summary": "CISA added 1 vulnerability to the Known Exploited Vulnerabilities catalog since the previous edition, affecting Acronis. 1 meet the emergency criteria (confirmed exploitation plus critical severity or unauthenticated network exposure).",
     "summarySource": "generated",
     "counts": {
-      "kevAdded": 0,
+      "kevAdded": 1,
       "kevRansomware": 0,
-      "emergency": 0,
+      "emergency": 1,
       "urgent": 0,
-      "criticalHigh": 0,
-      "materialChanges": 2,
-      "kevTotal": 1810
+      "criticalHigh": 1,
+      "materialChanges": 4,
+      "kevTotal": 1811
     },
     "developments": [
-      "CVE-2026-19490: EPSS rose from 0.33 to 0.74 (score date 2026-12-02).",
-      "CVE-2026-119977: EPSS rose from 0.08 to 0.57 (score date 2026-12-02)."
+      "CVE-2026-87887 — Acronis Acronis Backup: Acronis Acronis Backup Incorrect Authorization Vulnerability (emergency)",
+      "CVE-2026-76504: EPSS rose from 0.44 to 0.64 (score date 2026-12-04).",
+      "CVE-2026-61500: EPSS rose from 0.06 to 0.55 (score date 2026-12-04)."
     ]
   },
   "kevLatest": {
-    "date": "2026-11-30",
-    "dueDate": "2026-12-03",
-    "catalogVersion": "2026.11.30",
-    "released": "2026-11-30T19:44:39.2733Z",
+    "date": "2026-12-03",
+    "dueDate": "2026-12-17",
+    "catalogVersion": "2026.12.03",
+    "released": "2026-12-03T17:50:29.3601Z",
     "items": [
       {
-        "cve": "CVE-2026-125160",
-        "vendor": "TYPO3",
-        "product": "TYPO3 CMS"
-      },
-      {
-        "cve": "CVE-2026-61500",
-        "vendor": "Rejetto",
-        "product": "HTTP File Server (HFS)"
+        "cve": "CVE-2026-87887",
+        "vendor": "Acronis",
+        "product": "Acronis Backup"
       }
     ]
   },
-  "actions": [],
-  "cves": [],
+  "actions": [
+    {
+      "rank": 1,
+      "cve": "CVE-2026-87887",
+      "priority": "emergency",
+      "title": "Patch or mitigate Acronis Acronis Backup (CVE-2026-87887)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 3.0 7.5; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal Acronis Acronis Backup instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-17."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+        "https://www.first.org/epss/"
+      ]
+    }
+  ],
+  "cves": [
+    {
+      "cve": "CVE-2026-87887",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+      "kev": {
+        "dateAdded": "2026-12-03",
+        "dueDate": "2026-12-17",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "3.0",
+        "score": 7.5,
+        "severity": "HIGH",
+        "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "NONE",
+        "source": "security@acronis.com"
+      },
+      "epss": {
+        "score": 0.01841,
+        "percentile": 0.79733,
+        "date": "2026-12-04"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-863"
+      ],
+      "nvdStatus": "Analyzed",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.0 7.5; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://security-advisory.acronis.com/advisories/SEC-12645"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    }
+  ],
   "overflow": 0,
   "campaigns": {
     "status": "not_covered",
@@ -62,7 +142,9 @@
   },
   "remediation": {
     "groups": {
-      "emergency": [],
+      "emergency": [
+        "CVE-2026-87887"
+      ],
       "urgent": [],
       "routine": [],
       "monitor": []
@@ -76,37 +158,52 @@
   },
   "changes": [
     {
-      "cve": "CVE-2026-19490",
-      "type": "epss_change",
-      "detail": "EPSS rose from 0.33 to 0.74 (score date 2026-12-02)."
+      "cve": "CVE-2026-87887",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-03."
     },
     {
-      "cve": "CVE-2026-119977",
+      "cve": "CVE-2026-76504",
       "type": "epss_change",
-      "detail": "EPSS rose from 0.08 to 0.57 (score date 2026-12-02)."
+      "detail": "EPSS rose from 0.44 to 0.64 (score date 2026-12-04)."
+    },
+    {
+      "cve": "CVE-2026-61500",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.06 to 0.55 (score date 2026-12-04)."
+    },
+    {
+      "cve": "CVE-2026-59822",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.01 to 0.14 (score date 2026-12-04)."
+    },
+    {
+      "cve": "CVE-2026-55255",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.31 to 0.69 (score date 2026-12-04)."
     }
   ],
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "version": "2026.11.30",
-      "released": "2026-11-30T19:44:39.2733Z",
-      "fetchedAt": "2026-12-03T12:57:33Z",
+      "version": "2026.12.03",
+      "released": "2026-12-03T17:50:29.3601Z",
+      "fetchedAt": "2026-12-04T19:29:01Z",
       "status": "ok"
     },
     {
       "name": "FIRST EPSS",
       "url": "https://www.first.org/epss/",
-      "fetchedAt": "2026-12-03T12:57:33Z",
+      "fetchedAt": "2026-12-04T19:29:01Z",
       "status": "ok",
       "note": "Probability estimate; not evidence of exploitation."
     },
     {
       "name": "NVD CVE API 2.0",
       "url": "https://nvd.nist.gov/",
-      "fetchedAt": "2026-12-03T12:57:33Z",
-      "status": "no data",
+      "fetchedAt": "2026-12-04T19:29:01Z",
+      "status": "ok",
       "note": "Enrichment can lag publication by days."
     }
   ],
@@ -121,7 +218,11 @@
       "Zero-days not yet in CISA KEV",
       "Vendor-specific fixed-version validation"
     ],
-    "unknownFields": [],
+    "unknownFields": [
+      "Affected versions",
+      "Exploit maturity",
+      "Fixed versions"
+    ],
     "editorial": {
       "present": false,
       "reviewedBy": null,
@@ -134,8 +235,8 @@
       "DAILY ENTERPRISE CYBERSECURITY",
       "THREAT INTELLIGENCE BRIEF"
     ],
-    "dateLabel": "Thursday, December 3, 2026",
-    "window": "Reporting window: December 2-3, 2026",
+    "dateLabel": "Friday, December 4, 2026",
+    "window": "Reporting window: December 3-4, 2026",
     "prepared": "Automated edition, issued 7:00 AM ET",
     "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
     "sections": [
@@ -147,7 +248,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "The leading newly prioritized issue is **CVE-2026-59417 (CVE-2026-59417)**, a critical security flaw. Malicious exploitation was not confirmed by tracked sources. No fixed release is mapped in NVD data yet. **CVE-2026-119231 (3D Print Pricing Calculator WordPress plugin)** is another important newly highlighted issue; malicious exploitation was not confirmed."
+            "text": "The leading newly prioritized issue is **CVE-2026-87887 (Acronis Backup)**, a high incorrect authorization flaw; it is listed in CISA KEV on 2026-12-03 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-03. A fixed release is identified (acronis backup 1.8.12). **CVE-2026-121835 (IBM AIX)** is another important newly highlighted issue; malicious exploitation was not confirmed."
           },
           {
             "type": "table",
@@ -158,29 +259,33 @@
             "rows": [
               [
                 "Newly prioritized CVEs",
-                "3: CVE-2026-59417, 3D Print Pricing Calculator WordPress plugin and CVE-2026-136666"
+                "4: Acronis Backup, IBM AIX, OnlyOffice and CVE-2026-141455"
               ],
               [
                 "Latest KEV baseline",
-                "1,810 (catalog version 2026.11.30, released 2026-11-30)"
+                "1,811 (catalog version 2026.12.03, released 2026-12-03)"
               ],
               [
                 "New KEV additions",
-                "None verified in reporting window"
+                "CVE-2026-87887 (Acronis Backup)"
+              ],
+              [
+                "New zero-day / in-the-wild reports",
+                "CVE-2026-87887 (Acronis Backup)"
               ],
               [
                 "Emergency candidates",
-                "None newly highlighted"
+                "1 newly highlighted: exposed Acronis Backup"
               ],
               [
                 "Complete worldwide High/Critical count",
-                "Not established; 441 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+                "Not established; 525 High/Critical CVEs published to NVD in the window (NVD-scored only)"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**Top five actions:** (1) Apply the vendor fix for CVE-2026-59417 (CVE-2026-59417); (2) apply the vendor fix for 3D Print Pricing Calculator WordPress plugin (CVE-2026-119231); (3) apply the vendor fix for CVE-2026-136666 (CVE-2026-136666); (4) close previously reported Project MONAI MONAI Label, Vates Xen Orchestra, N-able MailAssure and Idunno AntiCsrf KEV exposure; (5) examine CVE-2026-59417 hosts for unusual requests and changes."
+            "text": "**Top five actions:** (1) Isolate or patch exposed Acronis Backup (CVE-2026-87887); (2) apply the vendor fix for IBM AIX (CVE-2026-121835); (3) apply the vendor fix for OnlyOffice (CVE-2026-93646); (4) close previously reported Project MONAI MONAI Label, Vates Xen Orchestra, N-able MailAssure and Idunno AntiCsrf KEV exposure; (5) examine Acronis Backup hosts for unauthorized administrative access and configuration changes."
           }
         ]
       },
@@ -192,7 +297,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "**CVE-2026-59417 - CVE-2026-59417 vulnerability (CVSS 9.1).** Applications using spring-ai-redis-semantic-cache with a SemanticCacheAdvisor shared by more than one end user are vulnerable to cross-user information disclosure and cache poisoning. Cached responses were isolated only by the hash of the system prompt, with no user, session, or tenant dimension, so all users shared a single cache pool. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-87887 - Acronis Backup incorrect authorization (CVSS 7.5).** Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659. Affected releases (NVD): acronis backup < 1.8.12; acronis backup < 1.9.3; acronis backup = 1.9.3; +1 more. Fixed version (first unaffected release per NVD ranges): acronis backup 1.8.12, acronis backup 1.9.3. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "table",
@@ -203,41 +308,49 @@
             "rows": [
               [
                 "EPSS / percentile",
-                "0.6% probability / 48th percentile (FIRST EPSS)"
+                "1.8% probability / 79th percentile (FIRST EPSS)"
               ],
               [
                 "CISA KEV",
-                "Not listed in latest verified baseline"
+                "Listed 2026-12-03; federal due date 2026-12-17"
               ],
               [
                 "Exploitation",
-                "No malicious exploitation confirmed by tracked sources"
+                "Listed in CISA KEV on 2026-12-03 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-03; independently corroborated victim evidence not established"
               ],
               [
                 "Public exploit",
-                "Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified"
+                "No public exploit or proof-of-concept identified in tracked sources"
               ],
               [
                 "Mitigation",
-                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation"
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**CVE-2026-119231 - 3D Print Pricing Calculator WordPress plugin path traversal (CVSS 9.1).** The 3D Print Pricing Calculator plugin for WordPress is vulnerable to limited file deletion due to insufficient file path validation in the ppc3d_handle_file_upload function in all versions up to, and including, 1.4.8.9. This makes it possible for unauthenticated attackers to delete arbitrary files in the wp_upload_dir on the server. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-121835 - IBM AIX command injection (CVSS 9.8).** IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary commands due to improper neutralization of special elements used in an OS command. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "p",
-            "text": "EPSS: 1.1% probability / 66th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. No public exploit or proof-of-concept identified in tracked sources. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+            "text": "EPSS: 2.1% probability / 82nd percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. No public exploit or proof-of-concept identified in tracked sources. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
           },
           {
             "type": "p",
-            "text": "**CVE-2026-136666 - CVE-2026-136666 hard-coded credentials (CVSS 9.3).** WTW-NEKO provided by Wireless Tsukamoto CO., LTD. uses hard-coded credentials, which may allow an attacker to obtain administrative privileges on the affected product. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-93646 - OnlyOffice incorrect authorization (CVSS 9.8).** An authorization vulnerability in the OnlyOffice integration of Zimbra Collaboration Suite (ZCS) allows an editor-session JSON Web Token to authorize an arbitrary DocBuilder script. The service accepts the editor token under a shared signing key without checking that it grants access to DocBuilder. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "p",
-            "text": "EPSS: 0.6% probability / 47th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. No public exploit or proof-of-concept identified in tracked sources. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+            "text": "EPSS: 2.1% probability / 82nd percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. No public exploit or proof-of-concept identified in tracked sources. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-141455 - CVE-2026-141455 code injection (CVSS 9.8).** The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' parameter parameter. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 1.7% probability / 77th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. No public exploit or proof-of-concept identified in tracked sources. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
           }
         ]
       },
@@ -249,15 +362,15 @@
         "blocks": [
           {
             "type": "p",
-            "text": "No new zero-day or in-the-wild exploitation reports beyond CISA KEV were identified for newly prioritized CVEs in tracked sources (Google Project Zero, ENISA EUVD, VulnCheck KEV). No reliable campaign-specific IP addresses, hashes or domains were identified."
+            "text": "CVE-2026-87887 (Acronis Backup): listed in CISA KEV on 2026-12-03 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-03. No named actor, verified victim count or campaign is established in tracked sources. No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds."
           },
           {
             "type": "p",
-            "text": "No new CISA KEV additions were verified in the reporting window. The latest additions remain the 2 entries added November 30, 2026: TYPO3 TYPO3 CMS and Rejetto HTTP File Server (HFS). The federal remediation deadline for those entries is **December 3, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+            "text": "CISA added 1 vulnerability to the KEV catalog in the reporting window: Acronis Acronis Backup. The federal remediation deadline is **December 17, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
           },
           {
             "type": "p",
-            "text": "**Defensive hunting:** for CVE-2026-59417 (CVE-2026-59417), review the affected service's logs for unusual requests and changes around the disclosure date; for 3D Print Pricing Calculator WordPress plugin (CVE-2026-119231), inspect unexpected file writes outside the application's data directories, new web-accessible files, modified application code, altered SSH authorized_keys files and suspicious scheduled jobs; for CVE-2026-136666 (CVE-2026-136666), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record."
+            "text": "**Defensive hunting:** for Acronis Backup (CVE-2026-87887), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for IBM AIX (CVE-2026-121835), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for OnlyOffice (CVE-2026-93646), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for CVE-2026-141455 (CVE-2026-141455), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host."
           }
         ]
       },
@@ -276,31 +389,31 @@
             "rows": [
               [
                 "Healthcare / medical imaging",
-                "Possible 3D Print Pricing Calculator WordPress plugin, CVE-2026-136666 and CVE-2026-59417 exposure; targeting unknown"
+                "Possible Acronis Backup, CVE-2026-141455 and IBM AIX exposure; targeting unknown"
               ],
               [
                 "Education / research",
-                "Possible 3D Print Pricing Calculator WordPress plugin, CVE-2026-136666 and CVE-2026-59417 exposure; targeting unknown"
+                "Possible Acronis Backup, CVE-2026-141455 and IBM AIX exposure; targeting unknown"
               ],
               [
                 "Technology / software",
-                "Potential 3D Print Pricing Calculator WordPress plugin, CVE-2026-136666 and CVE-2026-59417 dependency exposure"
+                "Potential Acronis Backup, CVE-2026-141455, IBM AIX and OnlyOffice dependency exposure"
               ],
               [
                 "Government / defense",
-                "Possible 3D Print Pricing Calculator WordPress plugin, CVE-2026-136666 and CVE-2026-59417 exposure; no new sector-specific targeting confirmed"
+                "Possible Acronis Backup, CVE-2026-141455 and IBM AIX exposure; no new sector-specific targeting confirmed"
               ],
               [
                 "Financial services",
-                "Possible 3D Print Pricing Calculator WordPress plugin, CVE-2026-136666 and CVE-2026-59417 exposure; targeting unknown"
+                "Possible Acronis Backup, CVE-2026-141455 and IBM AIX exposure; targeting unknown"
               ],
               [
                 "Manufacturing / energy / utilities",
-                "Possible 3D Print Pricing Calculator WordPress plugin, CVE-2026-136666 and CVE-2026-59417 exposure; targeting unknown"
+                "Possible Acronis Backup, CVE-2026-141455 and IBM AIX exposure; targeting unknown"
               ],
               [
                 "Retail / transportation",
-                "Possible 3D Print Pricing Calculator WordPress plugin, CVE-2026-136666 and CVE-2026-59417 exposure; targeting unknown"
+                "Possible Acronis Backup, CVE-2026-141455 and IBM AIX exposure; targeting unknown"
               ]
             ]
           },
@@ -324,22 +437,26 @@
             ],
             "rows": [
               [
-                "CVE-2026-59417 operators",
+                "Acronis Backup operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "IBM AIX operators",
                 "No confirmed malicious exploitation or attribution."
               ],
               [
-                "3D Print Pricing Calculator WordPress plugin operators",
+                "OnlyOffice operators",
                 "No confirmed malicious exploitation or attribution."
               ],
               [
-                "CVE-2026-136666 operators",
+                "CVE-2026-141455 operators",
                 "No confirmed malicious exploitation or attribution."
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed CVE-2026-59417, 3D Print Pricing Calculator WordPress plugin and CVE-2026-136666 services. These mappings support defensive detection and do not establish actor attribution."
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Acronis Backup, IBM AIX, OnlyOffice and CVE-2026-141455 services. These mappings support defensive detection and do not establish actor attribution."
           }
         ]
       },
@@ -359,22 +476,27 @@
             "rows": [
               [
                 "Emergency",
+                "Acronis Backup (CVE-2026-87887) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
                 "Unremediated confirmed-exploited Danfoss AK-SM 800A Series, Drupal Core, Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router, Idunno AntiCsrf or Mitel MiCollab exposure",
                 "Immediate containment and applicable forensic triage"
               ],
               [
                 "Urgent",
-                "Vulnerable CVE-2026-59417 (CVE-2026-59417)",
+                "Vulnerable IBM AIX (CVE-2026-121835)",
                 "Apply applicable vendor fix in 24-72 hours"
               ],
               [
                 "Urgent",
-                "Vulnerable 3D Print Pricing Calculator WordPress plugin (CVE-2026-119231)",
+                "Vulnerable OnlyOffice (CVE-2026-93646)",
                 "Apply applicable vendor fix in 24-72 hours"
               ],
               [
                 "Urgent",
-                "Vulnerable CVE-2026-136666 (CVE-2026-136666)",
+                "Vulnerable CVE-2026-141455 (CVE-2026-141455)",
                 "Apply applicable vendor fix in 24-72 hours"
               ],
               [
@@ -409,6 +531,18 @@
             ],
             "rows": [
               [
+                "CVE-2026-59417 CVE-2026-59417",
+                "No significant new development established since December 3"
+              ],
+              [
+                "3D Print Pricing Calculator WordPress plugin CVE-2026-119231",
+                "No significant new development established since December 3"
+              ],
+              [
+                "CVE-2026-136666 CVE-2026-136666",
+                "No significant new development established since December 3"
+              ],
+              [
                 "CVE-2026-125615 CVE-2026-125615",
                 "No significant new development established since December 2"
               ],
@@ -422,7 +556,7 @@
               ],
               [
                 "Rejetto HTTP File Server (HFS) CVE-2026-61500",
-                "No significant new development established since November 30"
+                "EPSS rose from 0.06 to 0.55"
               ],
               [
                 "TYPO3 CMS CVE-2026-125160",
@@ -435,18 +569,6 @@
               [
                 "CVE-2026-80279 CVE-2026-80279",
                 "No significant new development established since November 30"
-              ],
-              [
-                "CVE-2026-138286 CVE-2026-138286",
-                "No significant new development established since November 30"
-              ],
-              [
-                "CVE-2026-138223 CVE-2026-138223",
-                "No significant new development established since November 30"
-              ],
-              [
-                "Umami CVE-2026-138445",
-                "No significant new development established since November 30"
               ]
             ]
           }
@@ -455,16 +577,24 @@
     ],
     "references": [
       {
-        "label": "CVE-2026-59417 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59417"
+        "label": "Acronis Backup vendor advisory",
+        "url": "https://security-advisory.acronis.com/advisories/SEC-12645"
       },
       {
-        "label": "CVE-2026-119231 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119231"
+        "label": "CVE-2026-87887 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
       },
       {
-        "label": "CVE-2026-136666 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136666"
+        "label": "CVE-2026-121835 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121835"
+      },
+      {
+        "label": "CVE-2026-93646 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93646"
+      },
+      {
+        "label": "CVE-2026-141455 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455"
       },
       {
         "label": "CISA KEV catalog",
@@ -475,13 +605,14 @@
         "url": "https://www.first.org/epss/"
       }
     ],
-    "footer": "Enterprise Cyber Threat Intelligence | 3 Dec 2026",
+    "footer": "Enterprise Cyber Threat Intelligence | 4 Dec 2026",
     "reviewedBy": null,
-    "generatedAt": "2026-12-03T13:00:03Z",
+    "generatedAt": "2026-12-04T19:31:30Z",
     "prioritized": [
-      "CVE-2026-59417",
-      "CVE-2026-119231",
-      "CVE-2026-136666"
+      "CVE-2026-87887",
+      "CVE-2026-121835",
+      "CVE-2026-93646",
+      "CVE-2026-141455"
     ]
   }
 }
