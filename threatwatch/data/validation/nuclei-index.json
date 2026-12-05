@@ -1,7 +1,7 @@
 {
   "repo": "projectdiscovery/nuclei-templates",
-  "commit": "0790c92",
-  "indexedAt": "2026-12-04T19:29:03Z",
+  "commit": "2f63786",
+  "indexedAt": "2026-12-05T18:59:26Z",
   "count": 4982,
   "templates": {
     "CVE-2014-0160": [

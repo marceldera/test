@@ -3,7 +3,7 @@
   "dataset": {
     "status": "verified",
     "label": "Relationships from MITRE ATT&CK Enterprise 20.1: groups, their campaigns, the CVEs those campaigns exploited and the exploitation techniques they used. Each link cites its ATT&CK record.",
-    "updatedAt": "2026-12-04T19:29:03Z",
+    "updatedAt": "2026-12-05T18:59:26Z",
     "source": "https://attack.mitre.org/campaigns/"
   },
   "nodes": [

@@ -1,7 +1,22 @@
 {
   "source": "ENISA EUVD exploited",
-  "count": 1855,
+  "count": 1858,
   "data": {
+    "CVE-2026-80326": {
+      "euvdId": "EUVD-2026-141867",
+      "exploitedSince": "2026-12-04",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-141867"
+    },
+    "CVE-2026-80325": {
+      "euvdId": "EUVD-2026-141864",
+      "exploitedSince": "2026-12-04",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-141864"
+    },
+    "CVE-2026-139934": {
+      "euvdId": "EUVD-2026-143799",
+      "exploitedSince": "2026-12-04",
+      "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-143799"
+    },
     "CVE-2020-17144": {
       "euvdId": "EUVD-2020-9098",
       "exploitedSince": "2021-11-03",
