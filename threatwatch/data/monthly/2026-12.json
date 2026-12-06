@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "month": "2026-12",
   "complete": false,
-  "updatedAt": "2026-12-05T18:59:21Z",
+  "updatedAt": "2026-12-06T18:55:09Z",
   "metrics": [
     {
       "id": "kev_added",
@@ -10,8 +10,8 @@
       "value": 4,
       "rule": "CVE entries whose CISA dateAdded falls in the month.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-05 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-05T18:59:21Z"
+      "window": "2026-12-01 to 2026-12-06 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-06T18:55:09Z"
     },
     {
       "id": "vendors",
@@ -19,8 +19,8 @@
       "value": 3,
       "rule": "Unique vendorProject values among the month’s KEV entries.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-05 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-05T18:59:21Z"
+      "window": "2026-12-01 to 2026-12-06 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-06T18:55:09Z"
     },
     {
       "id": "ransomware",
@@ -28,8 +28,8 @@
       "value": 0,
       "rule": "Month’s KEV entries where CISA sets knownRansomwareCampaignUse = Known.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-05 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-05T18:59:21Z"
+      "window": "2026-12-01 to 2026-12-06 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-06T18:55:09Z"
     },
     {
       "id": "epss90",
@@ -37,8 +37,8 @@
       "value": 0,
       "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-04).",
       "source": "FIRST EPSS",
-      "window": "2026-12-01 to 2026-12-05 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-05T18:59:21Z"
+      "window": "2026-12-01 to 2026-12-06 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-06T18:55:09Z"
     }
   ],
   "notice": "These are CISA KEV catalog counts, not a count of total cyber incidents.",
@@ -96,7 +96,7 @@
       "THREAT INTELLIGENCE SUMMARY"
     ],
     "dateLabel": "December 2026",
-    "window": "Reporting period: December 1-5, 2026 (month to date)",
+    "window": "Reporting period: December 1-6, 2026 (month to date)",
     "prepared": "Automated summary, refreshed daily at 7:00 AM ET",
     "sourceNote": "Compiled automatically from CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, VulnCheck, Metasploit, Exploit-DB, PoC-in-GitHub and MITRE ATT&CK. Counts are catalog counts, not a count of cyber incidents; anything the sources do not establish is stated as not established.",
     "sections": [
@@ -108,7 +108,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "CISA added **4 vulnerabilities** to the KEV catalog in December 2026 (month to date through December 5, 2026), spanning 3 vendors. The highest-likelihood additions by EPSS were **CVE-2026-87887 (Acronis Backup)** and **CVE-2026-139934 (Microsoft Azure API Management (APIM))**."
+            "text": "CISA added **4 vulnerabilities** to the KEV catalog in December 2026 (month to date through December 6, 2026), spanning 3 vendors. The highest-likelihood additions by EPSS were **CVE-2026-87887 (Acronis Backup)** and **CVE-2026-139934 (Microsoft Azure API Management (APIM))**."
           },
           {
             "type": "table",
@@ -143,7 +143,7 @@
               ],
               [
                 "CVEs published to NVD",
-                "3,838 (1,358 High/Critical)"
+                "4,003 (1,462 High/Critical)"
               ]
             ]
           },
@@ -456,6 +456,6 @@
       }
     ],
     "footer": "Enterprise Cyber Threat Intelligence | December 2026",
-    "generatedAt": "2026-12-05T19:02:06Z"
+    "generatedAt": "2026-12-06T18:57:19Z"
   }
 }

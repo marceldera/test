@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "edition": "2026-12-06",
+  "publishedAt": "2026-12-06T18:55:09Z",
+  "window": {
+    "start": "2026-12-05T18:59:21Z",
+    "end": "2026-12-06T18:55:09Z",
+    "note": "KEV additions not present in the previous edition’s catalog snapshot."
+  },
+  "executive": {
+    "summary": "CISA published no new Known Exploited Vulnerabilities since the previous edition. That does not mean no new threats emerged — KEV is one confirmed-exploitation source, and campaigns or zero-days outside it are not covered by today’s automated feeds.",
+    "summarySource": "generated",
+    "counts": {
+      "kevAdded": 0,
+      "kevRansomware": 0,
+      "emergency": 0,
+      "urgent": 0,
+      "criticalHigh": 0,
+      "materialChanges": 0,
+      "kevTotal": 1814
+    },
+    "developments": []
+  },
+  "kevLatest": {
+    "date": "2026-12-04",
+    "dueDate": "2026-12-07",
+    "catalogVersion": "2026.12.04",
+    "released": "2026-12-04T18:49:17.5459Z",
+    "items": [
+      {
+        "cve": "CVE-2026-139934",
+        "vendor": "Microsoft",
+        "product": "Azure API Management (APIM)"
+      },
+      {
+        "cve": "CVE-2026-80325",
+        "vendor": "Ping Identity",
+        "product": "PingIDM"
+      },
+      {
+        "cve": "CVE-2026-80326",
+        "vendor": "Ping Identity",
+        "product": "PingIDM"
+      }
+    ]
+  },
+  "actions": [],
+  "cves": [],
+  "overflow": 0,
+  "campaigns": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "industries": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "actors": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "remediation": {
+    "groups": {
+      "emergency": [],
+      "urgent": [],
+      "routine": [],
+      "monitor": []
+    },
+    "guidance": {
+      "emergency": "Mitigate exposed instances within 24–72 hours (guidance, not policy).",
+      "urgent": "Remediate within the CISA due date or your next emergency change window.",
+      "routine": "Remediate in the normal patch cycle; prerequisites limit exposure.",
+      "monitor": "Track for exploitation or scope changes."
+    }
+  },
+  "changes": [],
+  "sources": [
+    {
+      "name": "CISA Known Exploited Vulnerabilities",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "version": "2026.12.04",
+      "released": "2026-12-04T18:49:17.5459Z",
+      "fetchedAt": "2026-12-06T18:55:09Z",
+      "status": "ok"
+    },
+    {
+      "name": "FIRST EPSS",
+      "url": "https://www.first.org/epss/",
+      "fetchedAt": "2026-12-06T18:55:09Z",
+      "status": "ok",
+      "note": "Probability estimate; not evidence of exploitation."
+    },
+    {
+      "name": "NVD CVE API 2.0",
+      "url": "https://nvd.nist.gov/",
+      "fetchedAt": "2026-12-06T18:55:09Z",
+      "status": "no data",
+      "note": "Enrichment can lag publication by days."
+    }
+  ],
+  "coverage": {
+    "covered": [
+      "CISA KEV additions",
+      "FIRST EPSS",
+      "NVD CVSS and references"
+    ],
+    "notCovered": [
+      "Campaign, threat actor and industry analysis (requires reviewed editorial input)",
+      "Zero-days not yet in CISA KEV",
+      "Vendor-specific fixed-version validation"
+    ],
+    "unknownFields": [],
+    "editorial": {
+      "present": false,
+      "reviewedBy": null,
+      "reviewedAt": null
+    }
+  },
+  "report": {
+    "version": 1,
+    "title": [
+      "DAILY ENTERPRISE CYBERSECURITY",
+      "THREAT INTELLIGENCE BRIEF"
+    ],
+    "dateLabel": "Sunday, December 6, 2026",
+    "window": "Reporting window: December 5-6, 2026",
+    "prepared": "Automated edition, issued 7:00 AM ET",
+    "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
+    "sections": [
+      {
+        "id": "summary",
+        "num": 1,
+        "title": "Executive Intelligence Summary",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The leading newly prioritized issue is **CVE-2026-141047 (Tribulant Software Newsletters)**, a critical unsafe deserialization flaw. Malicious exploitation was not confirmed by tracked sources. No fixed release is mapped in NVD data yet. **CVE-2026-138480 (Booknetic Booknetic)** is another important newly highlighted issue; malicious exploitation was not confirmed."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Metric",
+              "Assessment"
+            ],
+            "rows": [
+              [
+                "Newly prioritized CVEs",
+                "3: Tribulant Software Newsletters, Booknetic Booknetic and CVE-2026-145650"
+              ],
+              [
+                "Latest KEV baseline",
+                "1,814 (catalog version 2026.12.04, released 2026-12-04)"
+              ],
+              [
+                "New KEV additions",
+                "None verified in reporting window"
+              ],
+              [
+                "Emergency candidates",
+                "None newly highlighted"
+              ],
+              [
+                "Complete worldwide High/Critical count",
+                "Not established; 258 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**Top five actions:** (1) Apply the vendor fix for Tribulant Software Newsletters (CVE-2026-141047); (2) apply the vendor fix for Booknetic Booknetic (CVE-2026-138480); (3) apply the vendor fix for CVE-2026-145650 (CVE-2026-145650); (4) close previously reported Project MONAI MONAI Label, Vates Xen Orchestra, N-able MailAssure and Idunno AntiCsrf KEV exposure; (5) examine Tribulant Software Newsletters hosts for unexpected child processes and outbound connections."
+          }
+        ]
+      },
+      {
+        "id": "critical",
+        "num": 2,
+        "title": "Critical Vulnerability Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**CVE-2026-141047 - Tribulant Software Newsletters unsafe deserialization (CVSS 9.8).** Deserialization of Untrusted Data vulnerability in Tribulant Software Newsletters newsletters-lite allows Object Injection.This issue affects Newsletters: from n/a before 4.18.3. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "Not verified"
+              ],
+              [
+                "CISA KEV",
+                "Not listed in latest verified baseline"
+              ],
+              [
+                "Exploitation",
+                "No malicious exploitation confirmed by tracked sources"
+              ],
+              [
+                "Public exploit",
+                "Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified"
+              ],
+              [
+                "Mitigation",
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-138480 - Booknetic Booknetic SQL injection (CVSS 9.3).** Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Booknetic Booknetic booknetic allows SQL Injection.This issue affects Booknetic: from n/a before 6.2.0. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: Not verified. CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-145650 - CVE-2026-145650 path traversal (CVSS 10).** pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version, letting attackers overwrite files such as git hooks for code execution. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: Not verified. CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. No public exploit or proof-of-concept identified in tracked sources. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          }
+        ]
+      },
+      {
+        "id": "exploitation",
+        "num": 3,
+        "title": "Active Exploitation and Threat Campaigns",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "No new zero-day or in-the-wild exploitation reports beyond CISA KEV were identified for newly prioritized CVEs in tracked sources (Google Project Zero, ENISA EUVD, VulnCheck KEV). No reliable campaign-specific IP addresses, hashes or domains were identified."
+          },
+          {
+            "type": "p",
+            "text": "No new CISA KEV additions were verified in the reporting window. The latest additions remain the 3 entries added December 4, 2026: Microsoft Azure API Management (APIM), Ping Identity PingIDM and Ping Identity PingIDM. The federal remediation deadline for those entries is **December 7, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+          },
+          {
+            "type": "p",
+            "text": "**Defensive hunting:** for Tribulant Software Newsletters (CVE-2026-141047), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Booknetic Booknetic (CVE-2026-138480), review database errors and anomalous queries originating from the application; for CVE-2026-145650 (CVE-2026-145650), inspect unexpected file writes outside the application's data directories, new web-accessible files, modified application code, altered SSH authorized_keys files and suspicious scheduled jobs."
+          }
+        ]
+      },
+      {
+        "id": "industry",
+        "num": 4,
+        "title": "Industry and Market Threat Landscape",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Industry / market",
+              "Observed activity vs. possible exposure"
+            ],
+            "rows": [
+              [
+                "Healthcare / medical imaging",
+                "Possible Booknetic Booknetic, CVE-2026-145650 and Tribulant Software Newsletters exposure; targeting unknown"
+              ],
+              [
+                "Education / research",
+                "Possible Booknetic Booknetic, CVE-2026-145650 and Tribulant Software Newsletters exposure; targeting unknown"
+              ],
+              [
+                "Technology / software",
+                "Potential Booknetic Booknetic, CVE-2026-145650 and Tribulant Software Newsletters dependency exposure"
+              ],
+              [
+                "Government / defense",
+                "Possible Booknetic Booknetic, CVE-2026-145650 and Tribulant Software Newsletters exposure; no new sector-specific targeting confirmed"
+              ],
+              [
+                "Financial services",
+                "Possible Booknetic Booknetic, CVE-2026-145650 and Tribulant Software Newsletters exposure; targeting unknown"
+              ],
+              [
+                "Manufacturing / energy / utilities",
+                "Possible Booknetic Booknetic, CVE-2026-145650 and Tribulant Software Newsletters exposure; targeting unknown"
+              ],
+              [
+                "Retail / transportation",
+                "Possible Booknetic Booknetic, CVE-2026-145650 and Tribulant Software Newsletters exposure; targeting unknown"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Geography and organization-size targeting were not reliably established. Product use indicates possible exposure, not observed attacker selection."
+          }
+        ]
+      },
+      {
+        "id": "actors",
+        "num": 5,
+        "title": "Threat Actor Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Actor / cluster",
+              "Attribution and activity"
+            ],
+            "rows": [
+              [
+                "Tribulant Software Newsletters operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "Booknetic Booknetic operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "CVE-2026-145650 operators",
+                "No confirmed malicious exploitation or attribution."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Tribulant Software Newsletters, Booknetic Booknetic and CVE-2026-145650 services. These mappings support defensive detection and do not establish actor attribution."
+          }
+        ]
+      },
+      {
+        "id": "remediation",
+        "num": 6,
+        "title": "Enterprise Risk and Remediation Decisions",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Priority",
+              "Scenario",
+              "Suggested window"
+            ],
+            "rows": [
+              [
+                "Emergency",
+                "Unremediated confirmed-exploited Acronis Backup, Danfoss AK-SM 800A Series, Drupal Core, Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router or Idunno AntiCsrf exposure",
+                "Immediate containment and applicable forensic triage"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Tribulant Software Newsletters (CVE-2026-141047)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Booknetic Booknetic (CVE-2026-138480)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable CVE-2026-145650 (CVE-2026-145650)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Routine",
+                "Affected but effectively restricted software",
+                "Controlled maintenance window"
+              ],
+              [
+                "Monitor",
+                "Verified fixed or nonaffected software",
+                "Watch for material new evidence"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Response windows are recommendations, not mandatory policy. No organization-specific exposure, compromise, asset criticality or patch status was established."
+          }
+        ]
+      },
+      {
+        "id": "changes",
+        "num": 7,
+        "title": "Significant Changes to Previously Reported Issues",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Issue",
+              "Material development"
+            ],
+            "rows": [
+              [
+                "Microsoft Azure API Management (APIM) CVE-2026-139934",
+                "No significant new development established since December 5"
+              ],
+              [
+                "Ping Identity PingIDM CVE-2026-80325",
+                "No significant new development established since December 5"
+              ],
+              [
+                "Ping Identity PingIDM CVE-2026-80326",
+                "No significant new development established since December 5"
+              ],
+              [
+                "ZohoCorp ManageEngine Applications Manager CVE-2026-121827",
+                "No significant new development established since December 5"
+              ],
+              [
+                "CVE-2026-133300 CVE-2026-133300",
+                "No significant new development established since December 5"
+              ],
+              [
+                "CVE-2026-118743 CVE-2026-118743",
+                "No significant new development established since December 5"
+              ],
+              [
+                "Acronis Backup CVE-2026-87887",
+                "No significant new development established since December 4"
+              ],
+              [
+                "IBM AIX CVE-2026-121835",
+                "No significant new development established since December 4"
+              ],
+              [
+                "OnlyOffice CVE-2026-93646",
+                "No significant new development established since December 4"
+              ],
+              [
+                "CVE-2026-141455 CVE-2026-141455",
+                "No significant new development established since December 4"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "CVE-2026-141047 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141047"
+      },
+      {
+        "label": "CVE-2026-138480 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138480"
+      },
+      {
+        "label": "CVE-2026-145650 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "FIRST EPSS",
+        "url": "https://www.first.org/epss/"
+      }
+    ],
+    "footer": "Enterprise Cyber Threat Intelligence | 6 Dec 2026",
+    "reviewedBy": null,
+    "generatedAt": "2026-12-06T18:57:18Z",
+    "prioritized": [
+      "CVE-2026-141047",
+      "CVE-2026-138480",
+      "CVE-2026-145650"
+    ]
+  }
+}
