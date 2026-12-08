@@ -1,0 +1,606 @@
+{
+  "schemaVersion": 1,
+  "edition": "2026-12-07",
+  "publishedAt": "2026-12-08T00:05:42Z",
+  "window": {
+    "start": "2026-12-06T18:55:09Z",
+    "end": "2026-12-08T00:05:42Z",
+    "note": "KEV additions not present in the previous edition’s catalog snapshot."
+  },
+  "executive": {
+    "summary": "CISA added 1 vulnerability to the Known Exploited Vulnerabilities catalog since the previous edition, affecting Microsoft. 1 meet the emergency criteria (confirmed exploitation plus critical severity or unauthenticated network exposure).",
+    "summarySource": "generated",
+    "counts": {
+      "kevAdded": 1,
+      "kevRansomware": 0,
+      "emergency": 1,
+      "urgent": 0,
+      "criticalHigh": 1,
+      "materialChanges": 2,
+      "kevTotal": 1815
+    },
+    "developments": [
+      "CVE-2026-145693 — Microsoft Exchange Server: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability (emergency)",
+      "CVE-2026-129243: EPSS fell from 0.71 to 0.39 (score date 2026-12-07).",
+      "CVE-2026-120705: EPSS rose from 0.23 to 0.40 (score date 2026-12-07)."
+    ]
+  },
+  "kevLatest": {
+    "date": "2026-12-07",
+    "dueDate": "2026-12-10",
+    "catalogVersion": "2026.12.07",
+    "released": "2026-12-07T17:52:49.0146Z",
+    "items": [
+      {
+        "cve": "CVE-2026-145693",
+        "vendor": "Microsoft",
+        "product": "Exchange Server"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "rank": 1,
+      "cve": "CVE-2026-145693",
+      "priority": "emergency",
+      "title": "Patch or mitigate Microsoft Exchange Server (CVE-2026-145693)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.3; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal Microsoft Exchange Server instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-10."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693"
+      ]
+    }
+  ],
+  "cves": [
+    {
+      "cve": "CVE-2026-145693",
+      "vendor": "Microsoft",
+      "product": "Exchange Server",
+      "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "description": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+      "kev": {
+        "dateAdded": "2026-12-07",
+        "dueDate": "2026-12-10",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "3.1",
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "REQUIRED",
+        "source": "secure@microsoft.com"
+      },
+      "epss": null,
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-79"
+      ],
+      "nvdStatus": "Analyzed",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.3; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693"
+        },
+        {
+          "label": "KEV reference",
+          "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588?utm_source=chatgpt.com"
+        }
+      ],
+      "unknown": [
+        "EPSS",
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    }
+  ],
+  "overflow": 0,
+  "campaigns": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "industries": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "actors": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "remediation": {
+    "groups": {
+      "emergency": [
+        "CVE-2026-145693"
+      ],
+      "urgent": [],
+      "routine": [],
+      "monitor": []
+    },
+    "guidance": {
+      "emergency": "Mitigate exposed instances within 24–72 hours (guidance, not policy).",
+      "urgent": "Remediate within the CISA due date or your next emergency change window.",
+      "routine": "Remediate in the normal patch cycle; prerequisites limit exposure.",
+      "monitor": "Track for exploitation or scope changes."
+    }
+  },
+  "changes": [
+    {
+      "cve": "CVE-2026-145693",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-07."
+    },
+    {
+      "cve": "CVE-2026-129243",
+      "type": "epss_change",
+      "detail": "EPSS fell from 0.71 to 0.39 (score date 2026-12-07)."
+    },
+    {
+      "cve": "CVE-2026-120705",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.23 to 0.40 (score date 2026-12-07)."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CISA Known Exploited Vulnerabilities",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "version": "2026.12.07",
+      "released": "2026-12-07T17:52:49.0146Z",
+      "fetchedAt": "2026-12-08T00:05:42Z",
+      "status": "ok"
+    },
+    {
+      "name": "FIRST EPSS",
+      "url": "https://www.first.org/epss/",
+      "fetchedAt": "2026-12-08T00:05:42Z",
+      "status": "ok",
+      "note": "Probability estimate; not evidence of exploitation."
+    },
+    {
+      "name": "NVD CVE API 2.0",
+      "url": "https://nvd.nist.gov/",
+      "fetchedAt": "2026-12-08T00:05:42Z",
+      "status": "ok",
+      "note": "Enrichment can lag publication by days."
+    }
+  ],
+  "coverage": {
+    "covered": [
+      "CISA KEV additions",
+      "FIRST EPSS",
+      "NVD CVSS and references"
+    ],
+    "notCovered": [
+      "Campaign, threat actor and industry analysis (requires reviewed editorial input)",
+      "Zero-days not yet in CISA KEV",
+      "Vendor-specific fixed-version validation"
+    ],
+    "unknownFields": [
+      "Affected versions",
+      "EPSS",
+      "Exploit maturity",
+      "Fixed versions"
+    ],
+    "editorial": {
+      "present": false,
+      "reviewedBy": null,
+      "reviewedAt": null
+    }
+  },
+  "report": {
+    "version": 1,
+    "title": [
+      "DAILY ENTERPRISE CYBERSECURITY",
+      "THREAT INTELLIGENCE BRIEF"
+    ],
+    "dateLabel": "Monday, December 7, 2026",
+    "window": "Reporting window: December 6-7, 2026",
+    "prepared": "Automated edition, issued 7:00 AM ET",
+    "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
+    "sections": [
+      {
+        "id": "summary",
+        "num": 1,
+        "title": "Executive Intelligence Summary",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The leading newly prioritized issue is **CVE-2026-145693 (Microsoft Exchange Server)**, a critical cross-site scripting flaw; it is listed in CISA KEV on 2026-12-07 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-07. A vendor fix reference is available. **CVE-2026-145672 (BerriAI LiteLLM)** is another important newly highlighted issue; malicious exploitation was not confirmed."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Metric",
+              "Assessment"
+            ],
+            "rows": [
+              [
+                "Newly prioritized CVEs",
+                "4: Microsoft Exchange Server, BerriAI LiteLLM, CVE-2026-130001 and Edimax BR-6288ACL"
+              ],
+              [
+                "Latest KEV baseline",
+                "1,815 (catalog version 2026.12.07, released 2026-12-07)"
+              ],
+              [
+                "New KEV additions",
+                "CVE-2026-145693 (Microsoft Exchange Server)"
+              ],
+              [
+                "New zero-day / in-the-wild reports",
+                "CVE-2026-145693 (Microsoft Exchange Server)"
+              ],
+              [
+                "Emergency candidates",
+                "1 newly highlighted: exposed Microsoft Exchange Server"
+              ],
+              [
+                "Complete worldwide High/Critical count",
+                "Not established; 370 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**Top five actions:** (1) Isolate or patch exposed Microsoft Exchange Server (CVE-2026-145693); (2) apply the vendor fix for BerriAI LiteLLM (CVE-2026-145672); (3) apply the vendor fix for CVE-2026-130001 (CVE-2026-130001); (4) close previously reported Vates Xen Orchestra, N-able MailAssure, Project MONAI MONAI Label and Idunno AntiCsrf KEV exposure; (5) examine Microsoft Exchange Server hosts for unusual requests and changes."
+          }
+        ]
+      },
+      {
+        "id": "critical",
+        "num": 2,
+        "title": "Critical Vulnerability Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**CVE-2026-145693 - Microsoft Exchange Server cross-site scripting (CVSS 9.3).** Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network. Affected releases (NVD): exchange server = 2016; exchange server = 2019; exchange server subscription edition <= 15.02.2562.057. Fixed package release: not mapped in NVD ranges; 1 vendor patch or advisory reference available. Attack path: network-accessible; no authentication required; user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "Not verified"
+              ],
+              [
+                "CISA KEV",
+                "Listed 2026-12-07; federal due date 2026-12-10"
+              ],
+              [
+                "Exploitation",
+                "Listed in CISA KEV on 2026-12-07 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-07; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified"
+              ],
+              [
+                "Mitigation",
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-145672 - BerriAI LiteLLM arbitrary file write (CVSS 10).** BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file path that the proxy reads and sends to an attacker-chosen URL. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 0.7% probability / 53rd percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-130001 - CVE-2026-130001 vulnerability (CVSS 9.8).** Mustache for Ruby is a logic-less template library for Ruby. Prior to 1.1.3, an attacker who controls a template string can chain built-in reflection and metaprogramming methods, including class, superclass and subclasses, to reach objects and functions not explicitly passed to the template. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: Not verified. CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-145770 - Edimax BR-6288ACL command injection (CVSS 9.3).** A vulnerability was identified in Edimax BR-6288ACL 1.12. This affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. The manipulation of the argument repeaterSSID leads to command injection. The attack can be initiated remotely. The exploit is publicly available and might be used. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 2.6% probability / 85th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. No public exploit or proof-of-concept identified in tracked sources. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          }
+        ]
+      },
+      {
+        "id": "exploitation",
+        "num": 3,
+        "title": "Active Exploitation and Threat Campaigns",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "CVE-2026-145693 (Microsoft Exchange Server): listed in CISA KEV on 2026-12-07 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-07. No named actor, verified victim count or campaign is established in tracked sources. No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds."
+          },
+          {
+            "type": "p",
+            "text": "CISA added 1 vulnerability to the KEV catalog in the reporting window: Microsoft Exchange Server. The federal remediation deadline is **December 10, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+          },
+          {
+            "type": "p",
+            "text": "**Defensive hunting:** for Microsoft Exchange Server (CVE-2026-145693), review the affected service's logs for unusual requests and changes around the disclosure date; for BerriAI LiteLLM (CVE-2026-145672), inspect unexpected file writes outside the application's data directories, new web-accessible files, modified application code, altered SSH authorized_keys files and suspicious scheduled jobs; for CVE-2026-130001 (CVE-2026-130001), review the affected service's logs for unusual requests and changes around the disclosure date; for Edimax BR-6288ACL (CVE-2026-145770), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host."
+          }
+        ]
+      },
+      {
+        "id": "industry",
+        "num": 4,
+        "title": "Industry and Market Threat Landscape",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Industry / market",
+              "Observed activity vs. possible exposure"
+            ],
+            "rows": [
+              [
+                "Healthcare / medical imaging",
+                "Possible BerriAI LiteLLM, CVE-2026-130001 and Edimax BR-6288ACL exposure; targeting unknown"
+              ],
+              [
+                "Education / research",
+                "Possible BerriAI LiteLLM, CVE-2026-130001 and Edimax BR-6288ACL exposure; targeting unknown"
+              ],
+              [
+                "Technology / software",
+                "Potential BerriAI LiteLLM, CVE-2026-130001, Edimax BR-6288ACL and Microsoft Exchange Server dependency exposure"
+              ],
+              [
+                "Government / defense",
+                "Possible BerriAI LiteLLM, CVE-2026-130001 and Edimax BR-6288ACL exposure; no new sector-specific targeting confirmed"
+              ],
+              [
+                "Financial services",
+                "Possible BerriAI LiteLLM, CVE-2026-130001 and Edimax BR-6288ACL exposure; targeting unknown"
+              ],
+              [
+                "Manufacturing / energy / utilities",
+                "Possible BerriAI LiteLLM, CVE-2026-130001 and Edimax BR-6288ACL exposure; targeting unknown"
+              ],
+              [
+                "Retail / transportation",
+                "Possible BerriAI LiteLLM, CVE-2026-130001 and Edimax BR-6288ACL exposure; targeting unknown"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Geography and organization-size targeting were not reliably established. Product use indicates possible exposure, not observed attacker selection."
+          }
+        ]
+      },
+      {
+        "id": "actors",
+        "num": 5,
+        "title": "Threat Actor Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Actor / cluster",
+              "Attribution and activity"
+            ],
+            "rows": [
+              [
+                "Microsoft Exchange Server operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "BerriAI LiteLLM operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "CVE-2026-130001 operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "Edimax BR-6288ACL operators",
+                "No confirmed malicious exploitation or attribution."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Microsoft Exchange Server, BerriAI LiteLLM, CVE-2026-130001 and Edimax BR-6288ACL services. These mappings support defensive detection and do not establish actor attribution."
+          }
+        ]
+      },
+      {
+        "id": "remediation",
+        "num": 6,
+        "title": "Enterprise Risk and Remediation Decisions",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Priority",
+              "Scenario",
+              "Suggested window"
+            ],
+            "rows": [
+              [
+                "Emergency",
+                "Microsoft Exchange Server (CVE-2026-145693) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "Unremediated confirmed-exploited Acronis Backup, Danfoss AK-SM 800A Series, Drupal Core, Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router or Idunno AntiCsrf exposure",
+                "Immediate containment and applicable forensic triage"
+              ],
+              [
+                "Urgent",
+                "Vulnerable BerriAI LiteLLM (CVE-2026-145672)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable CVE-2026-130001 (CVE-2026-130001)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Edimax BR-6288ACL (CVE-2026-145770)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Routine",
+                "Affected but effectively restricted software",
+                "Controlled maintenance window"
+              ],
+              [
+                "Monitor",
+                "Verified fixed or nonaffected software",
+                "Watch for material new evidence"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Response windows are recommendations, not mandatory policy. No organization-specific exposure, compromise, asset criticality or patch status was established."
+          }
+        ]
+      },
+      {
+        "id": "changes",
+        "num": 7,
+        "title": "Significant Changes to Previously Reported Issues",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Issue",
+              "Material development"
+            ],
+            "rows": [
+              [
+                "Tribulant Software Newsletters CVE-2026-141047",
+                "No significant new development established since December 6"
+              ],
+              [
+                "Booknetic Booknetic CVE-2026-138480",
+                "No significant new development established since December 6"
+              ],
+              [
+                "CVE-2026-145650 CVE-2026-145650",
+                "Public exploit code now referenced"
+              ],
+              [
+                "Microsoft Azure API Management (APIM) CVE-2026-139934",
+                "No significant new development established since December 5"
+              ],
+              [
+                "Ping Identity PingIDM CVE-2026-80325",
+                "No significant new development established since December 5"
+              ],
+              [
+                "Ping Identity PingIDM CVE-2026-80326",
+                "No significant new development established since December 5"
+              ],
+              [
+                "ZohoCorp ManageEngine Applications Manager CVE-2026-121827",
+                "No significant new development established since December 5"
+              ],
+              [
+                "CVE-2026-133300 CVE-2026-133300",
+                "No significant new development established since December 5"
+              ],
+              [
+                "CVE-2026-118743 CVE-2026-118743",
+                "No significant new development established since December 5"
+              ],
+              [
+                "Acronis Backup CVE-2026-87887",
+                "No significant new development established since December 4"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Microsoft Exchange Server vendor advisory",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693"
+      },
+      {
+        "label": "CVE-2026-145693 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+      },
+      {
+        "label": "CVE-2026-145672 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672"
+      },
+      {
+        "label": "CVE-2026-130001 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130001"
+      },
+      {
+        "label": "CVE-2026-145770 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145770"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "FIRST EPSS",
+        "url": "https://www.first.org/epss/"
+      }
+    ],
+    "footer": "Enterprise Cyber Threat Intelligence | 7 Dec 2026",
+    "reviewedBy": null,
+    "generatedAt": "2026-12-08T00:08:04Z",
+    "prioritized": [
+      "CVE-2026-145693",
+      "CVE-2026-145672",
+      "CVE-2026-130001",
+      "CVE-2026-145770"
+    ]
+  }
+}

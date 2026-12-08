@@ -1,28 +1,28 @@
 {
-  "lastAttemptAt": "2026-12-06T18:55:11Z",
+  "lastAttemptAt": "2026-12-08T00:05:47Z",
   "ok": true,
   "lastError": null,
-  "lastSuccessAt": "2026-12-06T18:55:11Z",
+  "lastSuccessAt": "2026-12-08T00:05:47Z",
   "warnings": [],
   "coverage": "Every CVE published in the last 90 days, every CISA KEV CVE, every zero-day tracked by Google Project Zero, exploited CVEs reported by ENISA EUVD, and every CVE featured in a ThreatWatch brief.",
   "counts": {
-    "total": 52831,
-    "kev": 1814,
+    "total": 52109,
+    "kev": 1815,
     "zeroDay": 413,
-    "inTheWild": 1862,
-    "withPoc": 3905,
+    "inTheWild": 1863,
+    "withPoc": 3928,
     "withAttack": 500,
-    "withDetection": 796,
+    "withDetection": 806,
     "nvdPending": 0,
-    "nvdSynced": 749,
+    "nvdSynced": 1756,
     "nvdLookups": 0,
-    "written": 2592,
-    "removed": 243
+    "written": 3578,
+    "removed": 1578
   },
   "sources": {
-    "kevCatalogVersion": "2026.12.04",
-    "nucleiCommit": "cb98b28",
-    "nucleiIndexedAt": "2026-12-06T18:55:11Z",
+    "kevCatalogVersion": "2026.12.07",
+    "nucleiCommit": "a9a523b",
+    "nucleiIndexedAt": "2026-12-08T00:05:47Z",
     "nmapCommit": "049fc8a",
     "curatedPlaybooks": 1,
     "intel": {
@@ -32,7 +32,7 @@
       },
       "euvd": {
         "ok": true,
-        "count": 1858
+        "count": 1859
       },
       "vulncheck": {
         "ok": null,
@@ -49,7 +49,7 @@
       },
       "github-poc": {
         "ok": true,
-        "count": 2590
+        "count": 2609
       },
       "attackVersion": "20.1",
       "attack": {
