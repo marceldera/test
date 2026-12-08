@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "month": "2026-12",
   "complete": false,
-  "updatedAt": "2026-12-08T00:05:42Z",
+  "updatedAt": "2026-12-08T22:07:12Z",
   "metrics": [
     {
       "id": "kev_added",
@@ -10,8 +10,8 @@
       "value": 5,
       "rule": "CVE entries whose CISA dateAdded falls in the month.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-07 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-08T00:05:42Z"
+      "window": "2026-12-01 to 2026-12-08 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-08T22:07:12Z"
     },
     {
       "id": "vendors",
@@ -19,8 +19,8 @@
       "value": 3,
       "rule": "Unique vendorProject values among the month’s KEV entries.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-07 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-08T00:05:42Z"
+      "window": "2026-12-01 to 2026-12-08 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-08T22:07:12Z"
     },
     {
       "id": "ransomware",
@@ -28,17 +28,17 @@
       "value": 0,
       "rule": "Month’s KEV entries where CISA sets knownRansomwareCampaignUse = Known.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-07 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-08T00:05:42Z"
+      "window": "2026-12-01 to 2026-12-08 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-08T22:07:12Z"
     },
     {
       "id": "epss90",
       "label": "EPSS ≥ 90th percentile",
-      "value": 0,
-      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-07).",
+      "value": 2,
+      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-08).",
       "source": "FIRST EPSS",
-      "window": "2026-12-01 to 2026-12-07 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-08T00:05:42Z"
+      "window": "2026-12-01 to 2026-12-08 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-08T22:07:12Z"
     }
   ],
   "notice": "These are CISA KEV catalog counts, not a count of total cyber incidents.",
@@ -50,7 +50,7 @@
       "product": "Acronis Backup",
       "concern": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.79794,
+      "epssPercentile": 0.79811,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -61,7 +61,7 @@
       "product": "Azure API Management (APIM)",
       "concern": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.87091,
+      "epssPercentile": 0.90948,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -72,7 +72,7 @@
       "product": "PingIDM",
       "concern": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.88074,
+      "epssPercentile": 0.9838,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -83,7 +83,7 @@
       "product": "PingIDM",
       "concern": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.85461,
+      "epssPercentile": 0.85474,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -94,7 +94,7 @@
       "product": "Exchange Server",
       "concern": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": null,
+      "epssPercentile": 0.88066,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     }
@@ -107,7 +107,7 @@
       "THREAT INTELLIGENCE SUMMARY"
     ],
     "dateLabel": "December 2026",
-    "window": "Reporting period: December 1-7, 2026 (month to date)",
+    "window": "Reporting period: December 1-8, 2026 (month to date)",
     "prepared": "Automated summary, refreshed daily at 7:00 AM ET",
     "sourceNote": "Compiled automatically from CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, VulnCheck, Metasploit, Exploit-DB, PoC-in-GitHub and MITRE ATT&CK. Counts are catalog counts, not a count of cyber incidents; anything the sources do not establish is stated as not established.",
     "sections": [
@@ -119,7 +119,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "CISA added **5 vulnerabilities** to the KEV catalog in December 2026 (month to date through December 7, 2026), spanning 3 vendors. The highest-likelihood additions by EPSS were **CVE-2026-80325 (Ping Identity PingIDM)** and **CVE-2026-139934 (Microsoft Azure API Management (APIM))**."
+            "text": "CISA added **5 vulnerabilities** to the KEV catalog in December 2026 (month to date through December 8, 2026), spanning 3 vendors. The highest-likelihood additions by EPSS were **CVE-2026-80325 (Ping Identity PingIDM)** and **CVE-2026-139934 (Microsoft Azure API Management (APIM))**. Outside KEV, 1 further CVE was reported exploited or tracked as zero-days by Google Project Zero, ENISA EUVD or VulnCheck."
           },
           {
             "type": "table",
@@ -142,19 +142,19 @@
               ],
               [
                 "EPSS ≥ 90th percentile",
-                "0 of the month's KEV entries"
+                "2 of the month's KEV entries"
               ],
               [
                 "Exploited or zero-day outside KEV",
-                "0 (Project Zero, ENISA EUVD, VulnCheck)"
+                "1 (Project Zero, ENISA EUVD, VulnCheck)"
               ],
               [
                 "Public exploit code referenced",
-                "1 of the month's KEV entries"
+                "2 of the month's KEV entries"
               ],
               [
                 "CVEs published to NVD",
-                "4,859 (1,760 High/Critical)"
+                "7,135 (3,183 High/Critical)"
               ]
             ]
           },
@@ -164,7 +164,7 @@
           },
           {
             "type": "p",
-            "text": "**Top five actions:** (1) Isolate or patch exposed Ping Identity PingIDM (CVE-2026-80325); (2) isolate or patch exposed Microsoft Azure API Management (APIM) (CVE-2026-139934); (3) isolate or patch exposed Ping Identity PingIDM (CVE-2026-80326); (4) isolate or patch exposed Acronis Backup (CVE-2026-87887); (5) examine Ping Identity PingIDM hosts for unusual requests and changes."
+            "text": "**Top five actions:** (1) Isolate or patch exposed Ping Identity PingIDM (CVE-2026-80325); (2) isolate or patch exposed Microsoft Azure API Management (APIM) (CVE-2026-139934); (3) isolate or patch exposed Microsoft Exchange Server (CVE-2026-145693); (4) isolate or patch exposed Ping Identity PingIDM (CVE-2026-80326); (5) examine Ping Identity PingIDM hosts for unusual requests and changes."
           }
         ]
       },
@@ -187,13 +187,19 @@
                 "CVE-2026-80325",
                 "Ping Identity PingIDM",
                 "vulnerability",
-                "CISA KEV 2026-12-04; ENISA EUVD; EPSS 88th pct; no public exploit identified"
+                "CISA KEV 2026-12-04; ENISA EUVD; EPSS 98th pct; public exploit"
               ],
               [
                 "CVE-2026-139934",
                 "Microsoft Azure API Management (APIM)",
                 "incorrect authorization",
-                "CISA KEV 2026-12-04; ENISA EUVD; EPSS 87th pct; no public exploit identified"
+                "CISA KEV 2026-12-04; ENISA EUVD; EPSS 90th pct; no public exploit identified"
+              ],
+              [
+                "CVE-2026-145693",
+                "Microsoft Exchange Server",
+                "cross-site scripting",
+                "CISA KEV 2026-12-07; ENISA EUVD; EPSS 88th pct; public exploit"
               ],
               [
                 "CVE-2026-80326",
@@ -208,10 +214,10 @@
                 "CISA KEV 2026-12-03; ENISA EUVD; EPSS 79th pct; no public exploit identified"
               ],
               [
-                "CVE-2026-145693",
-                "Microsoft Exchange Server",
-                "cross-site scripting",
-                "CISA KEV 2026-12-07; ENISA EUVD; EPSS not verified; public exploit"
+                "CVE-2025-52913",
+                "NuPoint Unified Messaging",
+                "path traversal",
+                "ENISA EUVD; EPSS 49th pct; public exploit"
               ]
             ]
           },
@@ -225,7 +231,7 @@
           },
           {
             "type": "p",
-            "text": "**CVE-2026-80326 - Ping Identity PingIDM Ping Identity PingIDM Improper Preservation of Permissions Vulnerability (CVSS 9.3).** Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application. Fixed package release: none identified in tracked sources. Attack path: network-accessible; low-privileged authentication required; no user interaction required."
+            "text": "**CVE-2026-145693 - Microsoft Exchange Server cross-site scripting (CVSS 9.3).** Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network. Fixed package release: not mapped in NVD ranges; 1 vendor patch or advisory reference available. Attack path: network-accessible; no authentication required; user interaction required."
           }
         ]
       },
@@ -240,12 +246,27 @@
             "text": "KEV additions by week: week of Nov 30: 4; week of Dec 7: 1."
           },
           {
+            "type": "table",
+            "columns": [
+              "Date",
+              "CVE",
+              "Report"
+            ],
+            "rows": [
+              [
+                "2026-12-02",
+                "CVE-2025-52913 (NuPoint Unified Messaging)",
+                "ENISA EUVD"
+              ]
+            ]
+          },
+          {
             "type": "p",
             "text": "No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds. Victim counts and campaign scope are not established unless cited in section 5."
           },
           {
             "type": "p",
-            "text": "**Defensive hunting focus:** unusual requests and changes (3 CVEs); unauthorized administrative access and configuration changes (2 CVEs)."
+            "text": "**Defensive hunting focus:** unusual requests and changes (3 CVEs); unauthorized administrative access and configuration changes (2 CVEs); unexpected file writes and persistence (1 CVEs)."
           }
         ]
       },
@@ -297,7 +318,7 @@
               ],
               [
                 "Technology / software",
-                "Potential Acronis Backup, Microsoft Azure API Management (APIM), Microsoft Exchange Server and Ping Identity PingIDM dependency exposure"
+                "Potential Acronis Backup, Microsoft Azure API Management (APIM), Microsoft Exchange Server and NuPoint Unified Messaging dependency exposure"
               ],
               [
                 "Government / defense",
@@ -337,7 +358,7 @@
             ],
             "rows": [
               [
-                "Remaining 5 exploited CVEs",
+                "Remaining 6 exploited CVEs",
                 "Unknown; identity, motivation and geographic targeting not established in tracked sources."
               ]
             ]
@@ -368,6 +389,11 @@
                 "Immediate containment and applicable forensic triage"
               ],
               [
+                "Urgent",
+                "Products with exploitation reported outside KEV: NuPoint Unified Messaging",
+                "Apply vendor fixes in 24-72 hours"
+              ],
+              [
                 "Routine",
                 "Affected but effectively restricted software",
                 "Controlled maintenance window"
@@ -387,21 +413,6 @@
               "Product"
             ],
             "rows": [
-              [
-                "December 7, 2026",
-                "CVE-2026-139934",
-                "Microsoft Azure API Management (APIM)"
-              ],
-              [
-                "December 7, 2026",
-                "CVE-2026-80325",
-                "Ping Identity PingIDM"
-              ],
-              [
-                "December 7, 2026",
-                "CVE-2026-80326",
-                "Ping Identity PingIDM"
-              ],
               [
                 "December 10, 2026",
                 "CVE-2026-145693",
@@ -434,6 +445,11 @@
               "Development"
             ],
             "rows": [
+              [
+                "2026-12-02",
+                "CVE-2025-52913",
+                "NuPoint Unified Messaging: exploitation reported by ENISA EUVD"
+              ],
               [
                 "2026-12-03",
                 "CVE-2026-87887",
@@ -470,12 +486,12 @@
         "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
       },
       {
-        "label": "Acronis Backup vendor advisory",
-        "url": "https://security-advisory.acronis.com/advisories/SEC-12645"
-      },
-      {
         "label": "Microsoft Exchange Server vendor advisory",
         "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693"
+      },
+      {
+        "label": "Acronis Backup vendor advisory",
+        "url": "https://security-advisory.acronis.com/advisories/SEC-12645"
       },
       {
         "label": "CISA KEV catalog",
@@ -484,9 +500,13 @@
       {
         "label": "FIRST EPSS",
         "url": "https://www.first.org/epss/"
+      },
+      {
+        "label": "Google Project Zero 0day In the Wild tracker",
+        "url": "https://docs.google.com/spreadsheets/d/1lkNJ0uQwbeC1ZTRrxdtuPLCIl7mlUreoKfSIgajnSyY"
       }
     ],
     "footer": "Enterprise Cyber Threat Intelligence | December 2026",
-    "generatedAt": "2026-12-08T00:08:04Z"
+    "generatedAt": "2026-12-08T22:08:56Z"
   }
 }

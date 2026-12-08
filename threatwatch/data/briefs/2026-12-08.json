@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "edition": "2026-12-08",
+  "publishedAt": "2026-12-08T22:07:12Z",
+  "window": {
+    "start": "2026-12-08T00:05:42Z",
+    "end": "2026-12-08T22:07:12Z",
+    "note": "KEV additions not present in the previous edition’s catalog snapshot."
+  },
+  "executive": {
+    "summary": "CISA published no new Known Exploited Vulnerabilities since the previous edition. That does not mean no new threats emerged — KEV is one confirmed-exploitation source, and campaigns or zero-days outside it are not covered by today’s automated feeds.",
+    "summarySource": "generated",
+    "counts": {
+      "kevAdded": 0,
+      "kevRansomware": 0,
+      "emergency": 0,
+      "urgent": 0,
+      "criticalHigh": 0,
+      "materialChanges": 4,
+      "kevTotal": 1815
+    },
+    "developments": [
+      "CVE-2026-72898: CISA now flags known ransomware use (Metabase Metabase).",
+      "CVE-2026-136716: EPSS rose from 0.06 to 0.55 (score date 2026-12-08)."
+    ]
+  },
+  "kevLatest": {
+    "date": "2026-12-07",
+    "dueDate": "2026-12-10",
+    "catalogVersion": "2026.12.08",
+    "released": "2026-12-08T17:37:16.9325Z",
+    "items": [
+      {
+        "cve": "CVE-2026-145693",
+        "vendor": "Microsoft",
+        "product": "Exchange Server"
+      }
+    ]
+  },
+  "actions": [],
+  "cves": [],
+  "overflow": 0,
+  "campaigns": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "industries": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "actors": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "remediation": {
+    "groups": {
+      "emergency": [],
+      "urgent": [],
+      "routine": [],
+      "monitor": []
+    },
+    "guidance": {
+      "emergency": "Mitigate exposed instances within 24–72 hours (guidance, not policy).",
+      "urgent": "Remediate within the CISA due date or your next emergency change window.",
+      "routine": "Remediate in the normal patch cycle; prerequisites limit exposure.",
+      "monitor": "Track for exploitation or scope changes."
+    }
+  },
+  "changes": [
+    {
+      "cve": "CVE-2026-72898",
+      "type": "ransomware_flag",
+      "detail": "CISA now flags known ransomware use (Metabase Metabase)."
+    },
+    {
+      "cve": "CVE-2026-136716",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.06 to 0.55 (score date 2026-12-08)."
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.03 to 0.32 (score date 2026-12-08)."
+    },
+    {
+      "cve": "CVE-2026-72529",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.01 to 0.19 (score date 2026-12-08)."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CISA Known Exploited Vulnerabilities",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "version": "2026.12.08",
+      "released": "2026-12-08T17:37:16.9325Z",
+      "fetchedAt": "2026-12-08T22:07:12Z",
+      "status": "ok"
+    },
+    {
+      "name": "FIRST EPSS",
+      "url": "https://www.first.org/epss/",
+      "fetchedAt": "2026-12-08T22:07:12Z",
+      "status": "ok",
+      "note": "Probability estimate; not evidence of exploitation."
+    },
+    {
+      "name": "NVD CVE API 2.0",
+      "url": "https://nvd.nist.gov/",
+      "fetchedAt": "2026-12-08T22:07:12Z",
+      "status": "no data",
+      "note": "Enrichment can lag publication by days."
+    }
+  ],
+  "coverage": {
+    "covered": [
+      "CISA KEV additions",
+      "FIRST EPSS",
+      "NVD CVSS and references"
+    ],
+    "notCovered": [
+      "Campaign, threat actor and industry analysis (requires reviewed editorial input)",
+      "Zero-days not yet in CISA KEV",
+      "Vendor-specific fixed-version validation"
+    ],
+    "unknownFields": [],
+    "editorial": {
+      "present": false,
+      "reviewedBy": null,
+      "reviewedAt": null
+    }
+  },
+  "report": {
+    "version": 1,
+    "title": [
+      "DAILY ENTERPRISE CYBERSECURITY",
+      "THREAT INTELLIGENCE BRIEF"
+    ],
+    "dateLabel": "Tuesday, December 8, 2026",
+    "window": "Reporting window: December 7-8, 2026",
+    "prepared": "Automated edition, issued 7:00 AM ET",
+    "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
+    "sections": [
+      {
+        "id": "summary",
+        "num": 1,
+        "title": "Executive Intelligence Summary",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The leading newly prioritized issue is **CVE-2026-125690 (CVE-2026-125690)**, a critical remote code execution flaw. Malicious exploitation was not confirmed by tracked sources. No fixed release is mapped in NVD data yet. **CVE-2026-142119 (ONLYOFFICE Workspace)** is another important newly highlighted issue; malicious exploitation was not confirmed."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Metric",
+              "Assessment"
+            ],
+            "rows": [
+              [
+                "Newly prioritized CVEs",
+                "3: CVE-2026-125690, ONLYOFFICE Workspace and CVE-2026-64854"
+              ],
+              [
+                "Latest KEV baseline",
+                "1,815 (catalog version 2026.12.08, released 2026-12-08)"
+              ],
+              [
+                "New KEV additions",
+                "None verified in reporting window"
+              ],
+              [
+                "Emergency candidates",
+                "None newly highlighted"
+              ],
+              [
+                "Complete worldwide High/Critical count",
+                "Not established; 1,657 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**Top five actions:** (1) Apply the vendor fix for CVE-2026-125690 (CVE-2026-125690); (2) apply the vendor fix for ONLYOFFICE Workspace (CVE-2026-142119); (3) apply the vendor fix for CVE-2026-64854 (CVE-2026-64854); (4) close previously reported Idunno AntiCsrf, Drupal Core, Optimizely Web Experimentation and Project MONAI MONAI Label KEV exposure; (5) examine CVE-2026-125690 hosts for unexpected child processes and outbound connections."
+          }
+        ]
+      },
+      {
+        "id": "critical",
+        "num": 2,
+        "title": "Critical Vulnerability Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**CVE-2026-125690 - CVE-2026-125690 remote code execution (CVSS 10).** A chain of vulnerabilities in TeamViewer Remote, Tensor and ONE clients could allow an unauthenticated attacker to achieve remote code execution (RCE). Fixed versions are available for all affected products and platforms. Users are strongly advised to update immediately. Further technical details are withheld temporarily to reduce the risk of exploitation. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "2.5% probability / 85th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Not listed in latest verified baseline"
+              ],
+              [
+                "Exploitation",
+                "No malicious exploitation confirmed by tracked sources"
+              ],
+              [
+                "Public exploit",
+                "Public exploit code referenced: 5 unvetted GitHub repositories; weaponized exploit not verified"
+              ],
+              [
+                "Mitigation",
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-142119 - ONLYOFFICE Workspace unsafe deserialization (CVSS 9.8).** ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 1.3% probability / 70th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-64854 - CVE-2026-64854 vulnerability (CVSS 9.8).** Versity Gateway is an S3 object storage server for filesystems. Prior to 1.7.0, when LDAP IAM is configured through --iam-ldap-*, LdapIAMService.buildSearchFilter() in auth/iam_ldap.go interpolates an unescaped access-key ID into an LDAP filter before the request signature is verified. Presigned URL X-Amz-Credential and browser POST x-amz-credential values can inject filter syntax;. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 1.1% probability / 66th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          }
+        ]
+      },
+      {
+        "id": "exploitation",
+        "num": 3,
+        "title": "Active Exploitation and Threat Campaigns",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "No new zero-day or in-the-wild exploitation reports beyond CISA KEV were identified for newly prioritized CVEs in tracked sources (Google Project Zero, ENISA EUVD, VulnCheck KEV). No reliable campaign-specific IP addresses, hashes or domains were identified."
+          },
+          {
+            "type": "p",
+            "text": "No new CISA KEV additions were verified in the reporting window. The latest additions remain the 1 entry added December 7, 2026: Microsoft Exchange Server. The federal remediation deadline for those entries is **December 10, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+          },
+          {
+            "type": "p",
+            "text": "CVE-2026-72898: CISA now flags known ransomware use (Metabase Metabase)."
+          },
+          {
+            "type": "p",
+            "text": "**Defensive hunting:** for CVE-2026-125690 (CVE-2026-125690), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for ONLYOFFICE Workspace (CVE-2026-142119), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for CVE-2026-64854 (CVE-2026-64854), review the affected service's logs for unusual requests and changes around the disclosure date."
+          }
+        ]
+      },
+      {
+        "id": "industry",
+        "num": 4,
+        "title": "Industry and Market Threat Landscape",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Industry / market",
+              "Observed activity vs. possible exposure"
+            ],
+            "rows": [
+              [
+                "Healthcare / medical imaging",
+                "Possible CVE-2026-125690, CVE-2026-64854 and ONLYOFFICE Workspace exposure; targeting unknown"
+              ],
+              [
+                "Education / research",
+                "Possible CVE-2026-125690, CVE-2026-64854 and ONLYOFFICE Workspace exposure; targeting unknown"
+              ],
+              [
+                "Technology / software",
+                "Potential CVE-2026-125690, CVE-2026-64854 and ONLYOFFICE Workspace dependency exposure"
+              ],
+              [
+                "Government / defense",
+                "Possible CVE-2026-125690, CVE-2026-64854 and ONLYOFFICE Workspace exposure; no new sector-specific targeting confirmed"
+              ],
+              [
+                "Financial services",
+                "Possible CVE-2026-125690, CVE-2026-64854 and ONLYOFFICE Workspace exposure; targeting unknown"
+              ],
+              [
+                "Manufacturing / energy / utilities",
+                "Possible CVE-2026-125690, CVE-2026-64854 and ONLYOFFICE Workspace exposure; targeting unknown"
+              ],
+              [
+                "Retail / transportation",
+                "Possible CVE-2026-125690, CVE-2026-64854 and ONLYOFFICE Workspace exposure; targeting unknown"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Geography and organization-size targeting were not reliably established. Product use indicates possible exposure, not observed attacker selection."
+          }
+        ]
+      },
+      {
+        "id": "actors",
+        "num": 5,
+        "title": "Threat Actor Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Actor / cluster",
+              "Attribution and activity"
+            ],
+            "rows": [
+              [
+                "CVE-2026-125690 operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "ONLYOFFICE Workspace operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "CVE-2026-64854 operators",
+                "No confirmed malicious exploitation or attribution."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed CVE-2026-125690, ONLYOFFICE Workspace and CVE-2026-64854 services. These mappings support defensive detection and do not establish actor attribution."
+          }
+        ]
+      },
+      {
+        "id": "remediation",
+        "num": 6,
+        "title": "Enterprise Risk and Remediation Decisions",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Priority",
+              "Scenario",
+              "Suggested window"
+            ],
+            "rows": [
+              [
+                "Emergency",
+                "Unremediated confirmed-exploited Acronis Backup, Danfoss AK-SM 800A Series, Drupal Core, Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router or Idunno AntiCsrf exposure",
+                "Immediate containment and applicable forensic triage"
+              ],
+              [
+                "Urgent",
+                "Vulnerable CVE-2026-125690 (CVE-2026-125690)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable ONLYOFFICE Workspace (CVE-2026-142119)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable CVE-2026-64854 (CVE-2026-64854)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Routine",
+                "Affected but effectively restricted software",
+                "Controlled maintenance window"
+              ],
+              [
+                "Monitor",
+                "Verified fixed or nonaffected software",
+                "Watch for material new evidence"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Response windows are recommendations, not mandatory policy. No organization-specific exposure, compromise, asset criticality or patch status was established."
+          }
+        ]
+      },
+      {
+        "id": "changes",
+        "num": 7,
+        "title": "Significant Changes to Previously Reported Issues",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Issue",
+              "Material development"
+            ],
+            "rows": [
+              [
+                "Microsoft Exchange Server CVE-2026-145693",
+                "No significant new development established since December 7"
+              ],
+              [
+                "BerriAI LiteLLM CVE-2026-145672",
+                "No significant new development established since December 7"
+              ],
+              [
+                "CVE-2026-130001 CVE-2026-130001",
+                "No significant new development established since December 7"
+              ],
+              [
+                "Edimax BR-6288ACL CVE-2026-145770",
+                "No significant new development established since December 7"
+              ],
+              [
+                "Tribulant Software Newsletters CVE-2026-141047",
+                "No significant new development established since December 6"
+              ],
+              [
+                "Booknetic Booknetic CVE-2026-138480",
+                "No significant new development established since December 6"
+              ],
+              [
+                "CVE-2026-145650 CVE-2026-145650",
+                "No significant new development established since December 6"
+              ],
+              [
+                "Microsoft Azure API Management (APIM) CVE-2026-139934",
+                "No significant new development established since December 5"
+              ],
+              [
+                "Ping Identity PingIDM CVE-2026-80325",
+                "Public exploit code now referenced; EPSS rose from 0.03 to 0.32"
+              ],
+              [
+                "Ping Identity PingIDM CVE-2026-80326",
+                "No significant new development established since December 5"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "CVE-2026-125690 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125690"
+      },
+      {
+        "label": "CVE-2026-142119 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+      },
+      {
+        "label": "CVE-2026-64854 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64854"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "FIRST EPSS",
+        "url": "https://www.first.org/epss/"
+      }
+    ],
+    "footer": "Enterprise Cyber Threat Intelligence | 8 Dec 2026",
+    "reviewedBy": null,
+    "generatedAt": "2026-12-08T22:08:55Z",
+    "prioritized": [
+      "CVE-2026-125690",
+      "CVE-2026-142119",
+      "CVE-2026-64854"
+    ]
+  }
+}
