@@ -1,0 +1,1196 @@
+{
+  "schemaVersion": 1,
+  "edition": "2026-12-09",
+  "publishedAt": "2026-12-10T01:09:57Z",
+  "window": {
+    "start": "2026-12-08T22:07:12Z",
+    "end": "2026-12-10T01:09:57Z",
+    "note": "KEV additions not present in the previous edition’s catalog snapshot."
+  },
+  "executive": {
+    "summary": "CISA added 6 vulnerabilities to the Known Exploited Vulnerabilities catalog since the previous edition, affecting F5, Microsoft, Cisco. 3 meet the emergency criteria (confirmed exploitation plus critical severity or unauthenticated network exposure).",
+    "summarySource": "generated",
+    "counts": {
+      "kevAdded": 6,
+      "kevRansomware": 0,
+      "emergency": 3,
+      "urgent": 1,
+      "criticalHigh": 4,
+      "materialChanges": 0,
+      "kevTotal": 1821
+    },
+    "developments": [
+      "CVE-2026-142748 — Microsoft .NET Framework: Microsoft .NET Framework Code Injection Vulnerability (emergency)",
+      "CVE-2026-145717 — F5 BIG-IP APM: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability (emergency)",
+      "CVE-2026-131530 — Cisco Secure Email Gateway: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability (emergency)"
+    ]
+  },
+  "kevLatest": {
+    "date": "2026-12-09",
+    "dueDate": "2026-12-12",
+    "catalogVersion": "2026.12.09",
+    "released": "2026-12-09T20:16:27.4496Z",
+    "items": [
+      {
+        "cve": "CVE-2026-131530",
+        "vendor": "Cisco",
+        "product": "Secure Email Gateway"
+      },
+      {
+        "cve": "CVE-2026-142748",
+        "vendor": "Microsoft",
+        "product": ".NET Framework"
+      },
+      {
+        "cve": "CVE-2026-144435",
+        "vendor": "F5",
+        "product": "AI Guardrails and Red Team"
+      },
+      {
+        "cve": "CVE-2026-145717",
+        "vendor": "F5",
+        "product": "BIG-IP APM"
+      },
+      {
+        "cve": "CVE-2026-23871",
+        "vendor": "Meta Platforms",
+        "product": "WhatsApp"
+      },
+      {
+        "cve": "CVE-2026-52910",
+        "vendor": "Linux",
+        "product": "Kernel"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "rank": 1,
+      "cve": "CVE-2026-142748",
+      "priority": "emergency",
+      "title": "Patch or mitigate Microsoft .NET Framework (CVE-2026-142748)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.8; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal Microsoft .NET Framework instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-12."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+        "https://www.first.org/epss/"
+      ]
+    },
+    {
+      "rank": 2,
+      "cve": "CVE-2026-145717",
+      "priority": "emergency",
+      "title": "Patch or mitigate F5 BIG-IP APM (CVE-2026-145717)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.3; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal F5 BIG-IP APM instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-12."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+        "https://my.f5.com/manage/s/article/K000163963"
+      ]
+    },
+    {
+      "rank": 3,
+      "cve": "CVE-2026-131530",
+      "priority": "emergency",
+      "title": "Patch or mitigate Cisco Secure Email Gateway (CVE-2026-131530)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 6.5; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal Cisco Secure Email Gateway instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-12."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+      ]
+    },
+    {
+      "rank": 4,
+      "cve": "CVE-2026-23871",
+      "priority": "urgent",
+      "title": "Patch or mitigate Meta Platforms WhatsApp (CVE-2026-23871)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 3.5.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal Meta Platforms WhatsApp instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-23."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+        "https://www.first.org/epss/"
+      ]
+    }
+  ],
+  "cves": [
+    {
+      "cve": "CVE-2026-142748",
+      "vendor": "Microsoft",
+      "product": ".NET Framework",
+      "name": "Microsoft .NET Framework Code Injection Vulnerability",
+      "description": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+      "kev": {
+        "dateAdded": "2026-12-09",
+        "dueDate": "2026-12-12",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "3.1",
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "NONE",
+        "source": "secure@microsoft.com"
+      },
+      "epss": {
+        "score": 0.09176,
+        "percentile": 0.95507,
+        "date": "2026-12-09"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-94"
+      ],
+      "nvdStatus": "Analyzed",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.8; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    },
+    {
+      "cve": "CVE-2026-145717",
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "kev": {
+        "dateAdded": "2026-12-09",
+        "dueDate": "2026-12-12",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "4.0",
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "NONE",
+        "source": "f5sirt@f5.com"
+      },
+      "epss": null,
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-95"
+      ],
+      "nvdStatus": "Modified",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.3; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://my.f5.com/manage/s/article/K000163963"
+        }
+      ],
+      "unknown": [
+        "EPSS",
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    },
+    {
+      "cve": "CVE-2026-131530",
+      "vendor": "Cisco",
+      "product": "Secure Email Gateway",
+      "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "description": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+      "kev": {
+        "dateAdded": "2026-12-09",
+        "dueDate": "2026-12-12",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "3.1",
+        "score": 6.5,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "NONE",
+        "source": "psirt@cisco.com"
+      },
+      "epss": null,
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-95"
+      ],
+      "nvdStatus": "Analyzed",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 6.5; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+        }
+      ],
+      "unknown": [
+        "EPSS",
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    },
+    {
+      "cve": "CVE-2026-23871",
+      "vendor": "Meta Platforms",
+      "product": "WhatsApp",
+      "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "description": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+      "kev": {
+        "dateAdded": "2026-12-09",
+        "dueDate": "2026-12-23",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "3.1",
+        "score": 3.5,
+        "severity": "LOW",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
+        "attackVector": "NETWORK",
+        "privileges": "LOW",
+        "userInteraction": "REQUIRED",
+        "source": "cve-assign@fb.com"
+      },
+      "epss": {
+        "score": 0.0048,
+        "percentile": 0.43144,
+        "date": "2026-12-09"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-20"
+      ],
+      "nvdStatus": "Modified",
+      "priority": "urgent",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 3.5.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://www.facebook.com/security/advisories/cve-2026-23871"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://www.whatsapp.com/security/advisories/2026"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://www.facebook.com/security/advisories/cve-2026-23871"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://www.facebook.com/security/advisories/cve-2026-23871"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://www.whatsapp.com/security/advisories/2026"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    },
+    {
+      "cve": "CVE-2026-52910",
+      "vendor": "Linux",
+      "product": "Kernel",
+      "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "description": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+      "kev": {
+        "dateAdded": "2026-12-09",
+        "dueDate": "2026-12-12",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "3.1",
+        "score": 7.8,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+        "attackVector": "LOCAL",
+        "privileges": "LOW",
+        "userInteraction": "NONE",
+        "source": "416baaa9-dc9f-4396-8d5f-8c081fb06d67"
+      },
+      "epss": {
+        "score": 0.00157,
+        "percentile": 0.04979,
+        "date": "2026-12-09"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-362"
+      ],
+      "nvdStatus": "Modified",
+      "priority": "routine",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 7.8; requires local access or high privileges.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "KEV reference",
+          "url": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    },
+    {
+      "cve": "CVE-2026-144435",
+      "vendor": "F5",
+      "product": "AI Guardrails and Red Team",
+      "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+      "kev": {
+        "dateAdded": "2026-12-09",
+        "dueDate": "2026-12-23",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "4.0",
+        "score": 8.5,
+        "severity": "HIGH",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "attackVector": "NETWORK",
+        "privileges": "HIGH",
+        "userInteraction": "NONE",
+        "source": "f5sirt@f5.com"
+      },
+      "epss": null,
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-918"
+      ],
+      "nvdStatus": "Analyzed",
+      "priority": "routine",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 8.5; requires local access or high privileges.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://my.f5.com/manage/s/article/K000163962"
+        }
+      ],
+      "unknown": [
+        "EPSS",
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    }
+  ],
+  "overflow": 0,
+  "campaigns": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "industries": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "actors": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "remediation": {
+    "groups": {
+      "emergency": [
+        "CVE-2026-142748",
+        "CVE-2026-145717",
+        "CVE-2026-131530"
+      ],
+      "urgent": [
+        "CVE-2026-23871"
+      ],
+      "routine": [
+        "CVE-2026-52910",
+        "CVE-2026-144435"
+      ],
+      "monitor": []
+    },
+    "guidance": {
+      "emergency": "Mitigate exposed instances within 24–72 hours (guidance, not policy).",
+      "urgent": "Remediate within the CISA due date or your next emergency change window.",
+      "routine": "Remediate in the normal patch cycle; prerequisites limit exposure.",
+      "monitor": "Track for exploitation or scope changes."
+    }
+  },
+  "changes": [
+    {
+      "cve": "CVE-2026-142748",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-09."
+    },
+    {
+      "cve": "CVE-2026-145717",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-09."
+    },
+    {
+      "cve": "CVE-2026-131530",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-09."
+    },
+    {
+      "cve": "CVE-2026-23871",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-09."
+    },
+    {
+      "cve": "CVE-2026-52910",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-09."
+    },
+    {
+      "cve": "CVE-2026-144435",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-09."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CISA Known Exploited Vulnerabilities",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "version": "2026.12.09",
+      "released": "2026-12-09T20:16:27.4496Z",
+      "fetchedAt": "2026-12-10T01:09:58Z",
+      "status": "ok"
+    },
+    {
+      "name": "FIRST EPSS",
+      "url": "https://www.first.org/epss/",
+      "fetchedAt": "2026-12-10T01:09:58Z",
+      "status": "ok",
+      "note": "Probability estimate; not evidence of exploitation."
+    },
+    {
+      "name": "NVD CVE API 2.0",
+      "url": "https://nvd.nist.gov/",
+      "fetchedAt": "2026-12-10T01:09:58Z",
+      "status": "ok",
+      "note": "Enrichment can lag publication by days."
+    }
+  ],
+  "coverage": {
+    "covered": [
+      "CISA KEV additions",
+      "FIRST EPSS",
+      "NVD CVSS and references"
+    ],
+    "notCovered": [
+      "Campaign, threat actor and industry analysis (requires reviewed editorial input)",
+      "Zero-days not yet in CISA KEV",
+      "Vendor-specific fixed-version validation"
+    ],
+    "unknownFields": [
+      "Affected versions",
+      "EPSS",
+      "Exploit maturity",
+      "Fixed versions"
+    ],
+    "editorial": {
+      "present": false,
+      "reviewedBy": null,
+      "reviewedAt": null
+    }
+  },
+  "report": {
+    "version": 1,
+    "title": [
+      "DAILY ENTERPRISE CYBERSECURITY",
+      "THREAT INTELLIGENCE BRIEF"
+    ],
+    "dateLabel": "Wednesday, December 9, 2026",
+    "window": "Reporting window: December 8-9, 2026",
+    "prepared": "Automated edition, issued 7:00 AM ET",
+    "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
+    "sections": [
+      {
+        "id": "summary",
+        "num": 1,
+        "title": "Executive Intelligence Summary",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The leading newly prioritized issue is **CVE-2026-142748 (Microsoft .NET Framework)**, a critical code injection flaw; it is listed in CISA KEV on 2026-12-09 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-09. A vendor fix reference is available. **CVE-2026-23871 (Meta Platforms WhatsApp)** is another important newly highlighted issue; it is listed in CISA KEV on 2026-12-09 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-09."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Metric",
+              "Assessment"
+            ],
+            "rows": [
+              [
+                "Newly prioritized CVEs",
+                "9: Microsoft .NET Framework, Meta Platforms WhatsApp, F5 BIG-IP APM, F5 AI Guardrails and Red Team, Cisco Secure Email Gateway, Linux Kernel and 3 more"
+              ],
+              [
+                "Latest KEV baseline",
+                "1,821 (catalog version 2026.12.09, released 2026-12-09)"
+              ],
+              [
+                "New KEV additions",
+                "CVE-2026-142748 (Microsoft .NET Framework), CVE-2026-23871 (Meta Platforms WhatsApp), CVE-2026-145717 (F5 BIG-IP APM), CVE-2026-144435 (F5 AI Guardrails and Red Team), CVE-2026-131530 (Cisco Secure Email Gateway) and 1 more"
+              ],
+              [
+                "New zero-day / in-the-wild reports",
+                "CVE-2026-142748 (Microsoft .NET Framework), CVE-2026-23871 (Meta Platforms WhatsApp), CVE-2026-145717 (F5 BIG-IP APM) and CVE-2026-144435 (F5 AI Guardrails and Red Team)"
+              ],
+              [
+                "Emergency candidates",
+                "5 newly highlighted: exposed Microsoft .NET Framework, exposed Meta Platforms WhatsApp, exposed F5 BIG-IP APM and exposed F5 AI Guardrails and Red Team"
+              ],
+              [
+                "Complete worldwide High/Critical count",
+                "Not established; 2,177 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**Top five actions:** (1) Isolate or patch exposed Microsoft .NET Framework (CVE-2026-142748); (2) isolate or patch exposed Meta Platforms WhatsApp (CVE-2026-23871); (3) isolate or patch exposed F5 BIG-IP APM (CVE-2026-145717); (4) close previously reported Mitel MiCollab, Vates Xen Orchestra, Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router and Danfoss AK-SM 800A Series KEV exposure; (5) examine Microsoft .NET Framework hosts for unexpected child processes and outbound connections."
+          }
+        ]
+      },
+      {
+        "id": "critical",
+        "num": 2,
+        "title": "Critical Vulnerability Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**CVE-2026-142748 - Microsoft .NET Framework code injection (CVSS 9.8).** Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network. Affected releases (NVD): .net framework = 3.5; .net framework = 4.6.2; .net framework = 4.7; +4 more. Fixed package release: not mapped in NVD ranges; 2 vendor patch or advisory references available. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "9.2% probability / 95th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Listed 2026-12-09; federal due date 2026-12-12"
+              ],
+              [
+                "Exploitation",
+                "Listed in CISA KEV on 2026-12-09 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-09; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "Public exploit code referenced: 36 unvetted GitHub repositories; weaponized exploit not verified"
+              ],
+              [
+                "Mitigation",
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-23871 - Meta Platforms WhatsApp server-side request forgery (CVSS 3.5).** Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. Affected releases (NVD): whatsapp >= 2.20.198.3, <= 2.26.17.4; whatsapp business >= 2.20.198.3, <= 2.26.17.4. Fixed package release: not mapped in NVD ranges; 6 vendor patch or advisory references available. Attack path: network-accessible; low-privileged authentication required; user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "0.5% probability / 43rd percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Listed 2026-12-09; federal due date 2026-12-23"
+              ],
+              [
+                "Exploitation",
+                "Listed in CISA KEV on 2026-12-09 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-09; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-145717 - F5 BIG-IP APM code injection (CVSS 9.3).** When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Affected releases (NVD): big-ip access policy manager >= 17.1.0, <= 17.1.3; big-ip access policy manager >= 17.5.0, <= 17.5.1; big-ip access policy manager = 21.1.0. Fixed package release: not mapped in NVD ranges; 1 vendor patch or advisory reference available. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "Not verified"
+              ],
+              [
+                "CISA KEV",
+                "Listed 2026-12-09; federal due date 2026-12-12"
+              ],
+              [
+                "Exploitation",
+                "Listed in CISA KEV on 2026-12-09 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-09; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-144435 - F5 AI Guardrails and Red Team server-side request forgery (CVSS 8.5).** Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Affected releases (NVD): ai guardrails >= 10.102.0, < 10.160.5.1; ai red team >= 10.102.0, < 10.160.5.1. Fixed version (first unaffected release per NVD ranges): ai guardrails 10.160.5.1, ai red team 10.160.5.1. Attack path: network-accessible; high-privileged authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "Not verified"
+              ],
+              [
+                "CISA KEV",
+                "Listed 2026-12-09; federal due date 2026-12-23"
+              ],
+              [
+                "Exploitation",
+                "Listed in CISA KEV on 2026-12-09 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-09; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-131530 - Cisco Secure Email Gateway code injection (CVSS 6.5).** A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. Affected releases (NVD): asyncos = 13.0.0-392; asyncos = 13.0.5-007; asyncos = 13.5.1-277; +22 more. Fixed package release: not mapped in NVD ranges; 1 vendor patch or advisory reference available. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "Not verified"
+              ],
+              [
+                "CISA KEV",
+                "Listed 2026-12-09; federal due date 2026-12-12"
+              ],
+              [
+                "Exploitation",
+                "Listed in CISA KEV on 2026-12-09 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-09; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-52910 - Linux Kernel out-of-bounds read (CVSS 7.8).** In the Linux kernel, the following vulnerability has been resolved: bpf: Free reuseport cBPF prog after RCU grace period. Eulgyu Kim reported the splat below with a repro. [0] The repro sets up a UDP reuseport group with a cBPF prog and replaces it with a new one while another thread is sending a UDP packet to the group. The reuseport prog is freed by sk_reuseport_prog_free(). Affected releases (NVD): linux kernel >= 4.5, < 5.10.259; linux kernel >= 5.11, < 5.15.210; linux kernel >= 5.16, < 6.1.176; +5 more. Fixed version (first unaffected release per NVD ranges): linux kernel 5.10.259, linux kernel 5.15.210, linux kernel 6.1.176, linux kernel 6.6.143. Attack path: local access required; low-privileged authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 0.2% probability / 4th percentile (FIRST EPSS). CISA KEV: Listed 2026-12-09; federal due date 2026-12-12. Exploitation: Listed in CISA KEV on 2026-12-09 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-09; independently corroborated victim evidence not established. Public exploit code referenced: 2 unvetted GitHub repositories; weaponized exploit not verified. Mitigation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable.."
+          },
+          {
+            "type": "p",
+            "text": "Also prioritized: CVE-2026-129245 (CVE-2026-129245, urgent); CVE-2026-48739 (CVE-2026-48739, urgent); CVE-2026-141736 (Google Chrome, urgent). Details are in the Vulnerability Validation catalog."
+          }
+        ]
+      },
+      {
+        "id": "exploitation",
+        "num": 3,
+        "title": "Active Exploitation and Threat Campaigns",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "CVE-2026-142748 (Microsoft .NET Framework): listed in CISA KEV on 2026-12-09 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-09. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-23871 (Meta Platforms WhatsApp): listed in CISA KEV on 2026-12-09 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-09. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-145717 (F5 BIG-IP APM): listed in CISA KEV on 2026-12-09 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-09. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-144435 (F5 AI Guardrails and Red Team): listed in CISA KEV on 2026-12-09 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-09. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-131530 (Cisco Secure Email Gateway): listed in CISA KEV on 2026-12-09 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-09. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-52910 (Linux Kernel): listed in CISA KEV on 2026-12-09 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-09. No named actor, verified victim count or campaign is established in tracked sources. No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds."
+          },
+          {
+            "type": "p",
+            "text": "CISA added 6 vulnerabilities to the KEV catalog in the reporting window: Microsoft .NET Framework, F5 BIG-IP APM, Cisco Secure Email Gateway, Meta Platforms WhatsApp, Linux Kernel and F5 AI Guardrails and Red Team. The federal remediation deadline is **December 12, 2026** (latest December 23, 2026). This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+          },
+          {
+            "type": "p",
+            "text": "**Defensive hunting:** for Microsoft .NET Framework (CVE-2026-142748), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Meta Platforms WhatsApp (CVE-2026-23871), review outbound requests from the service to internal addresses or cloud metadata endpoints; for F5 BIG-IP APM (CVE-2026-145717), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for F5 AI Guardrails and Red Team (CVE-2026-144435), review outbound requests from the service to internal addresses or cloud metadata endpoints."
+          }
+        ]
+      },
+      {
+        "id": "industry",
+        "num": 4,
+        "title": "Industry and Market Threat Landscape",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Industry / market",
+              "Observed activity vs. possible exposure"
+            ],
+            "rows": [
+              [
+                "Healthcare / medical imaging",
+                "Possible Cisco Secure Email Gateway, F5 AI Guardrails and Red Team and F5 BIG-IP APM exposure; targeting unknown"
+              ],
+              [
+                "Education / research",
+                "Possible Cisco Secure Email Gateway, F5 AI Guardrails and Red Team and F5 BIG-IP APM exposure; targeting unknown"
+              ],
+              [
+                "Technology / software",
+                "Potential Cisco Secure Email Gateway, F5 AI Guardrails and Red Team, F5 BIG-IP APM and Linux Kernel dependency exposure"
+              ],
+              [
+                "Government / defense",
+                "Possible Cisco Secure Email Gateway, F5 AI Guardrails and Red Team and F5 BIG-IP APM exposure; no new sector-specific targeting confirmed"
+              ],
+              [
+                "Financial services",
+                "Possible Cisco Secure Email Gateway, F5 AI Guardrails and Red Team and F5 BIG-IP APM exposure; targeting unknown"
+              ],
+              [
+                "Manufacturing / energy / utilities",
+                "Possible Cisco Secure Email Gateway, F5 AI Guardrails and Red Team and F5 BIG-IP APM exposure; targeting unknown"
+              ],
+              [
+                "Retail / transportation",
+                "Possible Cisco Secure Email Gateway, F5 AI Guardrails and Red Team and F5 BIG-IP APM exposure; targeting unknown"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Geography and organization-size targeting were not reliably established. Product use indicates possible exposure, not observed attacker selection."
+          }
+        ]
+      },
+      {
+        "id": "actors",
+        "num": 5,
+        "title": "Threat Actor Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Actor / cluster",
+              "Attribution and activity"
+            ],
+            "rows": [
+              [
+                "Microsoft .NET Framework operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "Meta Platforms WhatsApp operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "F5 BIG-IP APM operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "F5 AI Guardrails and Red Team operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "Cisco Secure Email Gateway operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "Linux Kernel operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Microsoft .NET Framework, Meta Platforms WhatsApp, F5 BIG-IP APM and F5 AI Guardrails and Red Team services. These mappings support defensive detection and do not establish actor attribution."
+          }
+        ]
+      },
+      {
+        "id": "remediation",
+        "num": 6,
+        "title": "Enterprise Risk and Remediation Decisions",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Priority",
+              "Scenario",
+              "Suggested window"
+            ],
+            "rows": [
+              [
+                "Emergency",
+                "Microsoft .NET Framework (CVE-2026-142748) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "Meta Platforms WhatsApp (CVE-2026-23871) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "F5 BIG-IP APM (CVE-2026-145717) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "F5 AI Guardrails and Red Team (CVE-2026-144435) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "Cisco Secure Email Gateway (CVE-2026-131530) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "Unremediated confirmed-exploited Acronis Backup, Danfoss AK-SM 800A Series, Drupal Core, Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router or Idunno AntiCsrf exposure",
+                "Immediate containment and applicable forensic triage"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Linux Kernel (CVE-2026-52910)",
+                "Update to 5.10.259 in 24-72 hours"
+              ],
+              [
+                "Routine",
+                "Affected but effectively restricted software",
+                "Controlled maintenance window"
+              ],
+              [
+                "Monitor",
+                "Verified fixed or nonaffected software",
+                "Watch for material new evidence"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Response windows are recommendations, not mandatory policy. No organization-specific exposure, compromise, asset criticality or patch status was established."
+          }
+        ]
+      },
+      {
+        "id": "changes",
+        "num": 7,
+        "title": "Significant Changes to Previously Reported Issues",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Issue",
+              "Material development"
+            ],
+            "rows": [
+              [
+                "CVE-2026-125690 CVE-2026-125690",
+                "Public exploit references rose to 8"
+              ],
+              [
+                "ONLYOFFICE Workspace CVE-2026-142119",
+                "No significant new development established since December 8"
+              ],
+              [
+                "CVE-2026-64854 CVE-2026-64854",
+                "No significant new development established since December 8"
+              ],
+              [
+                "Microsoft Exchange Server CVE-2026-145693",
+                "No significant new development established since December 7"
+              ],
+              [
+                "BerriAI LiteLLM CVE-2026-145672",
+                "No significant new development established since December 7"
+              ],
+              [
+                "CVE-2026-130001 CVE-2026-130001",
+                "No significant new development established since December 7"
+              ],
+              [
+                "Edimax BR-6288ACL CVE-2026-145770",
+                "No significant new development established since December 7"
+              ],
+              [
+                "Tribulant Software Newsletters CVE-2026-141047",
+                "No significant new development established since December 6"
+              ],
+              [
+                "Booknetic Booknetic CVE-2026-138480",
+                "No significant new development established since December 6"
+              ],
+              [
+                "CVE-2026-145650 CVE-2026-145650",
+                "No significant new development established since December 6"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Microsoft .NET Framework vendor advisory",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+      },
+      {
+        "label": "CVE-2026-142748 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+      },
+      {
+        "label": "Meta Platforms WhatsApp vendor advisory",
+        "url": "https://www.facebook.com/security/advisories/cve-2026-23871"
+      },
+      {
+        "label": "CVE-2026-23871 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+      },
+      {
+        "label": "F5 BIG-IP APM vendor advisory",
+        "url": "https://my.f5.com/manage/s/article/K000163963"
+      },
+      {
+        "label": "CVE-2026-145717 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
+      },
+      {
+        "label": "F5 AI Guardrails and Red Team vendor advisory",
+        "url": "https://my.f5.com/manage/s/article/K000163962"
+      },
+      {
+        "label": "CVE-2026-144435 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
+      },
+      {
+        "label": "Cisco Secure Email Gateway vendor advisory",
+        "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+      },
+      {
+        "label": "CVE-2026-131530 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
+      },
+      {
+        "label": "CVE-2026-52910 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "FIRST EPSS",
+        "url": "https://www.first.org/epss/"
+      }
+    ],
+    "footer": "Enterprise Cyber Threat Intelligence | 9 Dec 2026",
+    "reviewedBy": null,
+    "generatedAt": "2026-12-10T01:11:50Z",
+    "prioritized": [
+      "CVE-2026-142748",
+      "CVE-2026-23871",
+      "CVE-2026-145717",
+      "CVE-2026-144435",
+      "CVE-2026-131530",
+      "CVE-2026-52910",
+      "CVE-2026-129245",
+      "CVE-2026-48739",
+      "CVE-2026-141736"
+    ]
+  }
+}
