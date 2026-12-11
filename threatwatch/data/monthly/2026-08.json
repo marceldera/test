@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "month": "2026-08",
   "complete": true,
-  "updatedAt": "2026-12-10T01:09:57Z",
+  "updatedAt": "2026-12-11T03:56:32Z",
   "metrics": [
     {
       "id": "kev_added",
@@ -11,7 +11,7 @@
       "rule": "CVE entries whose CISA dateAdded falls in the month.",
       "source": "CISA KEV",
       "window": "2026-08-01 to 2026-08-31 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-10T01:09:57Z"
+      "updatedAt": "2026-12-11T03:56:32Z"
     },
     {
       "id": "vendors",
@@ -20,7 +20,7 @@
       "rule": "Unique vendorProject values among the month’s KEV entries.",
       "source": "CISA KEV",
       "window": "2026-08-01 to 2026-08-31 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-10T01:09:57Z"
+      "updatedAt": "2026-12-11T03:56:32Z"
     },
     {
       "id": "ransomware",
@@ -29,16 +29,16 @@
       "rule": "Month’s KEV entries where CISA sets knownRansomwareCampaignUse = Known.",
       "source": "CISA KEV",
       "window": "2026-08-01 to 2026-08-31 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-10T01:09:57Z"
+      "updatedAt": "2026-12-11T03:56:32Z"
     },
     {
       "id": "epss90",
       "label": "EPSS ≥ 90th percentile",
-      "value": 26,
-      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-09).",
+      "value": 27,
+      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-10).",
       "source": "FIRST EPSS",
       "window": "2026-08-01 to 2026-08-31 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-10T01:09:57Z"
+      "updatedAt": "2026-12-11T03:56:32Z"
     }
   ],
   "notice": "These are CISA KEV catalog counts, not a count of total cyber incidents.",
@@ -50,7 +50,7 @@
       "product": "N-central",
       "concern": "N-able N-central Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98907,
+      "epssPercentile": 0.98909,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -61,7 +61,7 @@
       "product": "N-central",
       "concern": "N-able N-central Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98793,
+      "epssPercentile": 0.98795,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -105,7 +105,7 @@
       "product": "LoadMaster",
       "concern": "Progress LoadMaster Command Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99947,
+      "epssPercentile": 0.99957,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -116,7 +116,7 @@
       "product": "Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD)",
       "concern": "Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) Heap Inspection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.83126,
+      "epssPercentile": 0.83154,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -127,7 +127,7 @@
       "product": "Windows Ancillary Function Driver for WinSock",
       "concern": "Microsoft Windows Ancillary Function Driver for WinSock Use-After-Free Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.93886,
+      "epssPercentile": 0.93897,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -149,7 +149,7 @@
       "product": "Ray",
       "concern": "Ray-Project Ray Code Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99168,
+      "epssPercentile": 0.99169,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -160,7 +160,7 @@
       "product": "Internet Key Exchange (IKE) Service Extensions",
       "concern": "Microsoft Internet Key Exchange (IKE) Service Extensions Double Free Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99585,
+      "epssPercentile": 0.9959,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -171,7 +171,7 @@
       "product": "SharePoint",
       "concern": "Microsoft SharePoint Weak Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99382,
+      "epssPercentile": 0.99383,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -193,7 +193,7 @@
       "product": "macOS",
       "concern": "Apple macOS Improper Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.97306,
+      "epssPercentile": 0.97311,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -204,7 +204,7 @@
       "product": "MLflow",
       "concern": "MLflow Server-Side Request Forgery Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98882,
+      "epssPercentile": 0.98884,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -215,7 +215,7 @@
       "product": "Server",
       "concern": "TrueConf Server Missing Authentication for Critical Function Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.9739,
+      "epssPercentile": 0.97394,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -226,7 +226,7 @@
       "product": "Server",
       "concern": "TrueConf Server Code Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.83242,
+      "epssPercentile": 0.98138,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -237,7 +237,7 @@
       "product": "Zimbra Collaboration Suite (ZCS)",
       "concern": "Zimbra Collaboration Suite (ZCS) OS Command Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99554,
+      "epssPercentile": 0.99555,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -248,7 +248,7 @@
       "product": "HTTP Server and Oracle Weblogic Server Proxy Plug-in",
       "concern": "Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in Improper Access Control Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99501,
+      "epssPercentile": 0.99502,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -270,7 +270,7 @@
       "product": "Libuser",
       "concern": "Red Hat Libuser Race Condition Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.96764,
+      "epssPercentile": 0.96771,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -281,7 +281,7 @@
       "product": "Automatic Bug Reporting Tool",
       "concern": "Red Hat Automatic Bug Reporting Tool Privilege Escalation Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.92543,
+      "epssPercentile": 0.92557,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -292,7 +292,7 @@
       "product": "SQL Server",
       "concern": "Microsoft SQL Server Remote Code Execution Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99102,
+      "epssPercentile": 0.99104,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -314,7 +314,7 @@
       "product": "Kernel",
       "concern": "Linux Kernel Out-of-Bounds Write Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.95392,
+      "epssPercentile": 0.954,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -325,7 +325,7 @@
       "product": "NetScaler ADC and NetScaler Gateway",
       "concern": "Citrix NetScaler ADC and NetScaler Gateway Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.89867,
+      "epssPercentile": 0.89886,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -336,7 +336,7 @@
       "product": "ownCloud",
       "concern": "ownCloud Improper Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98849,
+      "epssPercentile": 0.98851,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -347,7 +347,7 @@
       "product": "Kernel",
       "concern": "Linux Kernel Unspecified Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.72536,
+      "epssPercentile": 0.72576,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -358,7 +358,7 @@
       "product": "Artifactory",
       "concern": "JFrog Artifactory Improper Limitation of a Pathname to a Restricted Directory Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.6574,
+      "epssPercentile": 0.6578,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -380,7 +380,7 @@
       "product": "NG/MF",
       "concern": "PaperCut NG/MF Unsafe Reflection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99229,
+      "epssPercentile": 0.9923,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     }
@@ -428,7 +428,7 @@
               ],
               [
                 "EPSS ≥ 90th percentile",
-                "26 of the month's KEV entries"
+                "27 of the month's KEV entries"
               ],
               [
                 "Exploited or zero-day outside KEV",
@@ -1013,6 +1013,6 @@
       }
     ],
     "footer": "Enterprise Cyber Threat Intelligence | August 2026",
-    "generatedAt": "2026-12-10T01:11:51Z"
+    "generatedAt": "2026-12-11T03:58:56Z"
   }
 }

@@ -1,8 +1,8 @@
 {
   "repo": "projectdiscovery/nuclei-templates",
-  "commit": "af79107",
-  "indexedAt": "2026-12-10T01:10:04Z",
-  "count": 5018,
+  "commit": "8fbacc5",
+  "indexedAt": "2026-12-11T03:56:38Z",
+  "count": 5019,
   "templates": {
     "CVE-2014-0160": [
       {
@@ -62168,6 +62168,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2024/CVE-2024-45488.yaml",
         "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2024-45506": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2024-45506",
+        "name": "HAProxy - Denial of Service",
+        "path": "http/cves/2024/CVE-2024-45506.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2024/CVE-2024-45506.yaml",
+        "templateSeverity": "high",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,

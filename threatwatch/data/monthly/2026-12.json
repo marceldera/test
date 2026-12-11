@@ -2,43 +2,43 @@
   "schemaVersion": 1,
   "month": "2026-12",
   "complete": false,
-  "updatedAt": "2026-12-10T01:09:57Z",
+  "updatedAt": "2026-12-11T03:56:32Z",
   "metrics": [
     {
       "id": "kev_added",
       "label": "New KEV entries",
-      "value": 11,
+      "value": 15,
       "rule": "CVE entries whose CISA dateAdded falls in the month.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-09 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-10T01:09:57Z"
+      "window": "2026-12-01 to 2026-12-10 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-11T03:56:32Z"
     },
     {
       "id": "vendors",
       "label": "Distinct vendors",
-      "value": 7,
+      "value": 10,
       "rule": "Unique vendorProject values among the month’s KEV entries.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-09 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-10T01:09:57Z"
+      "window": "2026-12-01 to 2026-12-10 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-11T03:56:32Z"
     },
     {
       "id": "ransomware",
       "label": "Known ransomware use",
-      "value": 0,
+      "value": 1,
       "rule": "Month’s KEV entries where CISA sets knownRansomwareCampaignUse = Known.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-09 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-10T01:09:57Z"
+      "window": "2026-12-01 to 2026-12-10 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-11T03:56:32Z"
     },
     {
       "id": "epss90",
       "label": "EPSS ≥ 90th percentile",
-      "value": 4,
-      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-09).",
+      "value": 5,
+      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-10).",
       "source": "FIRST EPSS",
-      "window": "2026-12-01 to 2026-12-09 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-10T01:09:57Z"
+      "window": "2026-12-01 to 2026-12-10 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-11T03:56:32Z"
     }
   ],
   "notice": "These are CISA KEV catalog counts, not a count of total cyber incidents.",
@@ -50,7 +50,7 @@
       "product": "Acronis Backup",
       "concern": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.92317,
+      "epssPercentile": 0.92333,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -61,7 +61,7 @@
       "product": "Azure API Management (APIM)",
       "concern": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.95693,
+      "epssPercentile": 0.95702,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -72,7 +72,7 @@
       "product": "PingIDM",
       "concern": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98391,
+      "epssPercentile": 0.98394,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -83,7 +83,7 @@
       "product": "PingIDM",
       "concern": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.85565,
+      "epssPercentile": 0.85587,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -94,7 +94,7 @@
       "product": "Exchange Server",
       "concern": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.88142,
+      "epssPercentile": 0.88163,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -105,7 +105,7 @@
       "product": "Secure Email Gateway",
       "concern": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": null,
+      "epssPercentile": 0.84616,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -115,8 +115,8 @@
       "vendor": "Microsoft",
       "product": ".NET Framework",
       "concern": "Microsoft .NET Framework Code Injection Vulnerability",
-      "ransomware": "unknown",
-      "epssPercentile": 0.95507,
+      "ransomware": "known",
+      "epssPercentile": 0.99933,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -127,7 +127,7 @@
       "product": "AI Guardrails and Red Team",
       "concern": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": null,
+      "epssPercentile": 0.85346,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -138,7 +138,7 @@
       "product": "BIG-IP APM",
       "concern": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": null,
+      "epssPercentile": 0.91608,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -149,7 +149,7 @@
       "product": "WhatsApp",
       "concern": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.43144,
+      "epssPercentile": 0.74997,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -160,7 +160,51 @@
       "product": "Kernel",
       "concern": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.04979,
+      "epssPercentile": 0.37046,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-10",
+      "cve": "CVE-2026-0342",
+      "vendor": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "concern": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.38758,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-10",
+      "cve": "CVE-2026-105519",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "concern": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": null,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-10",
+      "cve": "CVE-2026-136858",
+      "vendor": "JetBrains",
+      "product": "TeamCity",
+      "concern": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.77767,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-10",
+      "cve": "CVE-2026-147577",
+      "vendor": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "concern": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.64033,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     }
@@ -173,7 +217,7 @@
       "THREAT INTELLIGENCE SUMMARY"
     ],
     "dateLabel": "December 2026",
-    "window": "Reporting period: December 1-9, 2026 (month to date)",
+    "window": "Reporting period: December 1-10, 2026 (month to date)",
     "prepared": "Automated summary, refreshed daily at 7:00 AM ET",
     "sourceNote": "Compiled automatically from CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, VulnCheck, Metasploit, Exploit-DB, PoC-in-GitHub and MITRE ATT&CK. Counts are catalog counts, not a count of cyber incidents; anything the sources do not establish is stated as not established.",
     "sections": [
@@ -185,7 +229,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "CISA added **11 vulnerabilities** to the KEV catalog in December 2026 (month to date through December 9, 2026), spanning 7 vendors. The highest-likelihood additions by EPSS were **CVE-2026-80325 (Ping Identity PingIDM)** and **CVE-2026-139934 (Microsoft Azure API Management (APIM))**. Outside KEV, 1 further CVE was reported exploited or tracked as zero-days by Google Project Zero, ENISA EUVD or VulnCheck."
+            "text": "CISA added **15 vulnerabilities** to the KEV catalog in December 2026 (month to date through December 10, 2026), spanning 10 vendors. CISA flags known ransomware use for 1 of them. The highest-likelihood additions by EPSS were **CVE-2026-142748 (Microsoft .NET Framework)** and **CVE-2026-80325 (Ping Identity PingIDM)**. Outside KEV, 1 further CVE was reported exploited or tracked as zero-days by Google Project Zero, ENISA EUVD or VulnCheck."
           },
           {
             "type": "table",
@@ -196,19 +240,19 @@
             "rows": [
               [
                 "New KEV entries",
-                "11"
+                "15"
               ],
               [
                 "Distinct vendors",
-                "7"
+                "10"
               ],
               [
                 "Known ransomware use",
-                "0"
+                "1"
               ],
               [
                 "EPSS ≥ 90th percentile",
-                "4 of the month's KEV entries"
+                "5 of the month's KEV entries"
               ],
               [
                 "Exploited or zero-day outside KEV",
@@ -216,11 +260,11 @@
               ],
               [
                 "Public exploit code referenced",
-                "4 of the month's KEV entries"
+                "11 of the month's KEV entries"
               ],
               [
                 "CVEs published to NVD",
-                "8,693 (3,984 High/Critical)"
+                "9,545 (4,415 High/Critical)"
               ]
             ]
           },
@@ -230,7 +274,7 @@
           },
           {
             "type": "p",
-            "text": "**Top five actions:** (1) Isolate or patch exposed Ping Identity PingIDM (CVE-2026-80325); (2) isolate or patch exposed Microsoft Azure API Management (APIM) (CVE-2026-139934); (3) isolate or patch exposed Microsoft .NET Framework (CVE-2026-142748); (4) isolate or patch exposed Acronis Backup (CVE-2026-87887); (5) examine Ping Identity PingIDM hosts for unusual requests and changes."
+            "text": "**Top five actions:** (1) Isolate or patch exposed Microsoft .NET Framework (CVE-2026-142748); (2) isolate or patch exposed Ping Identity PingIDM (CVE-2026-80325); (3) isolate or patch exposed Microsoft Azure API Management (APIM) (CVE-2026-139934); (4) isolate or patch exposed Acronis Backup (CVE-2026-87887); (5) examine Microsoft .NET Framework hosts for unexpected child processes and outbound connections."
           }
         ]
       },
@@ -250,6 +294,12 @@
             ],
             "rows": [
               [
+                "CVE-2026-142748",
+                "Microsoft .NET Framework",
+                "code injection",
+                "CISA KEV 2026-12-09; ENISA EUVD; EPSS 99th pct; public exploit"
+              ],
+              [
                 "CVE-2026-80325",
                 "Ping Identity PingIDM",
                 "vulnerability",
@@ -262,16 +312,16 @@
                 "CISA KEV 2026-12-04; ENISA EUVD; EPSS 95th pct; no public exploit identified"
               ],
               [
-                "CVE-2026-142748",
-                "Microsoft .NET Framework",
-                "code injection",
-                "CISA KEV 2026-12-09; ENISA EUVD; EPSS 95th pct; public exploit"
-              ],
-              [
                 "CVE-2026-87887",
                 "Acronis Backup",
                 "incorrect authorization",
                 "CISA KEV 2026-12-03; ENISA EUVD; EPSS 92nd pct; no public exploit identified"
+              ],
+              [
+                "CVE-2026-145717",
+                "F5 BIG-IP APM",
+                "code injection",
+                "CISA KEV 2026-12-09; ENISA EUVD; EPSS 91st pct; public exploit"
               ],
               [
                 "CVE-2026-145693",
@@ -286,16 +336,10 @@
                 "CISA KEV 2026-12-04; ENISA EUVD; EPSS 85th pct; no public exploit identified"
               ],
               [
-                "CVE-2026-23871",
-                "Meta Platforms WhatsApp",
+                "CVE-2026-144435",
+                "F5 AI Guardrails and Red Team",
                 "server-side request forgery",
-                "CISA KEV 2026-12-09; ENISA EUVD; EPSS 43rd pct; no public exploit identified"
-              ],
-              [
-                "CVE-2026-52910",
-                "Linux Kernel",
-                "out-of-bounds read",
-                "CISA KEV 2026-12-09; ENISA EUVD; EPSS 4th pct; public exploit"
+                "CISA KEV 2026-12-09; ENISA EUVD; EPSS 85th pct; no public exploit identified"
               ],
               [
                 "CVE-2025-52913",
@@ -307,15 +351,15 @@
           },
           {
             "type": "p",
+            "text": "**CVE-2026-142748 - Microsoft .NET Framework code injection (CVSS 9.8).** Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network. Fixed package release: not mapped in NVD ranges; 2 vendor patch or advisory references available. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
             "text": "**CVE-2026-80325 - Ping Identity PingIDM Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability (CVSS 9.3).** Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. Fixed package release: none identified in tracked sources. Attack path: network-accessible; low-privileged authentication required; no user interaction required."
           },
           {
             "type": "p",
             "text": "**CVE-2026-139934 - Microsoft Azure API Management (APIM) incorrect authorization (CVSS 9.8).** Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network. Fixed package release: not mapped in NVD ranges; 1 vendor patch or advisory reference available. Attack path: network-accessible; no authentication required; no user interaction required."
-          },
-          {
-            "type": "p",
-            "text": "**CVE-2026-142748 - Microsoft .NET Framework code injection (CVSS 9.8).** Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network. Fixed package release: not mapped in NVD ranges; 2 vendor patch or advisory references available. Attack path: network-accessible; no authentication required; no user interaction required."
           }
         ]
       },
@@ -327,7 +371,11 @@
         "blocks": [
           {
             "type": "p",
-            "text": "KEV additions by week: week of Nov 30: 4; week of Dec 7: 7."
+            "text": "KEV additions by week: week of Nov 30: 4; week of Dec 7: 11."
+          },
+          {
+            "type": "p",
+            "text": "Known ransomware use (CISA): CVE-2026-142748 (Microsoft .NET Framework)."
           },
           {
             "type": "table",
@@ -350,7 +398,7 @@
           },
           {
             "type": "p",
-            "text": "**Defensive hunting focus:** unusual requests and changes (3 CVEs); unexpected child processes and outbound connections (3 CVEs); unauthorized administrative access and configuration changes (2 CVEs)."
+            "text": "**Defensive hunting focus:** unusual requests and changes (5 CVEs); unauthorized administrative access and configuration changes (4 CVEs); unexpected child processes and outbound connections (3 CVEs)."
           }
         ]
       },
@@ -370,8 +418,8 @@
             "rows": [
               [
                 "Microsoft",
-                "3",
-                ".NET Framework, Azure API Management (APIM) and Exchange Server"
+                "4",
+                ".NET Framework, Azure API Management (APIM), Exchange Server and Windows"
               ],
               [
                 "F5",
@@ -394,6 +442,16 @@
                 "Secure Email Gateway"
               ],
               [
+                "Fortinet",
+                "1",
+                "FortiAnalyzer and FortiManager"
+              ],
+              [
+                "JetBrains",
+                "1",
+                "TeamCity"
+              ],
+              [
                 "Linux",
                 "1",
                 "Kernel"
@@ -402,6 +460,11 @@
                 "Meta Platforms",
                 "1",
                 "WhatsApp"
+              ],
+              [
+                "Palo Alto Networks",
+                "1",
+                "PAN-OS"
               ]
             ]
           },
@@ -414,31 +477,31 @@
             "rows": [
               [
                 "Healthcare / medical imaging",
-                "Possible Acronis Backup, Meta Platforms WhatsApp and Microsoft .NET Framework exposure; targeting unknown"
+                "Possible Acronis Backup, F5 AI Guardrails and Red Team and F5 BIG-IP APM exposure; targeting unknown"
               ],
               [
                 "Education / research",
-                "Possible Acronis Backup, Meta Platforms WhatsApp and Microsoft .NET Framework exposure; targeting unknown"
+                "Possible Acronis Backup, F5 AI Guardrails and Red Team and F5 BIG-IP APM exposure; targeting unknown"
               ],
               [
                 "Technology / software",
-                "Potential Acronis Backup, Linux Kernel, Meta Platforms WhatsApp and Microsoft .NET Framework dependency exposure"
+                "Potential Acronis Backup, F5 AI Guardrails and Red Team, F5 BIG-IP APM and Microsoft .NET Framework dependency exposure"
               ],
               [
                 "Government / defense",
-                "Possible Acronis Backup, Meta Platforms WhatsApp and Microsoft .NET Framework exposure; no new sector-specific targeting confirmed"
+                "Possible Acronis Backup, F5 AI Guardrails and Red Team and F5 BIG-IP APM exposure; no new sector-specific targeting confirmed"
               ],
               [
                 "Financial services",
-                "Possible Acronis Backup, Meta Platforms WhatsApp and Microsoft .NET Framework exposure; targeting unknown"
+                "Possible Acronis Backup, F5 AI Guardrails and Red Team and F5 BIG-IP APM exposure; targeting unknown"
               ],
               [
                 "Manufacturing / energy / utilities",
-                "Possible Acronis Backup, Meta Platforms WhatsApp and Microsoft .NET Framework exposure; targeting unknown"
+                "Possible Acronis Backup, F5 AI Guardrails and Red Team and F5 BIG-IP APM exposure; targeting unknown"
               ],
               [
                 "Retail / transportation",
-                "Possible Acronis Backup, Meta Platforms WhatsApp and Microsoft .NET Framework exposure; targeting unknown"
+                "Possible Acronis Backup, F5 AI Guardrails and Red Team and F5 BIG-IP APM exposure; targeting unknown"
               ]
             ]
           },
@@ -462,7 +525,7 @@
             ],
             "rows": [
               [
-                "Remaining 12 exploited CVEs",
+                "Remaining 16 exploited CVEs",
                 "Unknown; identity, motivation and geographic targeting not established in tracked sources."
               ]
             ]
@@ -489,7 +552,7 @@
             "rows": [
               [
                 "Emergency",
-                "Unremediated internet-facing Acronis Backup, Cisco Secure Email Gateway, F5 AI Guardrails and Red Team, F5 BIG-IP APM, Meta Platforms WhatsApp and Microsoft .NET Framework and others",
+                "Unremediated internet-facing Acronis Backup, Cisco Secure Email Gateway, F5 AI Guardrails and Red Team, F5 BIG-IP APM, Fortinet FortiAnalyzer and FortiManager and JetBrains TeamCity and others",
                 "Immediate containment and applicable forensic triage"
               ],
               [
@@ -548,6 +611,21 @@
                 "Linux Kernel"
               ],
               [
+                "December 13, 2026",
+                "CVE-2026-105519",
+                "Microsoft Windows"
+              ],
+              [
+                "December 13, 2026",
+                "CVE-2026-136858",
+                "JetBrains TeamCity"
+              ],
+              [
+                "December 13, 2026",
+                "CVE-2026-147577",
+                "Fortinet FortiAnalyzer and FortiManager"
+              ],
+              [
                 "December 17, 2026",
                 "CVE-2026-87887",
                 "Acronis Backup"
@@ -561,6 +639,11 @@
                 "December 23, 2026",
                 "CVE-2026-23871",
                 "Meta Platforms WhatsApp"
+              ],
+              [
+                "December 24, 2026",
+                "CVE-2026-0342",
+                "Palo Alto Networks PAN-OS"
               ]
             ]
           },
@@ -622,7 +705,7 @@
               [
                 "2026-12-09",
                 "CVE-2026-142748",
-                "Microsoft .NET Framework Code Injection Vulnerability"
+                "Microsoft .NET Framework Code Injection Vulnerability; known ransomware use"
               ],
               [
                 "2026-12-09",
@@ -643,6 +726,26 @@
                 "2026-12-09",
                 "CVE-2026-52910",
                 "Linux Kernel BPF Reuseport Race Condition Vulnerability"
+              ],
+              [
+                "2026-12-10",
+                "CVE-2026-0342",
+                "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability"
+              ],
+              [
+                "2026-12-10",
+                "CVE-2026-105519",
+                "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
+              ],
+              [
+                "2026-12-10",
+                "CVE-2026-136858",
+                "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability"
+              ],
+              [
+                "2026-12-10",
+                "CVE-2026-147577",
+                "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability"
               ]
             ]
           }
@@ -651,16 +754,20 @@
     ],
     "references": [
       {
-        "label": "Microsoft Azure API Management (APIM) vendor advisory",
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
-      },
-      {
         "label": "Microsoft .NET Framework vendor advisory",
         "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
       },
       {
+        "label": "Microsoft Azure API Management (APIM) vendor advisory",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
+      },
+      {
         "label": "Acronis Backup vendor advisory",
         "url": "https://security-advisory.acronis.com/advisories/SEC-12645"
+      },
+      {
+        "label": "F5 BIG-IP APM vendor advisory",
+        "url": "https://my.f5.com/manage/s/article/K000163963"
       },
       {
         "label": "Microsoft Exchange Server vendor advisory",
@@ -680,6 +787,6 @@
       }
     ],
     "footer": "Enterprise Cyber Threat Intelligence | December 2026",
-    "generatedAt": "2026-12-10T01:11:51Z"
+    "generatedAt": "2026-12-11T03:58:56Z"
   }
 }
