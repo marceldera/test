@@ -1,8 +1,8 @@
 {
   "repo": "projectdiscovery/nuclei-templates",
-  "commit": "8fbacc5",
-  "indexedAt": "2026-12-11T03:56:38Z",
-  "count": 5019,
+  "commit": "b26700f",
+  "indexedAt": "2026-12-12T03:47:59Z",
+  "count": 5022,
   "templates": {
     "CVE-2014-0160": [
       {
@@ -21092,6 +21092,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2020/CVE-2020-22211.yaml",
         "templateSeverity": "critical",
+        "upstreamVerified": false,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2020-22623": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2020-22623",
+        "name": "Jinfornet Jreport 15.6 - Path Traversal",
+        "path": "http/cves/2020/CVE-2020-22623.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2020/CVE-2020-22623.yaml",
+        "templateSeverity": "high",
         "upstreamVerified": false,
         "invasiveness": "safe-probe",
         "outOfBand": false,
@@ -53680,6 +53698,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2023-54419": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2023-54419",
+        "name": "nginxWebUI 3.0.0 < 3.5.8 - Remote Command Execution",
+        "path": "http/cves/2023/CVE-2023-54419.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2023/CVE-2023-54419.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": false,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2023-5556": [
       {
         "method": "nuclei",
@@ -86036,6 +86072,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-6826.yaml",
         "templateSeverity": "medium",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-68524": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-68524",
+        "name": "Apache OFBiz - Pre-Authentication File URI Screen Loading",
+        "path": "http/cves/2026/CVE-2026-68524.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-68524.yaml",
+        "templateSeverity": "high",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,

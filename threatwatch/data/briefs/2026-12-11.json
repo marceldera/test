@@ -1,0 +1,651 @@
+{
+  "schemaVersion": 1,
+  "edition": "2026-12-11",
+  "publishedAt": "2026-12-12T03:47:57Z",
+  "window": {
+    "start": "2026-12-11T03:56:32Z",
+    "end": "2026-12-12T03:47:57Z",
+    "note": "KEV additions not present in the previous edition’s catalog snapshot."
+  },
+  "executive": {
+    "summary": "CISA added 1 vulnerability to the Known Exploited Vulnerabilities catalog since the previous edition, affecting Vite. 1 meet the emergency criteria (confirmed exploitation plus critical severity or unauthenticated network exposure).",
+    "summarySource": "generated",
+    "counts": {
+      "kevAdded": 1,
+      "kevRansomware": 0,
+      "emergency": 1,
+      "urgent": 0,
+      "criticalHigh": 1,
+      "materialChanges": 2,
+      "kevTotal": 1826
+    },
+    "developments": [
+      "CVE-2026-140097 — Vite Vite: Vite Improper Encoding or Escaping of Output Vulnerability (emergency)",
+      "CVE-2026-145693: EPSS rose from 0.03 to 0.24 (score date 2026-12-11).",
+      "CVE-2026-67279: EPSS rose from 0.14 to 0.36 (score date 2026-12-11)."
+    ]
+  },
+  "kevLatest": {
+    "date": "2026-12-11",
+    "dueDate": "2026-12-14",
+    "catalogVersion": "2026.12.11",
+    "released": "2026-12-11T20:18:40.5654Z",
+    "items": [
+      {
+        "cve": "CVE-2026-140097",
+        "vendor": "Vite",
+        "product": "Vite"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "rank": 1,
+      "cve": "CVE-2026-140097",
+      "priority": "emergency",
+      "title": "Patch or mitigate Vite Vite (CVE-2026-140097)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.1; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal Vite Vite instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-14."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+        "https://www.first.org/epss/"
+      ]
+    }
+  ],
+  "cves": [
+    {
+      "cve": "CVE-2026-140097",
+      "vendor": "Vite",
+      "product": "Vite",
+      "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "kev": {
+        "dateAdded": "2026-12-11",
+        "dueDate": "2026-12-14",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "4.0",
+        "score": 9.1,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "NONE",
+        "source": "security-advisories@github.com"
+      },
+      "epss": {
+        "score": 0.0233,
+        "percentile": 0.84358,
+        "date": "2026-12-11"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-116"
+      ],
+      "nvdStatus": "Received",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.1; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "KEV reference",
+          "url": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    }
+  ],
+  "overflow": 0,
+  "campaigns": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "industries": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "actors": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "remediation": {
+    "groups": {
+      "emergency": [
+        "CVE-2026-140097"
+      ],
+      "urgent": [],
+      "routine": [],
+      "monitor": []
+    },
+    "guidance": {
+      "emergency": "Mitigate exposed instances within 24–72 hours (guidance, not policy).",
+      "urgent": "Remediate within the CISA due date or your next emergency change window.",
+      "routine": "Remediate in the normal patch cycle; prerequisites limit exposure.",
+      "monitor": "Track for exploitation or scope changes."
+    }
+  },
+  "changes": [
+    {
+      "cve": "CVE-2026-140097",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-11."
+    },
+    {
+      "cve": "CVE-2026-145693",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.03 to 0.24 (score date 2026-12-11)."
+    },
+    {
+      "cve": "CVE-2026-67279",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.14 to 0.36 (score date 2026-12-11)."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CISA Known Exploited Vulnerabilities",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "version": "2026.12.11",
+      "released": "2026-12-11T20:18:40.5654Z",
+      "fetchedAt": "2026-12-12T03:47:57Z",
+      "status": "ok"
+    },
+    {
+      "name": "FIRST EPSS",
+      "url": "https://www.first.org/epss/",
+      "fetchedAt": "2026-12-12T03:47:57Z",
+      "status": "ok",
+      "note": "Probability estimate; not evidence of exploitation."
+    },
+    {
+      "name": "NVD CVE API 2.0",
+      "url": "https://nvd.nist.gov/",
+      "fetchedAt": "2026-12-12T03:47:57Z",
+      "status": "ok",
+      "note": "Enrichment can lag publication by days."
+    }
+  ],
+  "coverage": {
+    "covered": [
+      "CISA KEV additions",
+      "FIRST EPSS",
+      "NVD CVSS and references"
+    ],
+    "notCovered": [
+      "Campaign, threat actor and industry analysis (requires reviewed editorial input)",
+      "Zero-days not yet in CISA KEV",
+      "Vendor-specific fixed-version validation"
+    ],
+    "unknownFields": [
+      "Affected versions",
+      "Exploit maturity",
+      "Fixed versions"
+    ],
+    "editorial": {
+      "present": false,
+      "reviewedBy": null,
+      "reviewedAt": null
+    }
+  },
+  "report": {
+    "version": 1,
+    "title": [
+      "DAILY ENTERPRISE CYBERSECURITY",
+      "THREAT INTELLIGENCE BRIEF"
+    ],
+    "dateLabel": "Friday, December 11, 2026",
+    "window": "Reporting window: December 10-11, 2026",
+    "prepared": "Automated edition, issued 7:00 AM ET",
+    "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
+    "sections": [
+      {
+        "id": "summary",
+        "num": 1,
+        "title": "Executive Intelligence Summary",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The leading newly prioritized issue is **CVE-2026-140097 (Vite)**, a critical security flaw; it is listed in CISA KEV on 2026-12-11 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-11. No fixed release is mapped in NVD data yet. **CVE-2026-141170 (CVE-2026-141170)** is another important newly highlighted issue; it is reported exploited by ENISA EUVD since 2026-12-11."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Metric",
+              "Assessment"
+            ],
+            "rows": [
+              [
+                "Newly prioritized CVEs",
+                "5: Vite, CVE-2026-141170, Apache HTTP Server, LdapAuthenticator and Webmin"
+              ],
+              [
+                "Latest KEV baseline",
+                "1,826 (catalog version 2026.12.11, released 2026-12-11)"
+              ],
+              [
+                "New KEV additions",
+                "CVE-2026-140097 (Vite)"
+              ],
+              [
+                "New zero-day / in-the-wild reports",
+                "CVE-2026-140097 (Vite) and CVE-2026-141170 (CVE-2026-141170)"
+              ],
+              [
+                "Emergency candidates",
+                "2 newly highlighted: exposed Vite and exposed CVE-2026-141170"
+              ],
+              [
+                "Complete worldwide High/Critical count",
+                "Not established; 664 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**Top five actions:** (1) Isolate or patch exposed Vite (CVE-2026-140097); (2) isolate or patch exposed CVE-2026-141170 (CVE-2026-141170); (3) apply the vendor fix for Apache HTTP Server (CVE-2026-137827); (4) close previously reported Drupal Core, OSGeo GeoServer, OSGeo GeoServer and Project MONAI MONAI Label KEV exposure; (5) examine Vite hosts for unusual requests and changes."
+          }
+        ]
+      },
+      {
+        "id": "critical",
+        "num": 2,
+        "title": "Critical Vulnerability Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**CVE-2026-140097 - Vite Vite Improper Encoding or Escaping of Output Vulnerability (CVSS 9.1).** Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external: and __vite-optional-peer-dep: virtual modules into trusted generated JavaScript without escaping. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "2.3% probability / 84th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Listed 2026-12-11; federal due date 2026-12-14"
+              ],
+              [
+                "Exploitation",
+                "Listed in CISA KEV on 2026-12-11 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-11; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "Public exploit code referenced: 2 unvetted GitHub repositories; weaponized exploit not verified"
+              ],
+              [
+                "Mitigation",
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-141170 - CVE-2026-141170 template injection (CVSS 9.8).** Server-side template injection in the FreeMarker-based e-mail rendering of Magnolia DX Core and Magnolia CMS Community Edition allows an unauthenticated remote attacker to execute arbitrary code on the server by submitting crafted input through public forms or the public user registration function. This issue affects Magnolia 6.2 before 6.2.78-sp1, 6.3 before 6.3.28-sp1 and 6.4 before 6.4.11-sp1. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "Not verified"
+              ],
+              [
+                "CISA KEV",
+                "Not listed in latest verified baseline"
+              ],
+              [
+                "Exploitation",
+                "Reported exploited by ENISA EUVD since 2026-12-11; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; investigate for signs of prior compromise"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-137827 - Apache HTTP Server remote code execution (CVSS 9.8).** Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 2.9% probability / 87th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 6 unvetted GitHub repositories; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-149483 - LdapAuthenticator authentication bypass (CVSS 9.3).** Reposilite from 3.0.0 before 3.6.7 contains an authentication bypass vulnerability in LdapAuthenticator.authenticate that allows unauthenticated attackers to log in by supplying an empty password. Attackers who know an LDAP username can send HTTP Basic credentials with an empty password, triggering an unauthenticated JNDI simple bind to gain that user's read and deploy access to private repositories. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 1.4% probability / 74th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 2 unvetted GitHub repositories; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-149213 - Webmin vulnerability (CVSS 9.2).** Webmin before 2.680 and Usermin before 2.580 contain a CRLF injection vulnerability in validate_external_user in miniserv-lib.pl that allows unauthenticated remote attackers to log in as other users. Attackers can send HTTP Basic passwords containing newlines to desynchronize the shared extauth helper socket, then claim a queued OK reply as root to execute commands. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 1.0% probability / 65th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 3 unvetted GitHub repositories; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          }
+        ]
+      },
+      {
+        "id": "exploitation",
+        "num": 3,
+        "title": "Active Exploitation and Threat Campaigns",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "CVE-2026-140097 (Vite): listed in CISA KEV on 2026-12-11 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-11. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-141170 (CVE-2026-141170): reported exploited by ENISA EUVD since 2026-12-11. No named actor, verified victim count or campaign is established in tracked sources. No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds."
+          },
+          {
+            "type": "p",
+            "text": "CISA added 1 vulnerability to the KEV catalog in the reporting window: Vite Vite. The federal remediation deadline is **December 14, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+          },
+          {
+            "type": "p",
+            "text": "**Defensive hunting:** for Vite (CVE-2026-140097), review the affected service's logs for unusual requests and changes around the disclosure date; for CVE-2026-141170 (CVE-2026-141170), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Apache HTTP Server (CVE-2026-137827), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for LdapAuthenticator (CVE-2026-149483), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record."
+          }
+        ]
+      },
+      {
+        "id": "industry",
+        "num": 4,
+        "title": "Industry and Market Threat Landscape",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Industry / market",
+              "Observed activity vs. possible exposure"
+            ],
+            "rows": [
+              [
+                "Healthcare / medical imaging",
+                "Possible Apache HTTP Server, CVE-2026-141170 and LdapAuthenticator exposure; targeting unknown"
+              ],
+              [
+                "Education / research",
+                "Possible Apache HTTP Server, CVE-2026-141170 and LdapAuthenticator exposure; targeting unknown"
+              ],
+              [
+                "Technology / software",
+                "Potential Apache HTTP Server, CVE-2026-141170, LdapAuthenticator and Vite dependency exposure"
+              ],
+              [
+                "Government / defense",
+                "Possible Apache HTTP Server, CVE-2026-141170 and LdapAuthenticator exposure; no new sector-specific targeting confirmed"
+              ],
+              [
+                "Financial services",
+                "Possible Apache HTTP Server, CVE-2026-141170 and LdapAuthenticator exposure; targeting unknown"
+              ],
+              [
+                "Manufacturing / energy / utilities",
+                "Possible Apache HTTP Server, CVE-2026-141170 and LdapAuthenticator exposure; targeting unknown"
+              ],
+              [
+                "Retail / transportation",
+                "Possible Apache HTTP Server, CVE-2026-141170 and LdapAuthenticator exposure; targeting unknown"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Geography and organization-size targeting were not reliably established. Product use indicates possible exposure, not observed attacker selection."
+          }
+        ]
+      },
+      {
+        "id": "actors",
+        "num": 5,
+        "title": "Threat Actor Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Actor / cluster",
+              "Attribution and activity"
+            ],
+            "rows": [
+              [
+                "Vite operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "CVE-2026-141170 operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "Apache HTTP Server operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "LdapAuthenticator operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "Webmin operators",
+                "No confirmed malicious exploitation or attribution."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Vite, CVE-2026-141170, Apache HTTP Server and LdapAuthenticator services. These mappings support defensive detection and do not establish actor attribution."
+          }
+        ]
+      },
+      {
+        "id": "remediation",
+        "num": 6,
+        "title": "Enterprise Risk and Remediation Decisions",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Priority",
+              "Scenario",
+              "Suggested window"
+            ],
+            "rows": [
+              [
+                "Emergency",
+                "Vite (CVE-2026-140097) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "CVE-2026-141170 reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "Unremediated confirmed-exploited Acronis Backup, Cisco Secure Email Gateway, Danfoss AK-SM 800A Series, Drupal Core or F5 AI Guardrails and Red Team exposure",
+                "Immediate containment and applicable forensic triage"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Apache HTTP Server (CVE-2026-137827)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable LdapAuthenticator (CVE-2026-149483)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Webmin (CVE-2026-149213)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Routine",
+                "Affected but effectively restricted software",
+                "Controlled maintenance window"
+              ],
+              [
+                "Monitor",
+                "Verified fixed or nonaffected software",
+                "Watch for material new evidence"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Response windows are recommendations, not mandatory policy. No organization-specific exposure, compromise, asset criticality or patch status was established."
+          }
+        ]
+      },
+      {
+        "id": "changes",
+        "num": 7,
+        "title": "Significant Changes to Previously Reported Issues",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Issue",
+              "Material development"
+            ],
+            "rows": [
+              [
+                "JetBrains TeamCity CVE-2026-136858",
+                "No significant new development established since December 10"
+              ],
+              [
+                "Fortinet FortiAnalyzer and FortiManager CVE-2026-147577",
+                "No significant new development established since December 10"
+              ],
+              [
+                "Palo Alto Networks PAN-OS CVE-2026-0342",
+                "No significant new development established since December 10"
+              ],
+              [
+                "Microsoft Windows CVE-2026-105519",
+                "Public exploit references rose to 14; fixed-version or patch reference added"
+              ],
+              [
+                "CVE-2026-111182 CVE-2026-111182",
+                "No significant new development established since December 10"
+              ],
+              [
+                "CVE-2026-111186 CVE-2026-111186",
+                "No significant new development established since December 10"
+              ],
+              [
+                "CVE-2026-111189 CVE-2026-111189",
+                "No significant new development established since December 10"
+              ],
+              [
+                "LocateAndFilter WordPress plugin CVE-2026-116625",
+                "No significant new development established since December 10"
+              ],
+              [
+                "CVE-2026-95856 CVE-2026-95856",
+                "No significant new development established since December 10"
+              ],
+              [
+                "Shairport Sync CVE-2026-149073",
+                "No significant new development established since December 10"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "CVE-2026-140097 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+      },
+      {
+        "label": "CVE-2026-141170 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141170"
+      },
+      {
+        "label": "CVE-2026-137827 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137827"
+      },
+      {
+        "label": "CVE-2026-149483 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149483"
+      },
+      {
+        "label": "CVE-2026-149213 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149213"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "FIRST EPSS",
+        "url": "https://www.first.org/epss/"
+      }
+    ],
+    "footer": "Enterprise Cyber Threat Intelligence | 11 Dec 2026",
+    "reviewedBy": null,
+    "generatedAt": "2026-12-12T03:49:30Z",
+    "prioritized": [
+      "CVE-2026-140097",
+      "CVE-2026-141170",
+      "CVE-2026-137827",
+      "CVE-2026-149483",
+      "CVE-2026-149213"
+    ]
+  }
+}

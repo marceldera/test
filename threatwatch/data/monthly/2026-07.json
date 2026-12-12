@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "month": "2026-07",
   "complete": true,
-  "updatedAt": "2026-12-11T03:56:32Z",
+  "updatedAt": "2026-12-12T03:47:57Z",
   "metrics": [
     {
       "id": "kev_added",
@@ -11,7 +11,7 @@
       "rule": "CVE entries whose CISA dateAdded falls in the month.",
       "source": "CISA KEV",
       "window": "2026-07-01 to 2026-07-31 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-11T03:56:32Z"
+      "updatedAt": "2026-12-12T03:47:57Z"
     },
     {
       "id": "vendors",
@@ -20,7 +20,7 @@
       "rule": "Unique vendorProject values among the month’s KEV entries.",
       "source": "CISA KEV",
       "window": "2026-07-01 to 2026-07-31 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-11T03:56:32Z"
+      "updatedAt": "2026-12-12T03:47:57Z"
     },
     {
       "id": "ransomware",
@@ -29,16 +29,16 @@
       "rule": "Month’s KEV entries where CISA sets knownRansomwareCampaignUse = Known.",
       "source": "CISA KEV",
       "window": "2026-07-01 to 2026-07-31 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-11T03:56:32Z"
+      "updatedAt": "2026-12-12T03:47:57Z"
     },
     {
       "id": "epss90",
       "label": "EPSS ≥ 90th percentile",
       "value": 23,
-      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-10).",
+      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-11).",
       "source": "FIRST EPSS",
       "window": "2026-07-01 to 2026-07-31 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-11T03:56:32Z"
+      "updatedAt": "2026-12-12T03:47:57Z"
     }
   ],
   "notice": "These are CISA KEV catalog counts, not a count of total cyber incidents.",
@@ -50,7 +50,7 @@
       "product": "SharePoint Server",
       "concern": "Microsoft SharePoint Server Deserialization of Untrusted Data Vulnerability",
       "ransomware": "known",
-      "epssPercentile": 0.99599,
+      "epssPercentile": 0.99616,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -61,7 +61,7 @@
       "product": "ColdFusion",
       "concern": "Adobe ColdFusion Path Traversal Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99965,
+      "epssPercentile": 0.99969,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -72,7 +72,7 @@
       "product": "SP Page Builder",
       "concern": "JoomShaper SP Page Builder Unrestricted Upload of File with Dangerous Type Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99773,
+      "epssPercentile": 0.9979,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -83,7 +83,7 @@
       "product": "Langflow",
       "concern": "Langflow Authorization Bypass Through User-Controlled Key Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99375,
+      "epssPercentile": 0.99298,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -94,7 +94,7 @@
       "product": "Page Builder",
       "concern": "Joomlack Page Builder Improper Access Control Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99719,
+      "epssPercentile": 0.99736,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -105,7 +105,7 @@
       "product": "iCagenda",
       "concern": "iCagenda Unrestricted Upload of File with Dangerous Type Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99811,
+      "epssPercentile": 0.99825,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -116,7 +116,7 @@
       "product": "Forms",
       "concern": "Balbooa Forms Unrestricted Upload of File with Dangerous Type Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99649,
+      "epssPercentile": 0.99668,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -127,7 +127,7 @@
       "product": "IOS",
       "concern": "Cisco IOS Cross-Site Request Forgery Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98504,
+      "epssPercentile": 0.98541,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -138,7 +138,7 @@
       "product": "SMA1000 Appliances",
       "concern": "SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability",
       "ransomware": "known",
-      "epssPercentile": 0.99814,
+      "epssPercentile": 0.99829,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -149,7 +149,7 @@
       "product": "SMA1000 Appliances",
       "concern": "SonicWall SMA1000 Appliances Code Injection Vulnerability",
       "ransomware": "known",
-      "epssPercentile": 0.99686,
+      "epssPercentile": 0.99704,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -160,7 +160,7 @@
       "product": "Active Directory Federation Services",
       "concern": "Microsoft Active Directory Federation Services Insufficient Granularity of Access Control Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.85195,
+      "epssPercentile": 0.8528,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -171,7 +171,7 @@
       "product": "SharePoint Server",
       "concern": "Microsoft SharePoint Server Missing Authentication for Critical Function Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99568,
+      "epssPercentile": 0.99585,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -182,7 +182,7 @@
       "product": "KNX Protocol Connection Authorization Option 1",
       "concern": "KNX Association KNX Protocol Connection Authorization Option 1 Overly Restrictive Account Lockout Mechanism Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.73034,
+      "epssPercentile": 0.73142,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -193,7 +193,7 @@
       "product": "E-Business Suite",
       "concern": "Oracle E-Business Suite Improper Privilege Management Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.96728,
+      "epssPercentile": 0.96792,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -204,7 +204,7 @@
       "product": "FortiSandbox",
       "concern": "Fortinet FortiSandbox OS Command Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99556,
+      "epssPercentile": 0.99572,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -215,7 +215,7 @@
       "product": "FortiSandbox",
       "concern": "Fortinet FortiSandbox OS Command Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99843,
+      "epssPercentile": 0.99859,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -226,7 +226,7 @@
       "product": "SharePoint",
       "concern": "Microsoft SharePoint Deserialization of Untrusted Data Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99185,
+      "epssPercentile": 0.99211,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -237,7 +237,7 @@
       "product": "DD-WRT",
       "concern": "DD-WRT Stack-Based Buffer Overflow Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.96988,
+      "epssPercentile": 0.9705,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -248,7 +248,7 @@
       "product": "Langflow",
       "concern": "Langflow Inclusion of Functionality from Untrusted Control Sphere Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.9922,
+      "epssPercentile": 0.99248,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -259,7 +259,7 @@
       "product": "Core",
       "concern": "WordPress Core SQL Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99784,
+      "epssPercentile": 0.9978,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -270,7 +270,7 @@
       "product": "Core",
       "concern": "WordPress Core Interpretation Conflict Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99876,
+      "epssPercentile": 0.99863,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -281,7 +281,7 @@
       "product": "SmartConsole",
       "concern": "Check Point SmartConsole Improper Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99614,
+      "epssPercentile": 0.99634,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -292,7 +292,7 @@
       "product": "SharePoint",
       "concern": "Microsoft SharePoint Deserialization of Untrusted Data Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99935,
+      "epssPercentile": 0.99942,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -303,7 +303,7 @@
       "product": "FortiOS",
       "concern": "Fortinet FortiOS Exposure of Sensitive Information to an Unauthorized Actor Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.9825,
+      "epssPercentile": 0.98285,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -314,7 +314,7 @@
       "product": "VeloCloud Orchestrator",
       "concern": "Arista VeloCloud Orchestrator On-Prem OS Command Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.79024,
+      "epssPercentile": 0.79131,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -325,7 +325,7 @@
       "product": "Secure Firewall Management Center (FMC)",
       "concern": "Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability",
       "ransomware": "known",
-      "epssPercentile": 0.98499,
+      "epssPercentile": 0.98537,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     }
@@ -381,7 +381,7 @@
               ],
               [
                 "Public exploit code referenced",
-                "21 of the month's KEV entries"
+                "20 of the month's KEV entries"
               ],
               [
                 "CVEs published to NVD",
@@ -451,16 +451,16 @@
                 "CISA KEV 2026-07-10; ENISA EUVD; EPSS 99th pct; public exploit"
               ],
               [
-                "CVE-2026-60137",
-                "WordPress Core",
-                "SQL injection",
-                "CISA KEV 2026-07-21; ENISA EUVD; EPSS 99th pct; public exploit"
-              ],
-              [
                 "CVE-2026-48908",
                 "JoomShaper SP Page Builder",
                 "unrestricted file upload",
                 "CISA KEV 2026-07-07; ENISA EUVD; EPSS 99th pct; public exploit"
+              ],
+              [
+                "CVE-2026-60137",
+                "WordPress Core",
+                "SQL injection",
+                "CISA KEV 2026-07-21; ENISA EUVD; EPSS 99th pct; public exploit"
               ],
               [
                 "CVE-2026-49049",
@@ -893,6 +893,6 @@
       }
     ],
     "footer": "Enterprise Cyber Threat Intelligence | July 2026",
-    "generatedAt": "2026-12-11T03:58:56Z"
+    "generatedAt": "2026-12-12T03:49:30Z"
   }
 }
