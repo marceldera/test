@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-12",
-  "publishedAt": "2026-12-13T02:24:39Z",
+  "edition": "2026-12-13",
+  "publishedAt": "2026-12-14T02:13:44Z",
   "window": {
-    "start": "2026-12-12T03:47:57Z",
-    "end": "2026-12-13T02:24:39Z",
+    "start": "2026-12-13T02:24:39Z",
+    "end": "2026-12-14T02:13:44Z",
     "note": "KEV additions not present in the previous edition’s catalog snapshot."
   },
   "executive": {
@@ -16,12 +16,10 @@
       "emergency": 0,
       "urgent": 0,
       "criticalHigh": 0,
-      "materialChanges": 1,
+      "materialChanges": 0,
       "kevTotal": 1826
     },
-    "developments": [
-      "CVE-2026-105519: EPSS rose from 0.09 to 0.55 (score date 2026-12-12)."
-    ]
+    "developments": []
   },
   "kevLatest": {
     "date": "2026-12-11",
@@ -68,33 +66,27 @@
       "monitor": "Track for exploitation or scope changes."
     }
   },
-  "changes": [
-    {
-      "cve": "CVE-2026-105519",
-      "type": "epss_change",
-      "detail": "EPSS rose from 0.09 to 0.55 (score date 2026-12-12)."
-    }
-  ],
+  "changes": [],
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "version": "2026.12.11",
       "released": "2026-12-11T20:18:40.5654Z",
-      "fetchedAt": "2026-12-13T02:24:39Z",
+      "fetchedAt": "2026-12-14T02:13:44Z",
       "status": "ok"
     },
     {
       "name": "FIRST EPSS",
       "url": "https://www.first.org/epss/",
-      "fetchedAt": "2026-12-13T02:24:39Z",
+      "fetchedAt": "2026-12-14T02:13:44Z",
       "status": "ok",
       "note": "Probability estimate; not evidence of exploitation."
     },
     {
       "name": "NVD CVE API 2.0",
       "url": "https://nvd.nist.gov/",
-      "fetchedAt": "2026-12-13T02:24:39Z",
+      "fetchedAt": "2026-12-14T02:13:44Z",
       "status": "no data",
       "note": "Enrichment can lag publication by days."
     }
@@ -123,8 +115,8 @@
       "DAILY ENTERPRISE CYBERSECURITY",
       "THREAT INTELLIGENCE BRIEF"
     ],
-    "dateLabel": "Saturday, December 12, 2026",
-    "window": "Reporting window: December 11-12, 2026",
+    "dateLabel": "Sunday, December 13, 2026",
+    "window": "Reporting window: December 12-13, 2026",
     "prepared": "Automated edition, issued 7:00 AM ET",
     "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
     "sections": [
@@ -136,7 +128,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "The leading newly prioritized issue is **CVE-2026-144346 (JetAppointment (jet-appointments-booking) WordPress plugin)**, a critical unsafe deserialization flaw. Malicious exploitation was not confirmed by tracked sources. No fixed release is mapped in NVD data yet. **CVE-2026-150504 (Wizarr)** is another important newly highlighted issue; malicious exploitation was not confirmed."
+            "text": "The leading newly prioritized issue is **CVE-2026-150649 (Letta)**, a critical security flaw. Malicious exploitation was not confirmed by tracked sources. No fixed release is mapped in NVD data yet. **CVE-2026-150674 (CVE-2026-150674)** is another important newly highlighted issue; malicious exploitation was not confirmed."
           },
           {
             "type": "table",
@@ -147,7 +139,7 @@
             "rows": [
               [
                 "Newly prioritized CVEs",
-                "3: JetAppointment (jet-appointments-booking) WordPress plugin, Wizarr and CVE-2026-18407"
+                "3: Letta, CVE-2026-150674 and Incus"
               ],
               [
                 "Latest KEV baseline",
@@ -163,13 +155,13 @@
               ],
               [
                 "Complete worldwide High/Critical count",
-                "Not established; 323 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+                "Not established; 133 High/Critical CVEs published to NVD in the window (NVD-scored only)"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**Top five actions:** (1) Apply the vendor fix for JetAppointment (jet-appointments-booking) WordPress plugin (CVE-2026-144346); (2) apply the vendor fix for Wizarr (CVE-2026-150504); (3) apply the vendor fix for CVE-2026-18407 (CVE-2026-18407); (4) close previously reported Project MONAI MONAI Label, Vates Xen Orchestra, N-able MailAssure and Idunno AntiCsrf KEV exposure; (5) examine JetAppointment (jet-appointments-booking) WordPress plugin hosts for unexpected child processes and outbound connections."
+            "text": "**Top five actions:** (1) Apply the vendor fix for Letta (CVE-2026-150649); (2) apply the vendor fix for CVE-2026-150674 (CVE-2026-150674); (3) apply the vendor fix for Incus (CVE-2026-150683); (4) close previously reported Project MONAI MONAI Label, Vates Xen Orchestra, N-able MailAssure and Idunno AntiCsrf KEV exposure; (5) examine Letta hosts for unusual requests and changes."
           }
         ]
       },
@@ -181,7 +173,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "**CVE-2026-144346 - JetAppointment (jet-appointments-booking) WordPress plugin unsafe deserialization (CVSS 9.8).** The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-150649 - Letta vulnerability (CVSS 9.3).** Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify every tenant's agents, messages and secrets, and run OS commands via COPY FROM PROGRAM. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "table",
@@ -192,7 +184,7 @@
             "rows": [
               [
                 "EPSS / percentile",
-                "1.4% probability / 74th percentile (FIRST EPSS)"
+                "0.7% probability / 56th percentile (FIRST EPSS)"
               ],
               [
                 "CISA KEV",
@@ -214,19 +206,19 @@
           },
           {
             "type": "p",
-            "text": "**CVE-2026-150504 - Wizarr authentication bypass (CVSS 9.2).** Wizarr 2025.7.5 before 2026.12.0 contains an authentication bypass vulnerability that allows attackers knowing an admin password to skip the passkey second factor via /complete-2fa. Attackers can submit the password to /login then POST directly to /complete-2fa to obtain an admin session controlling invitations, media server users, and stored credentials. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-150674 - CVE-2026-150674 authentication bypass (CVSS 9.1).** better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass vulnerability in the emailOTP plugin that allows unauthenticated attackers to reset victims' passwords. Attackers controlling an accent-variant email address can request a reset via requestPasswordResetEmailOTP or forgetPasswordEmailOTP on accent-insensitive databases, receiving the victim's OTP to take over the… Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "p",
-            "text": "EPSS: 1.1% probability / 66th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+            "text": "EPSS: 0.7% probability / 56th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 2 unvetted GitHub repositories; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
           },
           {
             "type": "p",
-            "text": "**CVE-2026-18407 - CVE-2026-18407 OS command injection (CVSS 9.3).** node-wkhtmltopdf versions 0.3.0 through 0.4.0 derive command-line option names from arbitrary options-object keys and, on macOS and Linux, join the resulting arguments into a command interpreted by a shell. An attacker who can cause a consuming application to pass an attacker-controlled options object can use shell metacharacters in an option name to execute commands with the Node.js process privileges. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-150683 - Incus authentication bypass (CVSS 9.4).** Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attackers can send requests targeting instances on another member with headers claiming local administrator identity, passing permission checks and gaining unrestricted cluster access. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; low-privileged authentication required; no user interaction required."
           },
           {
             "type": "p",
-            "text": "EPSS: 0.9% probability / 60th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+            "text": "EPSS: 0.6% probability / 49th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; monitor for exploitation."
           }
         ]
       },
@@ -246,7 +238,7 @@
           },
           {
             "type": "p",
-            "text": "**Defensive hunting:** for JetAppointment (jet-appointments-booking) WordPress plugin (CVE-2026-144346), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Wizarr (CVE-2026-150504), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for CVE-2026-18407 (CVE-2026-18407), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host."
+            "text": "**Defensive hunting:** for Letta (CVE-2026-150649), review the affected service's logs for unusual requests and changes around the disclosure date; for CVE-2026-150674 (CVE-2026-150674), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for Incus (CVE-2026-150683), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record."
           }
         ]
       },
@@ -265,31 +257,31 @@
             "rows": [
               [
                 "Healthcare / medical imaging",
-                "Possible CVE-2026-18407, JetAppointment (jet-appointments-booking) WordPress plugin and Wizarr exposure; targeting unknown"
+                "Possible CVE-2026-150674, Incus and Letta exposure; targeting unknown"
               ],
               [
                 "Education / research",
-                "Possible CVE-2026-18407, JetAppointment (jet-appointments-booking) WordPress plugin and Wizarr exposure; targeting unknown"
+                "Possible CVE-2026-150674, Incus and Letta exposure; targeting unknown"
               ],
               [
                 "Technology / software",
-                "Potential CVE-2026-18407, JetAppointment (jet-appointments-booking) WordPress plugin and Wizarr dependency exposure"
+                "Potential CVE-2026-150674, Incus and Letta dependency exposure"
               ],
               [
                 "Government / defense",
-                "Possible CVE-2026-18407, JetAppointment (jet-appointments-booking) WordPress plugin and Wizarr exposure; no new sector-specific targeting confirmed"
+                "Possible CVE-2026-150674, Incus and Letta exposure; no new sector-specific targeting confirmed"
               ],
               [
                 "Financial services",
-                "Possible CVE-2026-18407, JetAppointment (jet-appointments-booking) WordPress plugin and Wizarr exposure; targeting unknown"
+                "Possible CVE-2026-150674, Incus and Letta exposure; targeting unknown"
               ],
               [
                 "Manufacturing / energy / utilities",
-                "Possible CVE-2026-18407, JetAppointment (jet-appointments-booking) WordPress plugin and Wizarr exposure; targeting unknown"
+                "Possible CVE-2026-150674, Incus and Letta exposure; targeting unknown"
               ],
               [
                 "Retail / transportation",
-                "Possible CVE-2026-18407, JetAppointment (jet-appointments-booking) WordPress plugin and Wizarr exposure; targeting unknown"
+                "Possible CVE-2026-150674, Incus and Letta exposure; targeting unknown"
               ]
             ]
           },
@@ -313,22 +305,22 @@
             ],
             "rows": [
               [
-                "JetAppointment (jet-appointments-booking) WordPress plugin operators",
+                "Letta operators",
                 "No confirmed malicious exploitation or attribution."
               ],
               [
-                "Wizarr operators",
+                "CVE-2026-150674 operators",
                 "No confirmed malicious exploitation or attribution."
               ],
               [
-                "CVE-2026-18407 operators",
+                "Incus operators",
                 "No confirmed malicious exploitation or attribution."
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed JetAppointment (jet-appointments-booking) WordPress plugin, Wizarr and CVE-2026-18407 services. These mappings support defensive detection and do not establish actor attribution."
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Letta, CVE-2026-150674 and Incus services. These mappings support defensive detection and do not establish actor attribution."
           }
         ]
       },
@@ -353,17 +345,17 @@
               ],
               [
                 "Urgent",
-                "Vulnerable JetAppointment (jet-appointments-booking) WordPress plugin (CVE-2026-144346)",
+                "Vulnerable Letta (CVE-2026-150649)",
                 "Apply applicable vendor fix in 24-72 hours"
               ],
               [
                 "Urgent",
-                "Vulnerable Wizarr (CVE-2026-150504)",
+                "Vulnerable CVE-2026-150674 (CVE-2026-150674)",
                 "Apply applicable vendor fix in 24-72 hours"
               ],
               [
                 "Urgent",
-                "Vulnerable CVE-2026-18407 (CVE-2026-18407)",
+                "Vulnerable Incus (CVE-2026-150683)",
                 "Apply applicable vendor fix in 24-72 hours"
               ],
               [
@@ -398,6 +390,18 @@
             ],
             "rows": [
               [
+                "JetAppointment (jet-appointments-booking) WordPress plugin CVE-2026-144346",
+                "No significant new development established since December 12"
+              ],
+              [
+                "Wizarr CVE-2026-150504",
+                "No significant new development established since December 12"
+              ],
+              [
+                "CVE-2026-18407 CVE-2026-18407",
+                "No significant new development established since December 12"
+              ],
+              [
                 "Vite CVE-2026-140097",
                 "No significant new development established since December 11"
               ],
@@ -424,18 +428,6 @@
               [
                 "Fortinet FortiAnalyzer and FortiManager CVE-2026-147577",
                 "No significant new development established since December 10"
-              ],
-              [
-                "Palo Alto Networks PAN-OS CVE-2026-0342",
-                "No significant new development established since December 10"
-              ],
-              [
-                "Microsoft Windows CVE-2026-105519",
-                "Public exploit references rose to 18; EPSS rose from 0.09 to 0.55"
-              ],
-              [
-                "CVE-2026-111182 CVE-2026-111182",
-                "No significant new development established since December 10"
               ]
             ]
           }
@@ -444,16 +436,16 @@
     ],
     "references": [
       {
-        "label": "CVE-2026-144346 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346"
+        "label": "CVE-2026-150649 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649"
       },
       {
-        "label": "CVE-2026-150504 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150504"
+        "label": "CVE-2026-150674 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150674"
       },
       {
-        "label": "CVE-2026-18407 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18407"
+        "label": "CVE-2026-150683 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683"
       },
       {
         "label": "CISA KEV catalog",
@@ -464,13 +456,13 @@
         "url": "https://www.first.org/epss/"
       }
     ],
-    "footer": "Enterprise Cyber Threat Intelligence | 12 Dec 2026",
+    "footer": "Enterprise Cyber Threat Intelligence | 13 Dec 2026",
     "reviewedBy": null,
-    "generatedAt": "2026-12-13T02:26:22Z",
+    "generatedAt": "2026-12-14T02:15:36Z",
     "prioritized": [
-      "CVE-2026-144346",
-      "CVE-2026-150504",
-      "CVE-2026-18407"
+      "CVE-2026-150649",
+      "CVE-2026-150674",
+      "CVE-2026-150683"
     ]
   }
 }

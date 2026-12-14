@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "month": "2026-12",
   "complete": false,
-  "updatedAt": "2026-12-13T02:24:39Z",
+  "updatedAt": "2026-12-14T02:13:44Z",
   "metrics": [
     {
       "id": "kev_added",
@@ -10,8 +10,8 @@
       "value": 16,
       "rule": "CVE entries whose CISA dateAdded falls in the month.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-12 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-13T02:24:39Z"
+      "window": "2026-12-01 to 2026-12-13 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-14T02:13:44Z"
     },
     {
       "id": "vendors",
@@ -19,8 +19,8 @@
       "value": 11,
       "rule": "Unique vendorProject values among the month’s KEV entries.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-12 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-13T02:24:39Z"
+      "window": "2026-12-01 to 2026-12-13 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-14T02:13:44Z"
     },
     {
       "id": "ransomware",
@@ -28,17 +28,17 @@
       "value": 1,
       "rule": "Month’s KEV entries where CISA sets knownRansomwareCampaignUse = Known.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-12 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-13T02:24:39Z"
+      "window": "2026-12-01 to 2026-12-13 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-14T02:13:44Z"
     },
     {
       "id": "epss90",
       "label": "EPSS ≥ 90th percentile",
       "value": 11,
-      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-12).",
+      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-13).",
       "source": "FIRST EPSS",
-      "window": "2026-12-01 to 2026-12-12 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-13T02:24:39Z"
+      "window": "2026-12-01 to 2026-12-13 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-14T02:13:44Z"
     }
   ],
   "notice": "These are CISA KEV catalog counts, not a count of total cyber incidents.",
@@ -50,7 +50,7 @@
       "product": "Acronis Backup",
       "concern": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.92431,
+      "epssPercentile": 0.92435,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -61,7 +61,7 @@
       "product": "Azure API Management (APIM)",
       "concern": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.95771,
+      "epssPercentile": 0.95772,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -83,7 +83,7 @@
       "product": "PingIDM",
       "concern": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.85691,
+      "epssPercentile": 0.85696,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -105,7 +105,7 @@
       "product": "Secure Email Gateway",
       "concern": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.9585,
+      "epssPercentile": 0.95852,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -127,7 +127,7 @@
       "product": "AI Guardrails and Red Team",
       "concern": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.85449,
+      "epssPercentile": 0.85453,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -138,7 +138,7 @@
       "product": "BIG-IP APM",
       "concern": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.9645,
+      "epssPercentile": 0.96451,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -149,7 +149,7 @@
       "product": "WhatsApp",
       "concern": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.76846,
+      "epssPercentile": 0.76853,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -160,7 +160,7 @@
       "product": "Kernel",
       "concern": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.53499,
+      "epssPercentile": 0.53469,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -171,7 +171,7 @@
       "product": "PAN-OS",
       "concern": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.77186,
+      "epssPercentile": 0.77195,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -193,7 +193,7 @@
       "product": "TeamCity",
       "concern": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.96083,
+      "epssPercentile": 0.96085,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -204,7 +204,7 @@
       "product": "FortiAnalyzer and FortiManager",
       "concern": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.91062,
+      "epssPercentile": 0.91066,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -215,7 +215,7 @@
       "product": "Vite",
       "concern": "Vite Improper Encoding or Escaping of Output Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.92145,
+      "epssPercentile": 0.91567,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     }
@@ -228,7 +228,7 @@
       "THREAT INTELLIGENCE SUMMARY"
     ],
     "dateLabel": "December 2026",
-    "window": "Reporting period: December 1-12, 2026 (month to date)",
+    "window": "Reporting period: December 1-13, 2026 (month to date)",
     "prepared": "Automated summary, refreshed daily at 7:00 AM ET",
     "sourceNote": "Compiled automatically from CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, VulnCheck, Metasploit, Exploit-DB, PoC-in-GitHub and MITRE ATT&CK. Counts are catalog counts, not a count of cyber incidents; anything the sources do not establish is stated as not established.",
     "sections": [
@@ -240,7 +240,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "CISA added **16 vulnerabilities** to the KEV catalog in December 2026 (month to date through December 12, 2026), spanning 11 vendors. CISA flags known ransomware use for 1 of them. The highest-likelihood additions by EPSS were **CVE-2026-142748 (Microsoft .NET Framework)** and **CVE-2026-105519 (Microsoft Windows)**. Outside KEV, 2 further CVEs were reported exploited or tracked as zero-days by Google Project Zero, ENISA EUVD or VulnCheck."
+            "text": "CISA added **16 vulnerabilities** to the KEV catalog in December 2026 (month to date through December 13, 2026), spanning 11 vendors. CISA flags known ransomware use for 1 of them. The highest-likelihood additions by EPSS were **CVE-2026-142748 (Microsoft .NET Framework)** and **CVE-2026-105519 (Microsoft Windows)**. Outside KEV, 2 further CVEs were reported exploited or tracked as zero-days by Google Project Zero, ENISA EUVD or VulnCheck."
           },
           {
             "type": "table",
@@ -275,7 +275,7 @@
               ],
               [
                 "CVEs published to NVD",
-                "10,171 (4,746 High/Critical)"
+                "10,353 (4,802 High/Critical)"
               ]
             ]
           },
@@ -608,26 +608,6 @@
             ],
             "rows": [
               [
-                "December 12, 2026",
-                "CVE-2026-131530",
-                "Cisco Secure Email Gateway"
-              ],
-              [
-                "December 12, 2026",
-                "CVE-2026-142748",
-                "Microsoft .NET Framework"
-              ],
-              [
-                "December 12, 2026",
-                "CVE-2026-145717",
-                "F5 BIG-IP APM"
-              ],
-              [
-                "December 12, 2026",
-                "CVE-2026-52910",
-                "Linux Kernel"
-              ],
-              [
                 "December 13, 2026",
                 "CVE-2026-105519",
                 "Microsoft Windows"
@@ -819,6 +799,6 @@
       }
     ],
     "footer": "Enterprise Cyber Threat Intelligence | December 2026",
-    "generatedAt": "2026-12-13T02:26:23Z"
+    "generatedAt": "2026-12-14T02:15:37Z"
   }
 }

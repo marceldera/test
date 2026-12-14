@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "month": "2026-09",
   "complete": true,
-  "updatedAt": "2026-12-13T02:24:39Z",
+  "updatedAt": "2026-12-14T02:13:44Z",
   "metrics": [
     {
       "id": "kev_added",
@@ -11,7 +11,7 @@
       "rule": "CVE entries whose CISA dateAdded falls in the month.",
       "source": "CISA KEV",
       "window": "2026-09-01 to 2026-09-30 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-13T02:24:39Z"
+      "updatedAt": "2026-12-14T02:13:44Z"
     },
     {
       "id": "vendors",
@@ -20,7 +20,7 @@
       "rule": "Unique vendorProject values among the month’s KEV entries.",
       "source": "CISA KEV",
       "window": "2026-09-01 to 2026-09-30 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-13T02:24:39Z"
+      "updatedAt": "2026-12-14T02:13:44Z"
     },
     {
       "id": "ransomware",
@@ -29,16 +29,16 @@
       "rule": "Month’s KEV entries where CISA sets knownRansomwareCampaignUse = Known.",
       "source": "CISA KEV",
       "window": "2026-09-01 to 2026-09-30 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-13T02:24:39Z"
+      "updatedAt": "2026-12-14T02:13:44Z"
     },
     {
       "id": "epss90",
       "label": "EPSS ≥ 90th percentile",
       "value": 33,
-      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-12).",
+      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-13).",
       "source": "FIRST EPSS",
       "window": "2026-09-01 to 2026-09-30 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-13T02:24:39Z"
+      "updatedAt": "2026-12-14T02:13:44Z"
     }
   ],
   "notice": "These are CISA KEV catalog counts, not a count of total cyber incidents.",
@@ -50,7 +50,7 @@
       "product": "Starlette",
       "concern": "Kludex Starlette HTTP Request/Response Smuggling Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99516,
+      "epssPercentile": 0.99517,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -116,7 +116,7 @@
       "product": "Switchvox",
       "concern": "Sangoma Switchvox SQL Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98827,
+      "epssPercentile": 0.98828,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -149,7 +149,7 @@
       "product": "Windows",
       "concern": "Microsoft Windows Link Following Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.95766,
+      "epssPercentile": 0.95767,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -160,7 +160,7 @@
       "product": "Windows",
       "concern": "Microsoft Windows Heap-Based Buffer Overflow Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.93047,
+      "epssPercentile": 0.9305,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -182,7 +182,7 @@
       "product": "Multiple Products",
       "concern": "Fortinet Multiple Products Heap-based Buffer Overflow Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.90427,
+      "epssPercentile": 0.9043,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -215,7 +215,7 @@
       "product": "Chromium V8",
       "concern": "Google Chromium V8 Out of Bounds Write Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.88073,
+      "epssPercentile": 0.88078,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -226,7 +226,7 @@
       "product": "RouterOS",
       "concern": "MikroTik RouterOS Missing Authentication for Critical Function Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.85227,
+      "epssPercentile": 0.85232,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -248,7 +248,7 @@
       "product": "Artifactory",
       "concern": "JFrog Artifactory Incorrect Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.97248,
+      "epssPercentile": 0.97249,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -270,7 +270,7 @@
       "product": "ScreenConnect",
       "concern": "ConnectWise ScreenConnect Improper Privilege Management and Missing Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.7221,
+      "epssPercentile": 0.72217,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -303,7 +303,7 @@
       "product": "Pixel",
       "concern": "Google Pixel Improper Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.51687,
+      "epssPercentile": 0.51646,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -325,7 +325,7 @@
       "product": "Backup",
       "concern": "Acronis Backup Incorrect Default Permissions Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.23551,
+      "epssPercentile": 0.23537,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -336,7 +336,7 @@
       "product": "Kernel",
       "concern": "Linux Kernel Improper Check for Unusual or Exceptional Conditions Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.88919,
+      "epssPercentile": 0.88924,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -347,7 +347,7 @@
       "product": "Kernel",
       "concern": "Linux Kernel Race Condition Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.70757,
+      "epssPercentile": 0.71654,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -358,7 +358,7 @@
       "product": "Kernel",
       "concern": "Linux Kernel Out-of-Bounds Write Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.55974,
+      "epssPercentile": 0.55976,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -369,7 +369,7 @@
       "product": "GS1900 Series Switches",
       "concern": "Zyxel GS1900 Series Switches Stack-Based Buffer Overflow Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.75225,
+      "epssPercentile": 0.75233,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -402,7 +402,7 @@
       "product": "VeloCloud Orchestrator",
       "concern": "Arista VeloCloud Orchestrator Improper Input Validation Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.73565,
+      "epssPercentile": 0.73574,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -413,7 +413,7 @@
       "product": "BIG-IP APM",
       "concern": "F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98452,
+      "epssPercentile": 0.98535,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -446,7 +446,7 @@
       "product": "SharePoint",
       "concern": "Microsoft SharePoint Code Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.95154,
+      "epssPercentile": 0.9515,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -457,7 +457,7 @@
       "product": "RouterOS",
       "concern": "Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98558,
+      "epssPercentile": 0.98559,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -1197,6 +1197,6 @@
       }
     ],
     "footer": "Enterprise Cyber Threat Intelligence | September 2026",
-    "generatedAt": "2026-12-13T02:26:23Z"
+    "generatedAt": "2026-12-14T02:15:37Z"
   }
 }

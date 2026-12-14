@@ -1,7 +1,7 @@
 {
   "repo": "nmap/nmap",
   "commit": "049fc8a",
-  "indexedAt": "2026-12-13T02:24:40Z",
+  "indexedAt": "2026-12-14T02:13:46Z",
   "count": 55,
   "scripts": {
     "CVE-2010-0533": [
@@ -721,7 +721,7 @@
         "reviewNote": null
       }
     ],
-    "CVE-2012-0152": [
+    "CVE-2012-0002": [
       {
         "method": "nmap-nse",
         "id": "rdp-vuln-ms12-020",
@@ -743,7 +743,7 @@
         "reviewNote": null
       }
     ],
-    "CVE-2012-0002": [
+    "CVE-2012-0152": [
       {
         "method": "nmap-nse",
         "id": "rdp-vuln-ms12-020",
