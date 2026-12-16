@@ -1,0 +1,776 @@
+{
+  "schemaVersion": 1,
+  "edition": "2026-12-15",
+  "publishedAt": "2026-12-16T04:53:23Z",
+  "window": {
+    "start": "2026-12-14T02:13:44Z",
+    "end": "2026-12-16T04:53:23Z",
+    "note": "KEV additions not present in the previous edition’s catalog snapshot."
+  },
+  "executive": {
+    "summary": "CISA added 2 vulnerabilities to the Known Exploited Vulnerabilities catalog since the previous edition, affecting Broadcom, ONLYOFFICE. 2 meet the emergency criteria (confirmed exploitation plus critical severity or unauthenticated network exposure).",
+    "summarySource": "generated",
+    "counts": {
+      "kevAdded": 2,
+      "kevRansomware": 0,
+      "emergency": 2,
+      "urgent": 0,
+      "criticalHigh": 2,
+      "materialChanges": 4,
+      "kevTotal": 1828
+    },
+    "developments": [
+      "CVE-2026-123903 — Broadcom VMware vCenter Server: Broadcom VMware vCenter Server Improper Authentication Vulnerability (emergency)",
+      "CVE-2026-142119 — ONLYOFFICE Workspace: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability (emergency)",
+      "CVE-2025-54309: CISA now flags known ransomware use (CrushFTP CrushFTP).",
+      "CVE-2023-20867: CISA now flags known ransomware use (VMware Tools)."
+    ]
+  },
+  "kevLatest": {
+    "date": "2026-12-15",
+    "dueDate": "2026-12-18",
+    "catalogVersion": "2026.12.15",
+    "released": "2026-12-15T17:48:53.3599Z",
+    "items": [
+      {
+        "cve": "CVE-2026-123903",
+        "vendor": "Broadcom",
+        "product": "VMware vCenter Server"
+      },
+      {
+        "cve": "CVE-2026-142119",
+        "vendor": "ONLYOFFICE",
+        "product": "Workspace"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "rank": 1,
+      "cve": "CVE-2026-123903",
+      "priority": "emergency",
+      "title": "Patch or mitigate Broadcom VMware vCenter Server (CVE-2026-123903)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.8; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal Broadcom VMware vCenter Server instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-18."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+        "https://www.first.org/epss/"
+      ]
+    },
+    {
+      "rank": 2,
+      "cve": "CVE-2026-142119",
+      "priority": "emergency",
+      "title": "Patch or mitigate ONLYOFFICE Workspace (CVE-2026-142119)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.8; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal ONLYOFFICE Workspace instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-18."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+        "https://www.first.org/epss/"
+      ]
+    }
+  ],
+  "cves": [
+    {
+      "cve": "CVE-2026-123903",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter Server",
+      "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+      "kev": {
+        "dateAdded": "2026-12-15",
+        "dueDate": "2026-12-18",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "3.1",
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "NONE",
+        "source": "security@vmware.com"
+      },
+      "epss": {
+        "score": 0.20709,
+        "percentile": 0.97637,
+        "date": "2026-12-15"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-287"
+      ],
+      "nvdStatus": "Analyzed",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.8; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    },
+    {
+      "cve": "CVE-2026-142119",
+      "vendor": "ONLYOFFICE",
+      "product": "Workspace",
+      "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+      "kev": {
+        "dateAdded": "2026-12-15",
+        "dueDate": "2026-12-18",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "3.1",
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "NONE",
+        "source": "cert@airbus.com"
+      },
+      "epss": {
+        "score": 0.05861,
+        "percentile": 0.93503,
+        "date": "2026-12-15"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-345",
+        "CWE-502"
+      ],
+      "nvdStatus": "Analyzed",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.8; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://barricadecyber.com/onlyoffice-community-server-viewstate-rce/"
+        },
+        {
+          "label": "KEV reference",
+          "url": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    }
+  ],
+  "overflow": 0,
+  "campaigns": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "industries": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "actors": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "remediation": {
+    "groups": {
+      "emergency": [
+        "CVE-2026-123903",
+        "CVE-2026-142119"
+      ],
+      "urgent": [],
+      "routine": [],
+      "monitor": []
+    },
+    "guidance": {
+      "emergency": "Mitigate exposed instances within 24–72 hours (guidance, not policy).",
+      "urgent": "Remediate within the CISA due date or your next emergency change window.",
+      "routine": "Remediate in the normal patch cycle; prerequisites limit exposure.",
+      "monitor": "Track for exploitation or scope changes."
+    }
+  },
+  "changes": [
+    {
+      "cve": "CVE-2026-123903",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-15."
+    },
+    {
+      "cve": "CVE-2026-142119",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-15."
+    },
+    {
+      "cve": "CVE-2025-54309",
+      "type": "ransomware_flag",
+      "detail": "CISA now flags known ransomware use (CrushFTP CrushFTP)."
+    },
+    {
+      "cve": "CVE-2023-20867",
+      "type": "ransomware_flag",
+      "detail": "CISA now flags known ransomware use (VMware Tools)."
+    },
+    {
+      "cve": "CVE-2026-136858",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.11 to 0.69 (score date 2026-12-15)."
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.55 to 0.88 (score date 2026-12-15)."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CISA Known Exploited Vulnerabilities",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "version": "2026.12.15",
+      "released": "2026-12-15T17:48:53.3599Z",
+      "fetchedAt": "2026-12-16T04:53:23Z",
+      "status": "ok"
+    },
+    {
+      "name": "FIRST EPSS",
+      "url": "https://www.first.org/epss/",
+      "fetchedAt": "2026-12-16T04:53:23Z",
+      "status": "ok",
+      "note": "Probability estimate; not evidence of exploitation."
+    },
+    {
+      "name": "NVD CVE API 2.0",
+      "url": "https://nvd.nist.gov/",
+      "fetchedAt": "2026-12-16T04:53:23Z",
+      "status": "ok",
+      "note": "Enrichment can lag publication by days."
+    }
+  ],
+  "coverage": {
+    "covered": [
+      "CISA KEV additions",
+      "FIRST EPSS",
+      "NVD CVSS and references"
+    ],
+    "notCovered": [
+      "Campaign, threat actor and industry analysis (requires reviewed editorial input)",
+      "Zero-days not yet in CISA KEV",
+      "Vendor-specific fixed-version validation"
+    ],
+    "unknownFields": [
+      "Affected versions",
+      "Exploit maturity",
+      "Fixed versions"
+    ],
+    "editorial": {
+      "present": false,
+      "reviewedBy": null,
+      "reviewedAt": null
+    }
+  },
+  "report": {
+    "version": 1,
+    "title": [
+      "DAILY ENTERPRISE CYBERSECURITY",
+      "THREAT INTELLIGENCE BRIEF"
+    ],
+    "dateLabel": "Tuesday, December 15, 2026",
+    "window": "Reporting window: December 13-15, 2026",
+    "prepared": "Automated edition, issued 7:00 AM ET",
+    "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
+    "sections": [
+      {
+        "id": "summary",
+        "num": 1,
+        "title": "Executive Intelligence Summary",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The leading newly prioritized issue is **CVE-2026-123903 (Broadcom VMware vCenter Server)**, a critical authentication bypass flaw; it is listed in CISA KEV on 2026-12-15 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-15. A fixed release is identified (cloud foundation 5.2.5). **CVE-2026-142119 (ONLYOFFICE Workspace)** is another important newly highlighted issue; it is listed in CISA KEV on 2026-12-15 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-15."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Metric",
+              "Assessment"
+            ],
+            "rows": [
+              [
+                "Newly prioritized CVEs",
+                "5: Broadcom VMware vCenter Server, ONLYOFFICE Workspace, FusionPBX, CVE-2026-151973 and CVE-2026-135912"
+              ],
+              [
+                "Latest KEV baseline",
+                "1,828 (catalog version 2026.12.15, released 2026-12-15)"
+              ],
+              [
+                "New KEV additions",
+                "CVE-2026-123903 (Broadcom VMware vCenter Server) and CVE-2026-142119 (ONLYOFFICE Workspace)"
+              ],
+              [
+                "New zero-day / in-the-wild reports",
+                "CVE-2026-123903 (Broadcom VMware vCenter Server) and CVE-2026-142119 (ONLYOFFICE Workspace)"
+              ],
+              [
+                "Emergency candidates",
+                "2 newly highlighted: exposed Broadcom VMware vCenter Server and exposed ONLYOFFICE Workspace"
+              ],
+              [
+                "Complete worldwide High/Critical count",
+                "Not established; 676 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**Top five actions:** (1) Isolate or patch exposed Broadcom VMware vCenter Server (CVE-2026-123903); (2) isolate or patch exposed ONLYOFFICE Workspace (CVE-2026-142119); (3) apply the vendor fix for FusionPBX (CVE-2026-151154); (4) close previously reported Project MONAI MONAI Label, Vates Xen Orchestra, N-able MailAssure and Idunno AntiCsrf KEV exposure; (5) examine Broadcom VMware vCenter Server hosts for unauthorized administrative access and configuration changes."
+          }
+        ]
+      },
+      {
+        "id": "critical",
+        "num": 2,
+        "title": "Critical Vulnerability Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**CVE-2026-123903 - Broadcom VMware vCenter Server authentication bypass (CVSS 9.8).** VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected releases (NVD): cloud foundation >= 5.0, < 5.2.5; telco cloud infrastructure = 3.0; telco cloud platform >= 3.0, <= 5.2; +4 more. Fixed version (first unaffected release per NVD ranges): cloud foundation 5.2.5, vcenter server 9.0.2.0300, vcenter server 9.1.2.0. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "20.7% probability / 97th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Listed 2026-12-15; federal due date 2026-12-18"
+              ],
+              [
+                "Exploitation",
+                "Listed in CISA KEV on 2026-12-15 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-15; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "Public exploit code referenced: 2 unvetted GitHub repositories; weaponized exploit not verified"
+              ],
+              [
+                "Mitigation",
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-142119 - ONLYOFFICE Workspace unsafe deserialization (CVSS 9.8).** ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account. Affected releases (NVD): onlyoffice < 12.9.0. Fixed version (first unaffected release per NVD ranges): onlyoffice 12.9.0. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "5.9% probability / 93rd percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Listed 2026-12-15; federal due date 2026-12-18"
+              ],
+              [
+                "Exploitation",
+                "Listed in CISA KEV on 2026-12-15 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-15; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified"
+              ],
+              [
+                "Mitigation",
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-151154 - FusionPBX OS command injection (CVSS 9.3).** FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inbound fax hangup hook hangup_rx.lua that allows unauthenticated remote attackers to execute commands via a crafted caller ID name. Attackers can call an inbound fax destination with a whitespace-free shell payload that bypasses quote() and shell_esc() escaping, so os.execute() runs it as the FreeSWITCH service account. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 3.8% probability / 90th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 3 unvetted GitHub repositories; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-151973 - CVE-2026-151973 missing authorization (CVSS 9.3).** Net-SNMP snmpd 5.10.pre2 before 5.10.rc2 contains a missing authorization vulnerability where Linux builds lacking netlink/route/addr.h silently drop the mibII VACM access control modules. Unauthenticated remote attackers can send SNMPv1 or SNMPv2c GET and SET requests with any community string to modify NET-SNMP-EXTEND-MIB nsExtendConfigTable and execute commands as the snmpd user. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 1.2% probability / 69th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-135912 - CVE-2026-135912 unsafe deserialization (CVSS 9.8).** Apache CXF’s JMS transport refuses inbound ObjectMessages unless allowObjectMessages is enabled, but it always read inbound StreamMessages with StreamMessage.readObject(). With JMS providers whose StreamMessage implementation can decode serialized Java objects, such as the RabbitMQ JMS client in its default configuration, an attacker who can publish messages to a destination consumed by a CXF JMS endpoint or client… Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 1.0% probability / 65th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 2 unvetted GitHub repositories; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          }
+        ]
+      },
+      {
+        "id": "exploitation",
+        "num": 3,
+        "title": "Active Exploitation and Threat Campaigns",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "CVE-2026-123903 (Broadcom VMware vCenter Server): listed in CISA KEV on 2026-12-15 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-15. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-142119 (ONLYOFFICE Workspace): listed in CISA KEV on 2026-12-15 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-15. No named actor, verified victim count or campaign is established in tracked sources. No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds."
+          },
+          {
+            "type": "p",
+            "text": "CISA added 2 vulnerabilities to the KEV catalog in the reporting window: Broadcom VMware vCenter Server and ONLYOFFICE Workspace. The federal remediation deadline is **December 18, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+          },
+          {
+            "type": "p",
+            "text": "CVE-2025-54309: CISA now flags known ransomware use (CrushFTP CrushFTP)."
+          },
+          {
+            "type": "p",
+            "text": "CVE-2023-20867: CISA now flags known ransomware use (VMware Tools)."
+          },
+          {
+            "type": "p",
+            "text": "**Defensive hunting:** for Broadcom VMware vCenter Server (CVE-2026-123903), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for ONLYOFFICE Workspace (CVE-2026-142119), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for FusionPBX (CVE-2026-151154), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for CVE-2026-151973 (CVE-2026-151973), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record."
+          }
+        ]
+      },
+      {
+        "id": "industry",
+        "num": 4,
+        "title": "Industry and Market Threat Landscape",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Industry / market",
+              "Observed activity vs. possible exposure"
+            ],
+            "rows": [
+              [
+                "Healthcare / medical imaging",
+                "Possible Broadcom VMware vCenter Server, CVE-2026-135912 and CVE-2026-151973 exposure; targeting unknown"
+              ],
+              [
+                "Education / research",
+                "Possible Broadcom VMware vCenter Server, CVE-2026-135912 and CVE-2026-151973 exposure; targeting unknown"
+              ],
+              [
+                "Technology / software",
+                "Potential Broadcom VMware vCenter Server, CVE-2026-135912, CVE-2026-151973 and FusionPBX dependency exposure"
+              ],
+              [
+                "Government / defense",
+                "Possible Broadcom VMware vCenter Server, CVE-2026-135912 and CVE-2026-151973 exposure; no new sector-specific targeting confirmed"
+              ],
+              [
+                "Financial services",
+                "Possible Broadcom VMware vCenter Server, CVE-2026-135912 and CVE-2026-151973 exposure; targeting unknown"
+              ],
+              [
+                "Manufacturing / energy / utilities",
+                "Possible Broadcom VMware vCenter Server, CVE-2026-135912 and CVE-2026-151973 exposure; targeting unknown"
+              ],
+              [
+                "Retail / transportation",
+                "CVE-2026-135912 relevant to this sector; confirmed sector targeting not established"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Geography and organization-size targeting were not reliably established. Product use indicates possible exposure, not observed attacker selection."
+          }
+        ]
+      },
+      {
+        "id": "actors",
+        "num": 5,
+        "title": "Threat Actor Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Actor / cluster",
+              "Attribution and activity"
+            ],
+            "rows": [
+              [
+                "Broadcom VMware vCenter Server operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "ONLYOFFICE Workspace operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "FusionPBX operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "CVE-2026-151973 operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "CVE-2026-135912 operators",
+                "No confirmed malicious exploitation or attribution."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Broadcom VMware vCenter Server, ONLYOFFICE Workspace, FusionPBX and CVE-2026-151973 services. These mappings support defensive detection and do not establish actor attribution."
+          }
+        ]
+      },
+      {
+        "id": "remediation",
+        "num": 6,
+        "title": "Enterprise Risk and Remediation Decisions",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Priority",
+              "Scenario",
+              "Suggested window"
+            ],
+            "rows": [
+              [
+                "Emergency",
+                "Broadcom VMware vCenter Server (CVE-2026-123903) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "ONLYOFFICE Workspace (CVE-2026-142119) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "Unremediated confirmed-exploited Acronis Backup, Cisco Secure Email Gateway, Danfoss AK-SM 800A Series, Drupal Core or F5 AI Guardrails and Red Team exposure",
+                "Immediate containment and applicable forensic triage"
+              ],
+              [
+                "Urgent",
+                "Vulnerable FusionPBX (CVE-2026-151154)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable CVE-2026-151973 (CVE-2026-151973)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable CVE-2026-135912 (CVE-2026-135912)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Routine",
+                "Affected but effectively restricted software",
+                "Controlled maintenance window"
+              ],
+              [
+                "Monitor",
+                "Verified fixed or nonaffected software",
+                "Watch for material new evidence"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Response windows are recommendations, not mandatory policy. No organization-specific exposure, compromise, asset criticality or patch status was established."
+          }
+        ]
+      },
+      {
+        "id": "changes",
+        "num": 7,
+        "title": "Significant Changes to Previously Reported Issues",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Issue",
+              "Material development"
+            ],
+            "rows": [
+              [
+                "Letta CVE-2026-150649",
+                "No significant new development established since December 13"
+              ],
+              [
+                "CVE-2026-150674 CVE-2026-150674",
+                "No significant new development established since December 13"
+              ],
+              [
+                "Incus CVE-2026-150683",
+                "No significant new development established since December 13"
+              ],
+              [
+                "JetAppointment (jet-appointments-booking) WordPress plugin CVE-2026-144346",
+                "No significant new development established since December 12"
+              ],
+              [
+                "Wizarr CVE-2026-150504",
+                "No significant new development established since December 12"
+              ],
+              [
+                "CVE-2026-18407 CVE-2026-18407",
+                "No significant new development established since December 12"
+              ],
+              [
+                "Vite CVE-2026-140097",
+                "Public exploit references rose to 9; fixed-version or patch reference added"
+              ],
+              [
+                "CVE-2026-141170 CVE-2026-141170",
+                "No significant new development established since December 11"
+              ],
+              [
+                "Apache HTTP Server CVE-2026-137827",
+                "No significant new development established since December 11"
+              ],
+              [
+                "LdapAuthenticator CVE-2026-149483",
+                "No significant new development established since December 11"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Broadcom VMware vCenter Server vendor advisory",
+        "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+      },
+      {
+        "label": "CVE-2026-123903 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+      },
+      {
+        "label": "ONLYOFFICE Workspace vendor advisory",
+        "url": "https://barricadecyber.com/onlyoffice-community-server-viewstate-rce/"
+      },
+      {
+        "label": "CVE-2026-142119 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+      },
+      {
+        "label": "CVE-2026-151154 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151154"
+      },
+      {
+        "label": "CVE-2026-151973 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151973"
+      },
+      {
+        "label": "CVE-2026-135912 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135912"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "FIRST EPSS",
+        "url": "https://www.first.org/epss/"
+      }
+    ],
+    "footer": "Enterprise Cyber Threat Intelligence | 15 Dec 2026",
+    "reviewedBy": null,
+    "generatedAt": "2026-12-16T04:55:12Z",
+    "prioritized": [
+      "CVE-2026-123903",
+      "CVE-2026-142119",
+      "CVE-2026-151154",
+      "CVE-2026-151973",
+      "CVE-2026-135912"
+    ]
+  }
+}
