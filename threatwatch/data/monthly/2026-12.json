@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "month": "2026-12",
   "complete": false,
-  "updatedAt": "2026-12-16T04:53:23Z",
+  "updatedAt": "2026-12-16T20:04:22Z",
   "metrics": [
     {
       "id": "kev_added",
       "label": "New KEV entries",
-      "value": 18,
+      "value": 39,
       "rule": "CVE entries whose CISA dateAdded falls in the month.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-15 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-16T04:53:23Z"
+      "window": "2026-12-01 to 2026-12-16 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-16T20:04:22Z"
     },
     {
       "id": "vendors",
       "label": "Distinct vendors",
-      "value": 13,
+      "value": 26,
       "rule": "Unique vendorProject values among the month’s KEV entries.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-15 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-16T04:53:23Z"
+      "window": "2026-12-01 to 2026-12-16 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-16T20:04:22Z"
     },
     {
       "id": "ransomware",
@@ -28,17 +28,17 @@
       "value": 1,
       "rule": "Month’s KEV entries where CISA sets knownRansomwareCampaignUse = Known.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-15 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-16T04:53:23Z"
+      "window": "2026-12-01 to 2026-12-16 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-16T20:04:22Z"
     },
     {
       "id": "epss90",
       "label": "EPSS ≥ 90th percentile",
-      "value": 14,
-      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-15).",
+      "value": 20,
+      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-16).",
       "source": "FIRST EPSS",
-      "window": "2026-12-01 to 2026-12-15 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-16T04:53:23Z"
+      "window": "2026-12-01 to 2026-12-16 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-16T20:04:22Z"
     }
   ],
   "notice": "These are CISA KEV catalog counts, not a count of total cyber incidents.",
@@ -50,7 +50,7 @@
       "product": "Acronis Backup",
       "concern": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.92365,
+      "epssPercentile": 0.92383,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -61,7 +61,7 @@
       "product": "Azure API Management (APIM)",
       "concern": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.96233,
+      "epssPercentile": 0.96241,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -72,7 +72,7 @@
       "product": "PingIDM",
       "concern": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.984,
+      "epssPercentile": 0.98584,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -83,7 +83,7 @@
       "product": "PingIDM",
       "concern": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.85634,
+      "epssPercentile": 0.85684,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -94,7 +94,7 @@
       "product": "Exchange Server",
       "concern": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.9791,
+      "epssPercentile": 0.98296,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -105,7 +105,7 @@
       "product": "Secure Email Gateway",
       "concern": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.95795,
+      "epssPercentile": 0.95803,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -116,7 +116,7 @@
       "product": ".NET Framework",
       "concern": "Microsoft .NET Framework Code Injection Vulnerability",
       "ransomware": "known",
-      "epssPercentile": 0.99985,
+      "epssPercentile": 0.99983,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -127,7 +127,7 @@
       "product": "AI Guardrails and Red Team",
       "concern": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.92718,
+      "epssPercentile": 0.92735,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -138,7 +138,7 @@
       "product": "BIG-IP APM",
       "concern": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.96391,
+      "epssPercentile": 0.96399,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -149,7 +149,7 @@
       "product": "WhatsApp",
       "concern": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.86408,
+      "epssPercentile": 0.86437,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -160,7 +160,7 @@
       "product": "Kernel",
       "concern": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.53421,
+      "epssPercentile": 0.53552,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -171,7 +171,7 @@
       "product": "PAN-OS",
       "concern": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.77133,
+      "epssPercentile": 0.91605,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -182,7 +182,7 @@
       "product": "Windows",
       "concern": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99766,
+      "epssPercentile": 0.99871,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -193,7 +193,7 @@
       "product": "TeamCity",
       "concern": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99357,
+      "epssPercentile": 0.99359,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -204,7 +204,7 @@
       "product": "FortiAnalyzer and FortiManager",
       "concern": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.90992,
+      "epssPercentile": 0.91012,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -215,7 +215,7 @@
       "product": "Vite",
       "concern": "Vite Improper Encoding or Escaping of Output Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.9229,
+      "epssPercentile": 0.99093,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -226,7 +226,7 @@
       "product": "VMware vCenter Server",
       "concern": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.97637,
+      "epssPercentile": 0.9972,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -237,7 +237,238 @@
       "product": "Workspace",
       "concern": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.93503,
+      "epssPercentile": 0.9809,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2022-0342",
+      "vendor": "Zyxel",
+      "product": "Multiple Firewalls",
+      "concern": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.99861,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2022-26771",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "concern": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.6736,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2022-32793",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "concern": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.69458,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2023-45648",
+      "vendor": "Apache",
+      "product": "Tomcat",
+      "concern": "Apache Tomcat Improper Input Validation Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.93535,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2024-25608",
+      "vendor": "Liferay",
+      "product": "Portal and DXP",
+      "concern": "Liferay Portal and DXP Open Redirect Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.635,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2024-3157",
+      "vendor": "Google",
+      "product": "Chromium",
+      "concern": "Google Chromium Out-of-Bounds Write Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.60125,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2024-37152",
+      "vendor": "Argo Project",
+      "product": "Argo CD",
+      "concern": "Argo Project Argo CD Improper Authentication Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.84501,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2024-38474",
+      "vendor": "Apache",
+      "product": "HTTP Server",
+      "concern": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.85204,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2025-29927",
+      "vendor": "Vercel",
+      "product": "Next.js",
+      "concern": "Vercel Next.js Improper Authorization Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.99937,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2025-4123",
+      "vendor": "Grafana",
+      "product": "Grafana",
+      "concern": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.99898,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2025-4388",
+      "vendor": "Liferay",
+      "product": "Portal and DXP",
+      "concern": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.90748,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2025-4576",
+      "vendor": "Liferay",
+      "product": "Portal and DXP",
+      "concern": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.52672,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2025-46337",
+      "vendor": "ADOdb",
+      "product": "ADOdb",
+      "concern": "ADOdb SQL Injection Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.57396,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2025-54249",
+      "vendor": "Adobe",
+      "product": "Experience Manager",
+      "concern": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.83772,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2026-120017",
+      "vendor": "SAP",
+      "product": "NetWeaver AS ABAP and ABAP Platform",
+      "concern": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.39881,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2026-131524",
+      "vendor": "Cisco",
+      "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+      "concern": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": null,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2026-142383",
+      "vendor": "Fortinet",
+      "product": "FortiWeb",
+      "concern": "Fortinet FortiWeb Path Traversal Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.85287,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2026-41225",
+      "vendor": "F5",
+      "product": "BIG-IP",
+      "concern": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.32401,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2026-58072",
+      "vendor": "Veeam",
+      "product": "Service Provider Console",
+      "concern": "Veeam Service Provider Console Path Traversal Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.42537,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2026-58073",
+      "vendor": "Veeam",
+      "product": "Service Provider Console",
+      "concern": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.26279,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-16",
+      "cve": "CVE-2026-86934",
+      "vendor": "Claris",
+      "product": "FileMaker Server",
+      "concern": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.261,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     }
@@ -250,7 +481,7 @@
       "THREAT INTELLIGENCE SUMMARY"
     ],
     "dateLabel": "December 2026",
-    "window": "Reporting period: December 1-15, 2026 (month to date)",
+    "window": "Reporting period: December 1-16, 2026 (month to date)",
     "prepared": "Automated summary, refreshed daily at 7:00 AM ET",
     "sourceNote": "Compiled automatically from CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, VulnCheck, Metasploit, Exploit-DB, PoC-in-GitHub and MITRE ATT&CK. Counts are catalog counts, not a count of cyber incidents; anything the sources do not establish is stated as not established.",
     "sections": [
@@ -262,7 +493,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "CISA added **18 vulnerabilities** to the KEV catalog in December 2026 (month to date through December 15, 2026), spanning 13 vendors. CISA flags known ransomware use for 1 of them. The highest-likelihood additions by EPSS were **CVE-2026-142748 (Microsoft .NET Framework)** and **CVE-2026-105519 (Microsoft Windows)**. Outside KEV, 2 further CVEs were reported exploited or tracked as zero-days by Google Project Zero, ENISA EUVD or VulnCheck."
+            "text": "CISA added **39 vulnerabilities** to the KEV catalog in December 2026 (month to date through December 16, 2026), spanning 26 vendors. CISA flags known ransomware use for 1 of them. The highest-likelihood additions by EPSS were **CVE-2026-142748 (Microsoft .NET Framework)** and **CVE-2025-29927 (Vercel Next.js)**. Outside KEV, 5 further CVEs were reported exploited or tracked as zero-days by Google Project Zero, ENISA EUVD or VulnCheck."
           },
           {
             "type": "table",
@@ -273,11 +504,11 @@
             "rows": [
               [
                 "New KEV entries",
-                "18"
+                "39"
               ],
               [
                 "Distinct vendors",
-                "13"
+                "26"
               ],
               [
                 "Known ransomware use",
@@ -285,19 +516,19 @@
               ],
               [
                 "EPSS ≥ 90th percentile",
-                "14 of the month's KEV entries"
+                "20 of the month's KEV entries"
               ],
               [
                 "Exploited or zero-day outside KEV",
-                "2 (Project Zero, ENISA EUVD, VulnCheck)"
+                "5 (Project Zero, ENISA EUVD, VulnCheck)"
               ],
               [
                 "Public exploit code referenced",
-                "13 of the month's KEV entries"
+                "20 of the month's KEV entries"
               ],
               [
                 "CVEs published to NVD",
-                "12,031 (5,513 High/Critical)"
+                "13,080 (5,928 High/Critical)"
               ]
             ]
           },
@@ -307,7 +538,7 @@
           },
           {
             "type": "p",
-            "text": "**Top five actions:** (1) Isolate or patch exposed Microsoft .NET Framework (CVE-2026-142748); (2) isolate or patch exposed Microsoft Windows (CVE-2026-105519); (3) isolate or patch exposed JetBrains TeamCity (CVE-2026-136858); (4) isolate or patch exposed Ping Identity PingIDM (CVE-2026-80325); (5) examine Microsoft .NET Framework hosts for unexpected child processes and outbound connections."
+            "text": "**Top five actions:** (1) Isolate or patch exposed Microsoft .NET Framework (CVE-2026-142748); (2) isolate or patch exposed Vercel Next.js (CVE-2025-29927); (3) isolate or patch exposed Grafana (CVE-2025-4123); (4) isolate or patch exposed Microsoft Windows (CVE-2026-105519); (5) examine Microsoft .NET Framework hosts for unexpected child processes and outbound connections."
           }
         ]
       },
@@ -333,10 +564,34 @@
                 "CISA KEV 2026-12-09; ENISA EUVD; EPSS 99th pct; public exploit"
               ],
               [
+                "CVE-2025-29927",
+                "Vercel Next.js",
+                "incorrect authorization",
+                "CISA KEV 2026-12-16; ENISA EUVD; EPSS 99th pct; public exploit"
+              ],
+              [
+                "CVE-2025-4123",
+                "Grafana",
+                "open redirect",
+                "CISA KEV 2026-12-16; ENISA EUVD; EPSS 99th pct; public exploit"
+              ],
+              [
                 "CVE-2026-105519",
                 "Microsoft Windows",
                 "vulnerability",
                 "CISA KEV 2026-12-10; ENISA EUVD; EPSS 99th pct; public exploit"
+              ],
+              [
+                "CVE-2022-0342",
+                "Zyxel Multiple Firewalls",
+                "authentication bypass",
+                "CISA KEV 2026-12-16; ENISA EUVD; EPSS 99th pct; no public exploit identified"
+              ],
+              [
+                "CVE-2026-123903",
+                "Broadcom VMware vCenter Server",
+                "authentication bypass",
+                "CISA KEV 2026-12-15; ENISA EUVD; EPSS 99th pct; public exploit"
               ],
               [
                 "CVE-2026-136858",
@@ -345,34 +600,10 @@
                 "CISA KEV 2026-12-10; ENISA EUVD; EPSS 99th pct; public exploit"
               ],
               [
-                "CVE-2026-80325",
-                "Ping Identity PingIDM",
+                "CVE-2026-140097",
+                "Vite",
                 "vulnerability",
-                "CISA KEV 2026-12-04; ENISA EUVD; EPSS 98th pct; no public exploit identified"
-              ],
-              [
-                "CVE-2026-145693",
-                "Microsoft Exchange Server",
-                "cross-site scripting",
-                "CISA KEV 2026-12-07; ENISA EUVD; EPSS 97th pct; public exploit"
-              ],
-              [
-                "CVE-2026-123903",
-                "Broadcom VMware vCenter Server",
-                "authentication bypass",
-                "CISA KEV 2026-12-15; ENISA EUVD; EPSS 97th pct; public exploit"
-              ],
-              [
-                "CVE-2026-145717",
-                "F5 BIG-IP APM",
-                "code injection",
-                "CISA KEV 2026-12-09; ENISA EUVD; EPSS 96th pct; public exploit"
-              ],
-              [
-                "CVE-2026-139934",
-                "Microsoft Azure API Management (APIM)",
-                "incorrect authorization",
-                "CISA KEV 2026-12-04; ENISA EUVD; EPSS 96th pct; no public exploit identified"
+                "CISA KEV 2026-12-11; ENISA EUVD; EPSS 99th pct; public exploit"
               ],
               [
                 "CVE-2025-52913",
@@ -394,11 +625,11 @@
           },
           {
             "type": "p",
-            "text": "**CVE-2026-105519 - Microsoft Windows Microsoft Windows Improper Resolution of Path Equivalence Vulnerability (CVSS 8.1).** Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network. Fixed version (first unaffected release per NVD ranges): windows 10 1607 10.0.14393.9784, windows 10 1809 10.0.17763.9625, windows 10 21h2 10.0.19044.7943, windows 10 22h2 10.0.19045.7943. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2025-29927 - Vercel Next.js incorrect authorization (CVSS 9.1).** Next.js is a React framework for building full-stack web applications. Starting in version 1.11.4 and prior to versions 12.3.5, 13.5.9, 14.2.25, and 15.2.3, it is possible to bypass authorization checks within a Next.js application, if the authorization check occurs in middleware. Fixed version (first unaffected release per NVD ranges): next.js 12.3.5, next.js 13.5.9, next.js 14.2.25, next.js 15.2.3. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "p",
-            "text": "**CVE-2026-136858 - JetBrains TeamCity authorization bypass (CVSS 9.1).** In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents Fixed version (first unaffected release per NVD ranges): teamcity 2026.1.7, teamcity 2026.2.3. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2025-4123 - Grafana open redirect (CVSS 6.1).** A cross-site scripting (XSS) vulnerability exists in Grafana caused by combining a client path traversal and open redirect. This allows attackers to redirect users to a website that hosts a frontend plugin that will execute arbitrary JavaScript. This vulnerability does not require editor permissions and if anonymous access is enabled, the XSS will work. Fixed version (first unaffected release per NVD ranges): grafana 10.4.18, grafana 11.2.9, grafana 11.3.6, grafana 11.4.4. Attack path: network-accessible; no authentication required; user interaction required."
           }
         ]
       },
@@ -410,7 +641,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "KEV additions by week: week of Nov 30: 4; week of Dec 7: 12; week of Dec 14: 2."
+            "text": "KEV additions by week: week of Nov 30: 4; week of Dec 7: 12; week of Dec 14: 23."
           },
           {
             "type": "p",
@@ -433,6 +664,21 @@
                 "2026-12-11",
                 "CVE-2026-141170 (CVE-2026-141170)",
                 "ENISA EUVD"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2026-107105 (CVE-2026-107105)",
+                "ENISA EUVD"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2026-4373 (JetFormBuilder WordPress plugin)",
+                "ENISA EUVD"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2026-54196 (Jetmonsters JetFormBuilder)",
+                "ENISA EUVD"
               ]
             ]
           },
@@ -442,7 +688,7 @@
           },
           {
             "type": "p",
-            "text": "**Defensive hunting focus:** unusual requests and changes (6 CVEs); unauthorized administrative access and configuration changes (5 CVEs); unexpected child processes and outbound connections (5 CVEs)."
+            "text": "**Defensive hunting focus:** unauthorized administrative access and configuration changes (13 CVEs); unusual requests and changes (12 CVEs); unexpected child processes and outbound connections (7 CVEs)."
           }
         ]
       },
@@ -467,8 +713,33 @@
               ],
               [
                 "F5",
+                "3",
+                "AI Guardrails and Red Team, BIG-IP and BIG-IP APM"
+              ],
+              [
+                "Liferay",
+                "3",
+                "Portal and DXP"
+              ],
+              [
+                "Apache",
                 "2",
-                "AI Guardrails and Red Team and BIG-IP APM"
+                "HTTP Server and Tomcat"
+              ],
+              [
+                "Apple",
+                "2",
+                "Multiple Products"
+              ],
+              [
+                "Cisco",
+                "2",
+                "Secure Email Gateway and Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software"
+              ],
+              [
+                "Fortinet",
+                "2",
+                "FortiAnalyzer and FortiManager and FortiWeb"
               ],
               [
                 "Ping Identity",
@@ -476,39 +747,14 @@
                 "PingIDM"
               ],
               [
-                "Acronis",
-                "1",
-                "Acronis Backup"
+                "Veeam",
+                "2",
+                "Service Provider Console"
               ],
               [
-                "Broadcom",
+                "ADOdb",
                 "1",
-                "VMware vCenter Server"
-              ],
-              [
-                "Cisco",
-                "1",
-                "Secure Email Gateway"
-              ],
-              [
-                "Fortinet",
-                "1",
-                "FortiAnalyzer and FortiManager"
-              ],
-              [
-                "JetBrains",
-                "1",
-                "TeamCity"
-              ],
-              [
-                "Linux",
-                "1",
-                "Kernel"
-              ],
-              [
-                "Meta Platforms",
-                "1",
-                "WhatsApp"
+                "ADOdb"
               ]
             ]
           },
@@ -521,31 +767,31 @@
             "rows": [
               [
                 "Healthcare / medical imaging",
-                "Possible Broadcom VMware vCenter Server, CVE-2026-141170 and F5 BIG-IP APM exposure; targeting unknown"
+                "Possible Broadcom VMware vCenter Server, CVE-2026-107105 and CVE-2026-141170 exposure; targeting unknown"
               ],
               [
                 "Education / research",
-                "Possible Broadcom VMware vCenter Server, CVE-2026-141170 and F5 BIG-IP APM exposure; targeting unknown"
+                "Possible Broadcom VMware vCenter Server, CVE-2026-107105 and CVE-2026-141170 exposure; targeting unknown"
               ],
               [
                 "Technology / software",
-                "Potential Broadcom VMware vCenter Server, CVE-2026-141170, F5 BIG-IP APM and JetBrains TeamCity dependency exposure"
+                "Potential Broadcom VMware vCenter Server, CVE-2026-107105, CVE-2026-141170 and Grafana dependency exposure"
               ],
               [
                 "Government / defense",
-                "Possible Broadcom VMware vCenter Server, CVE-2026-141170 and F5 BIG-IP APM exposure; no new sector-specific targeting confirmed"
+                "Possible Broadcom VMware vCenter Server, CVE-2026-107105 and CVE-2026-141170 exposure; no new sector-specific targeting confirmed"
               ],
               [
                 "Financial services",
-                "Possible Broadcom VMware vCenter Server, CVE-2026-141170 and F5 BIG-IP APM exposure; targeting unknown"
+                "Possible Broadcom VMware vCenter Server, CVE-2026-107105 and CVE-2026-141170 exposure; targeting unknown"
               ],
               [
                 "Manufacturing / energy / utilities",
-                "Possible Broadcom VMware vCenter Server, CVE-2026-141170 and F5 BIG-IP APM exposure; targeting unknown"
+                "Possible Broadcom VMware vCenter Server, CVE-2026-107105 and CVE-2026-141170 exposure; targeting unknown"
               ],
               [
                 "Retail / transportation",
-                "Possible Broadcom VMware vCenter Server, CVE-2026-141170 and F5 BIG-IP APM exposure; targeting unknown"
+                "Possible Broadcom VMware vCenter Server, CVE-2026-107105 and CVE-2026-141170 exposure; targeting unknown"
               ]
             ]
           },
@@ -569,7 +815,7 @@
             ],
             "rows": [
               [
-                "Remaining 20 exploited CVEs",
+                "Remaining 44 exploited CVEs",
                 "Unknown; identity, motivation and geographic targeting not established in tracked sources."
               ]
             ]
@@ -596,17 +842,17 @@
             "rows": [
               [
                 "Emergency",
-                "Unremediated internet-facing Acronis Backup, Broadcom VMware vCenter Server, Cisco Secure Email Gateway, F5 AI Guardrails and Red Team, F5 BIG-IP APM and Fortinet FortiAnalyzer and FortiManager and others",
+                "Unremediated internet-facing ADOdb, Acronis Backup, Adobe Experience Manager, Apache HTTP Server, Apache Tomcat and Apple Multiple Products and others",
                 "Immediate containment and applicable forensic triage"
               ],
               [
                 "Urgent",
-                "Products with exploitation reported outside KEV: CVE-2026-141170 and NuPoint Unified Messaging",
+                "Products with exploitation reported outside KEV: CVE-2026-107105, CVE-2026-141170, JetFormBuilder WordPress plugin, Jetmonsters JetFormBuilder and NuPoint Unified Messaging",
                 "Apply vendor fixes in 24-72 hours"
               ],
               [
                 "Urgent",
-                "Local or client-side KEV entries: Linux Kernel",
+                "Local or client-side KEV entries: Apple Multiple Products and Linux Kernel",
                 "Patch within 7 days"
               ],
               [
@@ -645,19 +891,49 @@
                 "ONLYOFFICE Workspace"
               ],
               [
-                "December 23, 2026",
-                "CVE-2026-144435",
-                "F5 AI Guardrails and Red Team"
+                "December 19, 2026",
+                "CVE-2022-0342",
+                "Zyxel Multiple Firewalls"
               ],
               [
-                "December 23, 2026",
-                "CVE-2026-23871",
-                "Meta Platforms WhatsApp"
+                "December 19, 2026",
+                "CVE-2022-26771",
+                "Apple Multiple Products"
               ],
               [
-                "December 24, 2026",
-                "CVE-2026-0342",
-                "Palo Alto Networks PAN-OS"
+                "December 19, 2026",
+                "CVE-2022-32793",
+                "Apple Multiple Products"
+              ],
+              [
+                "December 19, 2026",
+                "CVE-2023-45648",
+                "Apache Tomcat"
+              ],
+              [
+                "December 19, 2026",
+                "CVE-2024-37152",
+                "Argo Project Argo CD"
+              ],
+              [
+                "December 19, 2026",
+                "CVE-2024-38474",
+                "Apache HTTP Server"
+              ],
+              [
+                "December 19, 2026",
+                "CVE-2025-29927",
+                "Vercel Next.js"
+              ],
+              [
+                "December 19, 2026",
+                "CVE-2025-4388",
+                "Liferay Portal and DXP"
+              ],
+              [
+                "December 19, 2026",
+                "CVE-2025-4576",
+                "Liferay Portal and DXP"
               ]
             ]
           },
@@ -780,6 +1056,126 @@
                 "2026-12-15",
                 "CVE-2026-142119",
                 "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2022-0342",
+                "Zyxel Multiple Firewalls Improper Authentication Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2022-26771",
+                "Apple Multiple Products Out-of-Bounds Write Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2022-32793",
+                "Apple Multiple Products Out-of-Bounds Write Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2023-45648",
+                "Apache Tomcat Improper Input Validation Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2024-25608",
+                "Liferay Portal and DXP Open Redirect Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2024-3157",
+                "Google Chromium Out-of-Bounds Write Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2024-37152",
+                "Argo Project Argo CD Improper Authentication Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2024-38474",
+                "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2025-29927",
+                "Vercel Next.js Improper Authorization Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2025-4123",
+                "Grafana Cross-Site Scripting and Open Redirect Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2025-4388",
+                "Liferay Portal and DXP Cross-Site Scripting Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2025-4576",
+                "Liferay Portal and DXP Cross-Site Scripting Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2025-46337",
+                "ADOdb SQL Injection Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2025-54249",
+                "Adobe Experience Manager Server-Side Request Forgery Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2026-107105",
+                "CVE-2026-107105: exploitation reported by ENISA EUVD"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2026-120017",
+                "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2026-131524",
+                "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2026-142383",
+                "Fortinet FortiWeb Path Traversal Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2026-41225",
+                "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2026-4373",
+                "JetFormBuilder WordPress plugin: exploitation reported by ENISA EUVD"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2026-54196",
+                "Jetmonsters JetFormBuilder: exploitation reported by ENISA EUVD"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2026-58072",
+                "Veeam Service Provider Console Path Traversal Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2026-58073",
+                "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+              ],
+              [
+                "2026-12-16",
+                "CVE-2026-86934",
+                "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability"
               ]
             ]
           }
@@ -792,16 +1188,20 @@
         "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
       },
       {
+        "label": "Vercel Next.js vendor advisory",
+        "url": "https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw"
+      },
+      {
+        "label": "Grafana vendor advisory",
+        "url": "https://grafana.com/blog/2025/05/23/grafana-security-release-medium-and-high-severity-security-fixes-for-cve-2025-4123-and-cve-2025-3580/"
+      },
+      {
         "label": "Microsoft Windows vendor advisory",
         "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
       },
       {
-        "label": "JetBrains TeamCity vendor advisory",
-        "url": "https://www.jetbrains.com/privacy-security/issues-fixed/"
-      },
-      {
-        "label": "Microsoft Exchange Server vendor advisory",
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693"
+        "label": "Zyxel Multiple Firewalls vendor advisory",
+        "url": "https://www.zyxel.com/support/Zyxel-security-advisory-for-authentication-bypass-vulnerability-of-firewalls.shtml"
       },
       {
         "label": "Broadcom VMware vCenter Server vendor advisory",
@@ -821,6 +1221,6 @@
       }
     ],
     "footer": "Enterprise Cyber Threat Intelligence | December 2026",
-    "generatedAt": "2026-12-16T04:55:13Z"
+    "generatedAt": "2026-12-16T20:07:25Z"
   }
 }
