@@ -1,0 +1,807 @@
+{
+  "schemaVersion": 1,
+  "edition": "2026-12-17",
+  "publishedAt": "2026-12-17T16:58:37Z",
+  "window": {
+    "start": "2026-12-16T20:04:22Z",
+    "end": "2026-12-17T16:58:37Z",
+    "note": "KEV additions not present in the previous edition’s catalog snapshot."
+  },
+  "executive": {
+    "summary": "CISA added 1 vulnerability to the Known Exploited Vulnerabilities catalog since the previous edition, affecting Microsoft. 1 meet the emergency criteria (confirmed exploitation plus critical severity or unauthenticated network exposure).",
+    "summarySource": "generated",
+    "counts": {
+      "kevAdded": 1,
+      "kevRansomware": 0,
+      "emergency": 1,
+      "urgent": 0,
+      "criticalHigh": 1,
+      "materialChanges": 6,
+      "kevTotal": 1850
+    },
+    "developments": [
+      "CVE-2026-145705 — Microsoft Windows: Microsoft Windows Out-of-bounds Read Vulnerability (emergency)",
+      "CVE-2026-132165: EPSS rose from 0.17 to 0.77 (score date 2026-12-17).",
+      "CVE-2025-54249: EPSS rose from 0.02 to 0.25 (score date 2026-12-17)."
+    ]
+  },
+  "kevLatest": {
+    "date": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "catalogVersion": "2026.12.16",
+    "released": "2026-12-16T20:17:57.528Z",
+    "items": [
+      {
+        "cve": "CVE-2022-0342",
+        "vendor": "Zyxel",
+        "product": "Multiple Firewalls"
+      },
+      {
+        "cve": "CVE-2022-26771",
+        "vendor": "Apple",
+        "product": "Multiple Products"
+      },
+      {
+        "cve": "CVE-2022-32793",
+        "vendor": "Apple",
+        "product": "Multiple Products"
+      },
+      {
+        "cve": "CVE-2023-45648",
+        "vendor": "Apache",
+        "product": "Tomcat"
+      },
+      {
+        "cve": "CVE-2024-25608",
+        "vendor": "Liferay",
+        "product": "Portal and DXP"
+      },
+      {
+        "cve": "CVE-2024-3157",
+        "vendor": "Google",
+        "product": "Chromium"
+      },
+      {
+        "cve": "CVE-2024-37152",
+        "vendor": "Argo Project",
+        "product": "Argo CD"
+      },
+      {
+        "cve": "CVE-2024-38474",
+        "vendor": "Apache",
+        "product": "HTTP Server"
+      },
+      {
+        "cve": "CVE-2025-29927",
+        "vendor": "Vercel",
+        "product": "Next.js"
+      },
+      {
+        "cve": "CVE-2025-4123",
+        "vendor": "Grafana",
+        "product": "Grafana"
+      },
+      {
+        "cve": "CVE-2025-4388",
+        "vendor": "Liferay",
+        "product": "Portal and DXP"
+      },
+      {
+        "cve": "CVE-2025-4576",
+        "vendor": "Liferay",
+        "product": "Portal and DXP"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "rank": 1,
+      "cve": "CVE-2026-145705",
+      "priority": "emergency",
+      "title": "Patch or mitigate Microsoft Windows (CVE-2026-145705)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 7.5; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal Microsoft Windows instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-19."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+        "https://www.first.org/epss/"
+      ]
+    }
+  ],
+  "cves": [
+    {
+      "cve": "CVE-2026-145705",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+      "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+      "kev": {
+        "dateAdded": "2026-12-16",
+        "dueDate": "2026-12-19",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "3.1",
+        "score": 7.5,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "NONE",
+        "source": "secure@microsoft.com"
+      },
+      "epss": {
+        "score": 0.74583,
+        "percentile": 0.99513,
+        "date": "2026-12-17"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-125"
+      ],
+      "nvdStatus": "Undergoing Analysis",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 7.5; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    }
+  ],
+  "overflow": 0,
+  "campaigns": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "industries": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "actors": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "remediation": {
+    "groups": {
+      "emergency": [
+        "CVE-2026-145705"
+      ],
+      "urgent": [],
+      "routine": [],
+      "monitor": []
+    },
+    "guidance": {
+      "emergency": "Mitigate exposed instances within 24–72 hours (guidance, not policy).",
+      "urgent": "Remediate within the CISA due date or your next emergency change window.",
+      "routine": "Remediate in the normal patch cycle; prerequisites limit exposure.",
+      "monitor": "Track for exploitation or scope changes."
+    }
+  },
+  "changes": [
+    {
+      "cve": "CVE-2026-145705",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-16."
+    },
+    {
+      "cve": "CVE-2026-132165",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.17 to 0.77 (score date 2026-12-17)."
+    },
+    {
+      "cve": "CVE-2025-54249",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.02 to 0.25 (score date 2026-12-17)."
+    },
+    {
+      "cve": "CVE-2025-4388",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.04 to 0.17 (score date 2026-12-17)."
+    },
+    {
+      "cve": "CVE-2024-37152",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.02 to 0.19 (score date 2026-12-17)."
+    },
+    {
+      "cve": "CVE-2023-45648",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.06 to 0.25 (score date 2026-12-17)."
+    },
+    {
+      "cve": "CVE-2026-94127",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.35 to 0.67 (score date 2026-12-17)."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CISA Known Exploited Vulnerabilities",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "version": "2026.12.16",
+      "released": "2026-12-16T20:17:57.528Z",
+      "fetchedAt": "2026-12-17T16:58:37Z",
+      "status": "ok"
+    },
+    {
+      "name": "FIRST EPSS",
+      "url": "https://www.first.org/epss/",
+      "fetchedAt": "2026-12-17T16:58:37Z",
+      "status": "ok",
+      "note": "Probability estimate; not evidence of exploitation."
+    },
+    {
+      "name": "NVD CVE API 2.0",
+      "url": "https://nvd.nist.gov/",
+      "fetchedAt": "2026-12-17T16:58:37Z",
+      "status": "ok",
+      "note": "Enrichment can lag publication by days."
+    }
+  ],
+  "coverage": {
+    "covered": [
+      "CISA KEV additions",
+      "FIRST EPSS",
+      "NVD CVSS and references"
+    ],
+    "notCovered": [
+      "Campaign, threat actor and industry analysis (requires reviewed editorial input)",
+      "Zero-days not yet in CISA KEV",
+      "Vendor-specific fixed-version validation"
+    ],
+    "unknownFields": [
+      "Affected versions",
+      "Exploit maturity",
+      "Fixed versions"
+    ],
+    "editorial": {
+      "present": false,
+      "reviewedBy": null,
+      "reviewedAt": null
+    }
+  },
+  "report": {
+    "version": 1,
+    "title": [
+      "DAILY ENTERPRISE CYBERSECURITY",
+      "THREAT INTELLIGENCE BRIEF"
+    ],
+    "dateLabel": "Thursday, December 17, 2026",
+    "window": "Reporting window: December 16-17, 2026",
+    "prepared": "Automated edition, issued 7:00 AM ET",
+    "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
+    "sections": [
+      {
+        "id": "summary",
+        "num": 1,
+        "title": "Executive Intelligence Summary",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The leading newly prioritized issue is **CVE-2026-145705 (Microsoft Windows)**, a high out-of-bounds read flaw; it is listed in CISA KEV on 2026-12-16 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-16. A fixed release is identified (windows 10 1607 10.0.14393.9782). **CVE-2026-107101 (HX)** is another important newly highlighted issue; it is reported exploited by ENISA EUVD since 2026-12-16."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Metric",
+              "Assessment"
+            ],
+            "rows": [
+              [
+                "Newly prioritized CVEs",
+                "7: Microsoft Windows, HX, CVE-2026-13403, CVE-2026-149344, In Eclipse Grizzly Memcached, CVE-2026-135648 and 1 more"
+              ],
+              [
+                "Latest KEV baseline",
+                "1,850 (catalog version 2026.12.16, released 2026-12-16)"
+              ],
+              [
+                "New KEV additions",
+                "CVE-2026-145705 (Microsoft Windows)"
+              ],
+              [
+                "New zero-day / in-the-wild reports",
+                "CVE-2026-145705 (Microsoft Windows), CVE-2026-107101 (HX), CVE-2026-13403 (CVE-2026-13403) and CVE-2026-149344 (CVE-2026-149344)"
+              ],
+              [
+                "Emergency candidates",
+                "4 newly highlighted: exposed Microsoft Windows, exposed HX, exposed CVE-2026-13403 and exposed CVE-2026-149344"
+              ],
+              [
+                "Complete worldwide High/Critical count",
+                "Not established; 710 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**Top five actions:** (1) Isolate or patch exposed Microsoft Windows (CVE-2026-145705); (2) isolate or patch exposed HX (CVE-2026-107101); (3) isolate or patch exposed CVE-2026-13403 (CVE-2026-13403); (4) close previously reported Project MONAI MONAI Label, Vates Xen Orchestra, N-able MailAssure and Idunno AntiCsrf KEV exposure; (5) examine Microsoft Windows hosts for crashes tied to crafted input."
+          }
+        ]
+      },
+      {
+        "id": "critical",
+        "num": 2,
+        "title": "Critical Vulnerability Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**CVE-2026-145705 - Microsoft Windows out-of-bounds read (CVSS 7.5).** Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network. Affected releases (NVD): desigo cc = 8.0; desigo cc = 9.0; desigo cc = 10.0; +6 more. Fixed version (first unaffected release per NVD ranges): windows 10 1607 10.0.14393.9782, windows 10 1809 10.0.17763.9623, windows 10 21h2 10.0.19044.7940, windows 10 22h2 10.0.19045.7940. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "74.6% probability / 99th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Listed 2026-12-16; federal due date 2026-12-19"
+              ],
+              [
+                "Exploitation",
+                "Listed in CISA KEV on 2026-12-16 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-16; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "Public exploit code referenced: 16 unvetted GitHub repositories; weaponized exploit not verified"
+              ],
+              [
+                "Mitigation",
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-107101 - HX authentication bypass (CVSS 9.2).** An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "0.7% probability / 54th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Not listed in latest verified baseline"
+              ],
+              [
+                "Exploitation",
+                "Reported exploited by ENISA EUVD since 2026-12-16; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; investigate for signs of prior compromise"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-13403 - CVE-2026-13403 server-side request forgery (CVSS 10).** An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "0.7% probability / 54th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Not listed in latest verified baseline"
+              ],
+              [
+                "Exploitation",
+                "Reported exploited by ENISA EUVD since 2026-12-16; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; investigate for signs of prior compromise"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-149344 - CVE-2026-149344 path traversal (CVSS 9.2).** Joomla Extension - regularlabs.com - Unauthenticated local file inclusion leading to remote code execution via AJAX field loader in Regular Labs Library extension 1.0.0-23.9.3039 - The AJAX handler of the system plugin included a field file whose name was taken from the request without filtering, allowing path traversal to arbitrary local PHP files. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "Not verified"
+              ],
+              [
+                "CISA KEV",
+                "Not listed in latest verified baseline"
+              ],
+              [
+                "Exploitation",
+                "Described in its CVE record as exploited in the wild (not yet corroborated by CISA KEV, Project Zero, EUVD or VulnCheck); independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; investigate for signs of prior compromise"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-88821 - In Eclipse Grizzly Memcached unsafe deserialization (CVSS 9.2).** In Eclipse Grizzly Memcached versions before 1.4.1, the client deserializes cache values whose flags mark them as Java objects using ObjectInputStream without any ObjectInputFilter. A party that can write to the memcached server, control a memcached node, or tamper with the plaintext memcached traffic can return a crafted value in response to a get request and trigger arbitrary Java deserialization in the… Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 1.7% probability / 78th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-135648 - CVE-2026-135648 privilege escalation (CVSS 9.8).** The User Frontend – Membership, User Registration, User Profile, User Directory & Content Restriction with Frontend Post Submission plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 4.3.15 This is due to an asymmetry between the protected-shortcode guard in the `submit_post` function — which uses `wpuf_normalize_for_shortcode_check()` to perform a… Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 1.3% probability / 71st percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "Also prioritized: CVE-2026-154161 (CC_Ent_Create, urgent). Details are in the Vulnerability Validation catalog."
+          }
+        ]
+      },
+      {
+        "id": "exploitation",
+        "num": 3,
+        "title": "Active Exploitation and Threat Campaigns",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "CVE-2026-145705 (Microsoft Windows): listed in CISA KEV on 2026-12-16 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-16. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-107101 (HX): reported exploited by ENISA EUVD since 2026-12-16. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-13403 (CVE-2026-13403): reported exploited by ENISA EUVD since 2026-12-16. No named actor, verified victim count or campaign is established in tracked sources. No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds."
+          },
+          {
+            "type": "p",
+            "text": "CISA added 1 vulnerability to the KEV catalog in the reporting window: Microsoft Windows. The federal remediation deadline is **December 19, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+          },
+          {
+            "type": "p",
+            "text": "**Defensive hunting:** for Microsoft Windows (CVE-2026-145705), investigate crashes, restarts or core dumps of the affected component associated with crafted input, while avoiding attribution based solely on a crash; for HX (CVE-2026-107101), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for CVE-2026-13403 (CVE-2026-13403), review outbound requests from the service to internal addresses or cloud metadata endpoints; for CVE-2026-149344 (CVE-2026-149344), inspect unexpected file writes outside the application's data directories, new web-accessible files, modified application code, altered SSH authorized_keys files and suspicious scheduled jobs."
+          }
+        ]
+      },
+      {
+        "id": "industry",
+        "num": 4,
+        "title": "Industry and Market Threat Landscape",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Industry / market",
+              "Observed activity vs. possible exposure"
+            ],
+            "rows": [
+              [
+                "Healthcare / medical imaging",
+                "Possible CVE-2026-13403, CVE-2026-135648 and CVE-2026-149344 exposure; targeting unknown"
+              ],
+              [
+                "Education / research",
+                "Possible CVE-2026-13403, CVE-2026-135648 and CVE-2026-149344 exposure; targeting unknown"
+              ],
+              [
+                "Technology / software",
+                "Potential CVE-2026-13403, CVE-2026-135648, CVE-2026-149344 and HX dependency exposure"
+              ],
+              [
+                "Government / defense",
+                "Possible CVE-2026-13403, CVE-2026-135648 and CVE-2026-149344 exposure; no new sector-specific targeting confirmed"
+              ],
+              [
+                "Financial services",
+                "Possible CVE-2026-13403, CVE-2026-135648 and CVE-2026-149344 exposure; targeting unknown"
+              ],
+              [
+                "Manufacturing / energy / utilities",
+                "Possible CVE-2026-13403, CVE-2026-135648 and CVE-2026-149344 exposure; targeting unknown"
+              ],
+              [
+                "Retail / transportation",
+                "Possible CVE-2026-13403, CVE-2026-135648 and CVE-2026-149344 exposure; targeting unknown"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Geography and organization-size targeting were not reliably established. Product use indicates possible exposure, not observed attacker selection."
+          }
+        ]
+      },
+      {
+        "id": "actors",
+        "num": 5,
+        "title": "Threat Actor Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Actor / cluster",
+              "Attribution and activity"
+            ],
+            "rows": [
+              [
+                "Microsoft Windows operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "HX operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "CVE-2026-13403 operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "CVE-2026-149344 operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "In Eclipse Grizzly Memcached operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "CVE-2026-135648 operators",
+                "No confirmed malicious exploitation or attribution."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Microsoft Windows, HX, CVE-2026-13403 and CVE-2026-149344 services. These mappings support defensive detection and do not establish actor attribution."
+          }
+        ]
+      },
+      {
+        "id": "remediation",
+        "num": 6,
+        "title": "Enterprise Risk and Remediation Decisions",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Priority",
+              "Scenario",
+              "Suggested window"
+            ],
+            "rows": [
+              [
+                "Emergency",
+                "Microsoft Windows (CVE-2026-145705) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "HX (CVE-2026-107101) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "CVE-2026-13403 reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "CVE-2026-149344 reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "Unremediated confirmed-exploited ADOdb, Acronis Backup, Adobe Experience Manager, Apache HTTP Server or Apache Tomcat exposure",
+                "Immediate containment and applicable forensic triage"
+              ],
+              [
+                "Urgent",
+                "Vulnerable In Eclipse Grizzly Memcached (CVE-2026-88821)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable CVE-2026-135648 (CVE-2026-135648)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Routine",
+                "Affected but effectively restricted software",
+                "Controlled maintenance window"
+              ],
+              [
+                "Monitor",
+                "Verified fixed or nonaffected software",
+                "Watch for material new evidence"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Response windows are recommendations, not mandatory policy. No organization-specific exposure, compromise, asset criticality or patch status was established."
+          }
+        ]
+      },
+      {
+        "id": "changes",
+        "num": 7,
+        "title": "Significant Changes to Previously Reported Issues",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Issue",
+              "Material development"
+            ],
+            "rows": [
+              [
+                "Vercel Next.js CVE-2025-29927",
+                "No significant new development established since December 16"
+              ],
+              [
+                "Grafana CVE-2025-4123",
+                "No significant new development established since December 16"
+              ],
+              [
+                "Fortinet FortiWeb CVE-2026-142383",
+                "Fixed-version or patch reference added"
+              ],
+              [
+                "Apache HTTP Server CVE-2024-38474",
+                "No significant new development established since December 16"
+              ],
+              [
+                "Google Chromium CVE-2024-3157",
+                "No significant new development established since December 16"
+              ],
+              [
+                "Veeam Service Provider Console CVE-2026-58073",
+                "Fixed-version or patch reference added"
+              ],
+              [
+                "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software CVE-2026-131524",
+                "No significant new development established since December 16"
+              ],
+              [
+                "Zyxel Multiple Firewalls CVE-2022-0342",
+                "No significant new development established since December 16"
+              ],
+              [
+                "Apache Tomcat CVE-2023-45648",
+                "EPSS rose from 0.06 to 0.25"
+              ],
+              [
+                "Liferay Portal and DXP CVE-2025-4388",
+                "EPSS rose from 0.04 to 0.17"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Microsoft Windows vendor advisory",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+      },
+      {
+        "label": "CVE-2026-145705 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
+      },
+      {
+        "label": "CVE-2026-107101 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
+      },
+      {
+        "label": "CVE-2026-13403 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
+      },
+      {
+        "label": "CVE-2026-149344 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149344"
+      },
+      {
+        "label": "CVE-2026-88821 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88821"
+      },
+      {
+        "label": "CVE-2026-135648 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135648"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "FIRST EPSS",
+        "url": "https://www.first.org/epss/"
+      }
+    ],
+    "footer": "Enterprise Cyber Threat Intelligence | 17 Dec 2026",
+    "reviewedBy": null,
+    "generatedAt": "2026-12-17T17:01:38Z",
+    "prioritized": [
+      "CVE-2026-145705",
+      "CVE-2026-107101",
+      "CVE-2026-13403",
+      "CVE-2026-149344",
+      "CVE-2026-88821",
+      "CVE-2026-135648",
+      "CVE-2026-154161"
+    ]
+  }
+}

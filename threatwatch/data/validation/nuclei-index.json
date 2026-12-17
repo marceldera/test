@@ -1,8 +1,8 @@
 {
   "repo": "projectdiscovery/nuclei-templates",
-  "commit": "4761537",
-  "indexedAt": "2026-12-16T20:05:32Z",
-  "count": 5067,
+  "commit": "7148d06",
+  "indexedAt": "2026-12-17T16:58:50Z",
+  "count": 5075,
   "templates": {
     "CVE-2014-0160": [
       {
@@ -33945,6 +33945,24 @@
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2021/CVE-2021-45467.yaml",
         "templateSeverity": "critical",
         "upstreamVerified": false,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2021-45788": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2021-45788",
+        "name": "MeterSphere 1.15.4 - Authenticated Time-Based SQL Injection",
+        "path": "http/cves/2021/CVE-2021-45788.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2021/CVE-2021-45788.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
@@ -75532,6 +75550,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-111975": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-111975",
+        "name": "GiveWP < 4.19.2.1 - Anonymous Donor Disclosure",
+        "path": "http/cves/2026/CVE-2026-111975.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-111975.yaml",
+        "templateSeverity": "medium",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-112244": [
       {
         "method": "nuclei",
@@ -77818,6 +77854,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-137189": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-137189",
+        "name": "Jupyter MCP Server 1.0.3 - 2.1.2 - Management Route Bypass via Host Header Spoofing",
+        "path": "http/cves/2026/CVE-2026-137189.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-137189.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "intrusive",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-13731": [
       {
         "method": "nuclei",
@@ -77926,6 +77980,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-142383": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-142383",
+        "name": "Fortinet FortiWeb - Unauthenticated Administrator API Access",
+        "path": "http/cves/2026/CVE-2026-142383.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-142383.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-142640": [
       {
         "method": "nuclei",
@@ -77989,6 +78061,24 @@
         "protocol": "http",
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-14491.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-145179": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-145179",
+        "name": "StoreEngine < 2.7.1 - Webhook Secret Disclosure",
+        "path": "http/cves/2026/CVE-2026-145179.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-145179.yaml",
         "templateSeverity": "high",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
@@ -88276,6 +88366,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-86934": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-86934",
+        "name": "Claris FileMaker Server XML Web Publishing - Authorization Bypass",
+        "path": "http/cves/2026/CVE-2026-86934.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-86934.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-8713": [
       {
         "method": "nuclei",
@@ -88936,6 +89044,24 @@
         "templateSeverity": "critical",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-94503": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-94503",
+        "name": "PX-lab Zombify - Unrestricted File Upload",
+        "path": "http/cves/2026/CVE-2026-94503.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-94503.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "intrusive",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
         "lastReviewed": null,
@@ -89725,6 +89851,24 @@
         "protocol": "javascript",
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/javascript/cves/2026/CVE-2026-127027.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "intrusive",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-127507": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-127507",
+        "name": "Oracle Database XML DB - Pre-Auth Memory Corruption",
+        "path": "javascript/cves/2026/CVE-2026-127507.yaml",
+        "protocol": "javascript",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/javascript/cves/2026/CVE-2026-127507.yaml",
         "templateSeverity": "critical",
         "upstreamVerified": true,
         "invasiveness": "intrusive",
