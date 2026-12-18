@@ -1,8 +1,8 @@
 {
   "repo": "projectdiscovery/nuclei-templates",
-  "commit": "7148d06",
-  "indexedAt": "2026-12-17T16:58:50Z",
-  "count": 5075,
+  "commit": "e971897",
+  "indexedAt": "2026-12-18T16:31:22Z",
+  "count": 5086,
   "templates": {
     "CVE-2014-0160": [
       {
@@ -9364,6 +9364,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2017-16651": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2017-16651",
+        "name": "Roundcube Webmail 1.1.x < 1.1.10, 1.2.x < 1.2.7, 1.3.x < 1.3.3 - Authenticated File Disclosure",
+        "path": "http/cves/2017/CVE-2017-16651.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2017/CVE-2017-16651.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2017-16806": [
       {
         "method": "nuclei",
@@ -14737,6 +14755,24 @@
         "protocol": "http",
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2019/CVE-2019-1003000.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": true,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2019-1003005": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2019-1003005",
+        "name": "Jenkins Script Security Plugin <= 1.50 - Sandbox Bypass via AST Transforms",
+        "path": "http/cves/2019/CVE-2019-1003005.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2019/CVE-2019-1003005.yaml",
         "templateSeverity": "high",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
@@ -27274,6 +27310,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2021-24908": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2021-24908",
+        "name": "Check & Log Email WordPress - Reflected XSS",
+        "path": "http/cves/2021/CVE-2021-24908.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2021/CVE-2021-24908.yaml",
+        "templateSeverity": "medium",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2021-24910": [
       {
         "method": "nuclei",
@@ -36518,6 +36572,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2022/CVE-2022-1453.yaml",
         "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2022-1547": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2022-1547",
+        "name": "WordPress Check & Log email < 1.0.6 - Cross-Site Scripting",
+        "path": "http/cves/2022/CVE-2022-1547.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2022/CVE-2022-1547.yaml",
+        "templateSeverity": "medium",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
@@ -53788,6 +53860,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2023-54357": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2023-54357",
+        "name": "Joomla com_booking - Unauthenticated User Account Enumeration",
+        "path": "http/cves/2023/CVE-2023-54357.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2023/CVE-2023-54357.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2023-54391": [
       {
         "method": "nuclei",
@@ -67360,6 +67450,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2025-13780": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2025-13780",
+        "name": "pgAdmin 4 <= 9.10 - Restore Tool psql Meta-Command Injection",
+        "path": "http/cves/2025/CVE-2025-13780.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-13780.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "intrusive",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2025-13801": [
       {
         "method": "nuclei",
@@ -75586,6 +75694,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-112363": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-112363",
+        "name": "Crawl4AI - Server Side Request Forgery",
+        "path": "http/cves/2026/CVE-2026-112363.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-112363.yaml",
+        "templateSeverity": "medium",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": true,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-112866": [
       {
         "method": "nuclei",
@@ -75832,6 +75958,24 @@
         "templateSeverity": "medium",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-116165": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-116165",
+        "name": "Parse Server - Unauthenticated Class Schema Deletion on MongoDB",
+        "path": "http/cves/2026/CVE-2026-116165.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-116165.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "intrusive",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
         "lastReviewed": null,
@@ -76226,6 +76370,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-118267.yaml",
         "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-118421": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-118421",
+        "name": "WP Directory Kit WordPress Plugin - SQL Injection",
+        "path": "http/cves/2026/CVE-2026-118421.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-118421.yaml",
+        "templateSeverity": "medium",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
@@ -86224,6 +86386,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-61689": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-61689",
+        "name": "XWiki Platform - SQL Injection",
+        "path": "http/cves/2026/CVE-2026-61689.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-61689.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-61736": [
       {
         "method": "nuclei",
@@ -87548,6 +87728,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-77770.yaml",
         "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-77790": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-77790",
+        "name": "RegistrationMagic WordPress - SQL Injection",
+        "path": "http/cves/2026/CVE-2026-77790.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-77790.yaml",
+        "templateSeverity": "medium",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,

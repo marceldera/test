@@ -1,128 +1,253 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-17",
-  "publishedAt": "2026-12-17T16:58:37Z",
+  "edition": "2026-12-18",
+  "publishedAt": "2026-12-18T16:31:18Z",
   "window": {
-    "start": "2026-12-16T20:04:22Z",
-    "end": "2026-12-17T16:58:37Z",
+    "start": "2026-12-17T16:58:37Z",
+    "end": "2026-12-18T16:31:18Z",
     "note": "KEV additions not present in the previous edition’s catalog snapshot."
   },
   "executive": {
-    "summary": "CISA added 1 vulnerability to the Known Exploited Vulnerabilities catalog since the previous edition, affecting Microsoft. 1 meet the emergency criteria (confirmed exploitation plus critical severity or unauthenticated network exposure).",
+    "summary": "CISA added 3 vulnerabilities to the Known Exploited Vulnerabilities catalog since the previous edition, affecting Barracuda Networks, Ping Identity, Drupal. 3 meet the emergency criteria (confirmed exploitation plus critical severity or unauthenticated network exposure).",
     "summarySource": "generated",
     "counts": {
-      "kevAdded": 1,
+      "kevAdded": 3,
       "kevRansomware": 0,
-      "emergency": 1,
+      "emergency": 3,
       "urgent": 0,
-      "criticalHigh": 1,
-      "materialChanges": 6,
-      "kevTotal": 1850
+      "criticalHigh": 2,
+      "materialChanges": 1,
+      "kevTotal": 1853
     },
     "developments": [
-      "CVE-2026-145705 — Microsoft Windows: Microsoft Windows Out-of-bounds Read Vulnerability (emergency)",
-      "CVE-2026-132165: EPSS rose from 0.17 to 0.77 (score date 2026-12-17).",
-      "CVE-2025-54249: EPSS rose from 0.02 to 0.25 (score date 2026-12-17)."
+      "CVE-2026-151754 — Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection Vulnerability (emergency)",
+      "CVE-2026-133146 — Ping Identity PingAM: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability (emergency)",
+      "CVE-2026-154269 — Drupal Core: Drupal Core Missing Authorization Vulnerability (emergency)",
+      "CVE-2026-142383: EPSS rose from 0.05 to 0.58 (score date 2026-12-18)."
     ]
   },
   "kevLatest": {
-    "date": "2026-12-16",
-    "dueDate": "2026-12-19",
-    "catalogVersion": "2026.12.16",
-    "released": "2026-12-16T20:17:57.528Z",
+    "date": "2026-12-17",
+    "dueDate": "2026-12-20",
+    "catalogVersion": "2026.12.17",
+    "released": "2026-12-17T20:04:47.4534Z",
     "items": [
       {
-        "cve": "CVE-2022-0342",
-        "vendor": "Zyxel",
-        "product": "Multiple Firewalls"
+        "cve": "CVE-2026-133146",
+        "vendor": "Ping Identity",
+        "product": "PingAM"
       },
       {
-        "cve": "CVE-2022-26771",
-        "vendor": "Apple",
-        "product": "Multiple Products"
+        "cve": "CVE-2026-151754",
+        "vendor": "Barracuda Networks",
+        "product": "Email Security Gateway (ESG)"
       },
       {
-        "cve": "CVE-2022-32793",
-        "vendor": "Apple",
-        "product": "Multiple Products"
-      },
-      {
-        "cve": "CVE-2023-45648",
-        "vendor": "Apache",
-        "product": "Tomcat"
-      },
-      {
-        "cve": "CVE-2024-25608",
-        "vendor": "Liferay",
-        "product": "Portal and DXP"
-      },
-      {
-        "cve": "CVE-2024-3157",
-        "vendor": "Google",
-        "product": "Chromium"
-      },
-      {
-        "cve": "CVE-2024-37152",
-        "vendor": "Argo Project",
-        "product": "Argo CD"
-      },
-      {
-        "cve": "CVE-2024-38474",
-        "vendor": "Apache",
-        "product": "HTTP Server"
-      },
-      {
-        "cve": "CVE-2025-29927",
-        "vendor": "Vercel",
-        "product": "Next.js"
-      },
-      {
-        "cve": "CVE-2025-4123",
-        "vendor": "Grafana",
-        "product": "Grafana"
-      },
-      {
-        "cve": "CVE-2025-4388",
-        "vendor": "Liferay",
-        "product": "Portal and DXP"
-      },
-      {
-        "cve": "CVE-2025-4576",
-        "vendor": "Liferay",
-        "product": "Portal and DXP"
+        "cve": "CVE-2026-154269",
+        "vendor": "Drupal",
+        "product": "Core"
       }
     ]
   },
   "actions": [
     {
       "rank": 1,
-      "cve": "CVE-2026-145705",
+      "cve": "CVE-2026-151754",
       "priority": "emergency",
-      "title": "Patch or mitigate Microsoft Windows (CVE-2026-145705)",
-      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 7.5; network-reachable without authentication.",
+      "title": "Patch or mitigate Barracuda Networks Email Security Gateway (ESG) (CVE-2026-151754)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.2; network-reachable without authentication.",
       "steps": [
         "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Identify internet-facing and internal Microsoft Windows instances.",
+        "Identify internet-facing and internal Barracuda Networks Email Security Gateway (ESG) instances.",
         "Confirm fixed versions in the vendor advisory before closing the action.",
-        "CISA due date for federal agencies: 2026-12-19."
+        "CISA due date for federal agencies: 2026-12-20."
       ],
       "evidence": [
         "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+        "https://www.first.org/epss/"
+      ]
+    },
+    {
+      "rank": 2,
+      "cve": "CVE-2026-133146",
+      "priority": "emergency",
+      "title": "Patch or mitigate Ping Identity PingAM (CVE-2026-133146)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.5; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal Ping Identity PingAM instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-20."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+        "https://www.first.org/epss/"
+      ]
+    },
+    {
+      "rank": 3,
+      "cve": "CVE-2026-154269",
+      "priority": "emergency",
+      "title": "Patch or mitigate Drupal Core (CVE-2026-154269)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 5.3; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal Drupal Core instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-20."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
         "https://www.first.org/epss/"
       ]
     }
   ],
   "cves": [
     {
-      "cve": "CVE-2026-145705",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
-      "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+      "cve": "CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
       "kev": {
-        "dateAdded": "2026-12-16",
-        "dueDate": "2026-12-19",
+        "dateAdded": "2026-12-17",
+        "dueDate": "2026-12-20",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "4.0",
+        "score": 9.2,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "NONE",
+        "source": "mandiant-cve@google.com"
+      },
+      "epss": {
+        "score": 0.02296,
+        "percentile": 0.84181,
+        "date": "2026-12-18"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-78",
+        "CWE-306"
+      ],
+      "nvdStatus": "Analyzed",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.2; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://trust.barracuda.com/security/cve-2026-151754"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    },
+    {
+      "cve": "CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+      "kev": {
+        "dateAdded": "2026-12-17",
+        "dueDate": "2026-12-20",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "4.0",
+        "score": 9.5,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "NONE",
+        "source": "responsible-disclosure@pingidentity.com"
+      },
+      "epss": {
+        "score": 0.0085,
+        "percentile": 0.60004,
+        "date": "2026-12-18"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-184"
+      ],
+      "nvdStatus": "Analyzed",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.5; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "KEV reference",
+          "url": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments"
+        },
+        {
+          "label": "KEV reference",
+          "url": "https://product-downloads.pingidentity.com/browse/am/all/productId:am"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    },
+    {
+      "cve": "CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "name": "Drupal Core Missing Authorization Vulnerability",
+      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "kev": {
+        "dateAdded": "2026-12-17",
+        "dueDate": "2026-12-20",
         "ransomware": "unknown",
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
       },
@@ -133,27 +258,27 @@
       "exploitMaturity": null,
       "cvss": {
         "version": "3.1",
-        "score": 7.5,
-        "severity": "HIGH",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+        "score": 5.3,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
         "attackVector": "NETWORK",
         "privileges": "NONE",
         "userInteraction": "NONE",
-        "source": "secure@microsoft.com"
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
       },
       "epss": {
-        "score": 0.74583,
-        "percentile": 0.99513,
-        "date": "2026-12-17"
+        "score": 0.00604,
+        "percentile": 0.50522,
+        "date": "2026-12-18"
       },
       "affectedVersions": null,
       "fixedVersions": null,
       "cwes": [
-        "CWE-125"
+        "CWE-862"
       ],
-      "nvdStatus": "Undergoing Analysis",
+      "nvdStatus": "Analyzed",
       "priority": "emergency",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 7.5; network-reachable without authentication.",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 5.3; network-reachable without authentication.",
       "sources": [
         {
           "label": "CISA KEV",
@@ -161,7 +286,7 @@
         },
         {
           "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
         },
         {
           "label": "FIRST EPSS",
@@ -169,7 +294,7 @@
         },
         {
           "label": "Vendor advisory",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+          "url": "https://www.drupal.org/sa-core-2026-020"
         }
       ],
       "unknown": [
@@ -198,7 +323,9 @@
   "remediation": {
     "groups": {
       "emergency": [
-        "CVE-2026-145705"
+        "CVE-2026-151754",
+        "CVE-2026-133146",
+        "CVE-2026-154269"
       ],
       "urgent": [],
       "routine": [],
@@ -213,61 +340,46 @@
   },
   "changes": [
     {
-      "cve": "CVE-2026-145705",
+      "cve": "CVE-2026-151754",
       "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-16."
+      "detail": "Added to CISA KEV on 2026-12-17."
     },
     {
-      "cve": "CVE-2026-132165",
-      "type": "epss_change",
-      "detail": "EPSS rose from 0.17 to 0.77 (score date 2026-12-17)."
+      "cve": "CVE-2026-133146",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-17."
     },
     {
-      "cve": "CVE-2025-54249",
-      "type": "epss_change",
-      "detail": "EPSS rose from 0.02 to 0.25 (score date 2026-12-17)."
+      "cve": "CVE-2026-154269",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-17."
     },
     {
-      "cve": "CVE-2025-4388",
+      "cve": "CVE-2026-142383",
       "type": "epss_change",
-      "detail": "EPSS rose from 0.04 to 0.17 (score date 2026-12-17)."
-    },
-    {
-      "cve": "CVE-2024-37152",
-      "type": "epss_change",
-      "detail": "EPSS rose from 0.02 to 0.19 (score date 2026-12-17)."
-    },
-    {
-      "cve": "CVE-2023-45648",
-      "type": "epss_change",
-      "detail": "EPSS rose from 0.06 to 0.25 (score date 2026-12-17)."
-    },
-    {
-      "cve": "CVE-2026-94127",
-      "type": "epss_change",
-      "detail": "EPSS rose from 0.35 to 0.67 (score date 2026-12-17)."
+      "detail": "EPSS rose from 0.05 to 0.58 (score date 2026-12-18)."
     }
   ],
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "version": "2026.12.16",
-      "released": "2026-12-16T20:17:57.528Z",
-      "fetchedAt": "2026-12-17T16:58:37Z",
+      "version": "2026.12.17",
+      "released": "2026-12-17T20:04:47.4534Z",
+      "fetchedAt": "2026-12-18T16:31:18Z",
       "status": "ok"
     },
     {
       "name": "FIRST EPSS",
       "url": "https://www.first.org/epss/",
-      "fetchedAt": "2026-12-17T16:58:37Z",
+      "fetchedAt": "2026-12-18T16:31:18Z",
       "status": "ok",
       "note": "Probability estimate; not evidence of exploitation."
     },
     {
       "name": "NVD CVE API 2.0",
       "url": "https://nvd.nist.gov/",
-      "fetchedAt": "2026-12-17T16:58:37Z",
+      "fetchedAt": "2026-12-18T16:31:18Z",
       "status": "ok",
       "note": "Enrichment can lag publication by days."
     }
@@ -300,8 +412,8 @@
       "DAILY ENTERPRISE CYBERSECURITY",
       "THREAT INTELLIGENCE BRIEF"
     ],
-    "dateLabel": "Thursday, December 17, 2026",
-    "window": "Reporting window: December 16-17, 2026",
+    "dateLabel": "Friday, December 18, 2026",
+    "window": "Reporting window: December 17-18, 2026",
     "prepared": "Automated edition, issued 7:00 AM ET",
     "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
     "sections": [
@@ -313,7 +425,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "The leading newly prioritized issue is **CVE-2026-145705 (Microsoft Windows)**, a high out-of-bounds read flaw; it is listed in CISA KEV on 2026-12-16 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-16. A fixed release is identified (windows 10 1607 10.0.14393.9782). **CVE-2026-107101 (HX)** is another important newly highlighted issue; it is reported exploited by ENISA EUVD since 2026-12-16."
+            "text": "The leading newly prioritized issue is **CVE-2026-154269 (Drupal Core)**, an incorrect authorization flaw; it is listed in CISA KEV on 2026-12-17 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-17. A fixed release is identified (drupal 10.6.24). **CVE-2026-151754 (Barracuda Networks Email Security Gateway (ESG))** is another important newly highlighted issue; it is listed in CISA KEV on 2026-12-17 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-17."
           },
           {
             "type": "table",
@@ -324,33 +436,33 @@
             "rows": [
               [
                 "Newly prioritized CVEs",
-                "7: Microsoft Windows, HX, CVE-2026-13403, CVE-2026-149344, In Eclipse Grizzly Memcached, CVE-2026-135648 and 1 more"
+                "14: Drupal Core, Barracuda Networks Email Security Gateway (ESG), Ping Identity PingAM, MiCollab Client Service, Audio, Audio and 8 more"
               ],
               [
                 "Latest KEV baseline",
-                "1,850 (catalog version 2026.12.16, released 2026-12-16)"
+                "1,853 (catalog version 2026.12.17, released 2026-12-17)"
               ],
               [
                 "New KEV additions",
-                "CVE-2026-145705 (Microsoft Windows)"
+                "CVE-2026-154269 (Drupal Core), CVE-2026-151754 (Barracuda Networks Email Security Gateway (ESG)) and CVE-2026-133146 (Ping Identity PingAM)"
               ],
               [
                 "New zero-day / in-the-wild reports",
-                "CVE-2026-145705 (Microsoft Windows), CVE-2026-107101 (HX), CVE-2026-13403 (CVE-2026-13403) and CVE-2026-149344 (CVE-2026-149344)"
+                "CVE-2026-154269 (Drupal Core), CVE-2026-151754 (Barracuda Networks Email Security Gateway (ESG)), CVE-2026-133146 (Ping Identity PingAM) and CVE-2026-146868 (MiCollab Client Service)"
               ],
               [
                 "Emergency candidates",
-                "4 newly highlighted: exposed Microsoft Windows, exposed HX, exposed CVE-2026-13403 and exposed CVE-2026-149344"
+                "10 newly highlighted: exposed Drupal Core, exposed Barracuda Networks Email Security Gateway (ESG), exposed Ping Identity PingAM and exposed MiCollab Client Service"
               ],
               [
                 "Complete worldwide High/Critical count",
-                "Not established; 710 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+                "Not established; 632 High/Critical CVEs published to NVD in the window (NVD-scored only)"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**Top five actions:** (1) Isolate or patch exposed Microsoft Windows (CVE-2026-145705); (2) isolate or patch exposed HX (CVE-2026-107101); (3) isolate or patch exposed CVE-2026-13403 (CVE-2026-13403); (4) close previously reported Project MONAI MONAI Label, Vates Xen Orchestra, N-able MailAssure and Idunno AntiCsrf KEV exposure; (5) examine Microsoft Windows hosts for crashes tied to crafted input."
+            "text": "**Top five actions:** (1) Isolate or patch exposed Drupal Core (CVE-2026-154269); (2) isolate or patch exposed Barracuda Networks Email Security Gateway (ESG) (CVE-2026-151754); (3) isolate or patch exposed Ping Identity PingAM (CVE-2026-133146); (4) close previously reported Acronis Backup, Project MONAI MONAI Label, Vates Xen Orchestra and N-able MailAssure KEV exposure; (5) examine Drupal Core hosts for unauthorized administrative access and configuration changes."
           }
         ]
       },
@@ -362,7 +474,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "**CVE-2026-145705 - Microsoft Windows out-of-bounds read (CVSS 7.5).** Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network. Affected releases (NVD): desigo cc = 8.0; desigo cc = 9.0; desigo cc = 10.0; +6 more. Fixed version (first unaffected release per NVD ranges): windows 10 1607 10.0.14393.9782, windows 10 1809 10.0.17763.9623, windows 10 21h2 10.0.19044.7940, windows 10 22h2 10.0.19045.7940. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-154269 - Drupal Core incorrect authorization (CVSS 5.3).** Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1. Affected releases (NVD): drupal < 10.6.24; drupal >= 11.0.0, < 11.4.15; drupal >= 11.5.0, < 11.5.1; +1 more. Fixed version (first unaffected release per NVD ranges): drupal 10.6.24, drupal 11.4.15, drupal 11.5.1, drupal 12.0.1. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "table",
@@ -373,19 +485,19 @@
             "rows": [
               [
                 "EPSS / percentile",
-                "74.6% probability / 99th percentile (FIRST EPSS)"
+                "0.6% probability / 50th percentile (FIRST EPSS)"
               ],
               [
                 "CISA KEV",
-                "Listed 2026-12-16; federal due date 2026-12-19"
+                "Listed 2026-12-17; federal due date 2026-12-20"
               ],
               [
                 "Exploitation",
-                "Listed in CISA KEV on 2026-12-16 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-16; independently corroborated victim evidence not established"
+                "Listed in CISA KEV on 2026-12-17 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-17; independently corroborated victim evidence not established"
               ],
               [
                 "Public exploit",
-                "Public exploit code referenced: 16 unvetted GitHub repositories; weaponized exploit not verified"
+                "Public exploit code referenced: 2 unvetted GitHub repositories; weaponized exploit not verified"
               ],
               [
                 "Mitigation",
@@ -395,7 +507,7 @@
           },
           {
             "type": "p",
-            "text": "**CVE-2026-107101 - HX authentication bypass (CVSS 9.2).** An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-151754 - Barracuda Networks Email Security Gateway (ESG) missing authentication (CVSS 9.2).** Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Affected releases (NVD): email security gateway 300 firmware < 9.4.0.033; email security gateway 400 firmware < 9.4.0.033; email security gateway 600 firmware < 9.4.0.033; +2 more. Fixed version (first unaffected release per NVD ranges): email security gateway 300 firmware 9.4.0.033, email security gateway 400 firmware 9.4.0.033, email security gateway 600 firmware 9.4.0.033, email security gateway 800 firmware 9.4.0.033. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "table",
@@ -406,15 +518,15 @@
             "rows": [
               [
                 "EPSS / percentile",
-                "0.7% probability / 54th percentile (FIRST EPSS)"
+                "2.3% probability / 84th percentile (FIRST EPSS)"
               ],
               [
                 "CISA KEV",
-                "Not listed in latest verified baseline"
+                "Listed 2026-12-17; federal due date 2026-12-20"
               ],
               [
                 "Exploitation",
-                "Reported exploited by ENISA EUVD since 2026-12-16; independently corroborated victim evidence not established"
+                "Listed in CISA KEV on 2026-12-17 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-17; independently corroborated victim evidence not established"
               ],
               [
                 "Public exploit",
@@ -422,13 +534,13 @@
               ],
               [
                 "Mitigation",
-                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; investigate for signs of prior compromise"
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**CVE-2026-13403 - CVE-2026-13403 server-side request forgery (CVSS 10).** An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-133146 - Ping Identity PingAM Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability (CVSS 9.5).** An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access. Affected releases (NVD): pingam >= 7.0.0, <= 7.0.2; pingam >= 7.1.0, <= 7.1.4; pingam >= 7.2.0, <= 7.2.2; +6 more. Fixed version (first unaffected release per NVD ranges): pingam 8.0.2. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "table",
@@ -439,15 +551,15 @@
             "rows": [
               [
                 "EPSS / percentile",
-                "0.7% probability / 54th percentile (FIRST EPSS)"
+                "0.9% probability / 60th percentile (FIRST EPSS)"
               ],
               [
                 "CISA KEV",
-                "Not listed in latest verified baseline"
+                "Listed 2026-12-17; federal due date 2026-12-20"
               ],
               [
                 "Exploitation",
-                "Reported exploited by ENISA EUVD since 2026-12-16; independently corroborated victim evidence not established"
+                "Listed in CISA KEV on 2026-12-17 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-17; independently corroborated victim evidence not established"
               ],
               [
                 "Public exploit",
@@ -455,13 +567,46 @@
               ],
               [
                 "Mitigation",
-                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; investigate for signs of prior compromise"
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**CVE-2026-149344 - CVE-2026-149344 path traversal (CVSS 9.2).** Joomla Extension - regularlabs.com - Unauthenticated local file inclusion leading to remote code execution via AJAX field loader in Regular Labs Library extension 1.0.0-23.9.3039 - The AJAX handler of the system plugin included a field file whose name was taken from the request without filtering, allowing path traversal to arbitrary local PHP files. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-146868 - MiCollab Client Service unrestricted file upload (CVSS 9.9).** An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; low-privileged authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "Not verified"
+              ],
+              [
+                "CISA KEV",
+                "Not listed in latest verified baseline"
+              ],
+              [
+                "Exploitation",
+                "Described in its CVE record as exploited in the wild (not yet corroborated by CISA KEV, Project Zero, EUVD or VulnCheck); independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; investigate for signs of prior compromise"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-146888 - Audio OS command injection (CVSS 9).** A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "table",
@@ -494,23 +639,40 @@
           },
           {
             "type": "p",
-            "text": "**CVE-2026-88821 - In Eclipse Grizzly Memcached unsafe deserialization (CVSS 9.2).** In Eclipse Grizzly Memcached versions before 1.4.1, the client deserializes cache values whose flags mark them as Java objects using ObjectInputStream without any ObjectInputFilter. A party that can write to the memcached server, control a memcached node, or tamper with the plaintext memcached traffic can return a crafted value in response to a get request and trigger arbitrary Java deserialization in the… Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-155112 - Audio OS command injection (CVSS 8.8).** A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; low-privileged authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "Not verified"
+              ],
+              [
+                "CISA KEV",
+                "Not listed in latest verified baseline"
+              ],
+              [
+                "Exploitation",
+                "Described in its CVE record as exploited in the wild (not yet corroborated by CISA KEV, Project Zero, EUVD or VulnCheck); independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; investigate for signs of prior compromise"
+              ]
+            ]
           },
           {
             "type": "p",
-            "text": "EPSS: 1.7% probability / 78th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
-          },
-          {
-            "type": "p",
-            "text": "**CVE-2026-135648 - CVE-2026-135648 privilege escalation (CVSS 9.8).** The User Frontend – Membership, User Registration, User Profile, User Directory & Content Restriction with Frontend Post Submission plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 4.3.15 This is due to an asymmetry between the protected-shortcode guard in the `submit_post` function — which uses `wpuf_normalize_for_shortcode_check()` to perform a… Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
-          },
-          {
-            "type": "p",
-            "text": "EPSS: 1.3% probability / 71st percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
-          },
-          {
-            "type": "p",
-            "text": "Also prioritized: CVE-2026-154161 (CC_Ent_Create, urgent). Details are in the Vulnerability Validation catalog."
+            "text": "Also prioritized: CVE-2026-155111 (Audio, emergency); CVE-2026-146857 (Audio, emergency); CVE-2026-146859 (Audio, emergency); CVE-2026-146879 (Audio, emergency); CVE-2026-155117 (NuPoint Unified Messaging, urgent); CVE-2026-150239 (CVE-2026-150239, urgent); CVE-2026-143945 (CVE-2026-143945, urgent); CVE-2026-128988 (CVE-2026-128988, urgent). Details are in the Vulnerability Validation catalog."
           }
         ]
       },
@@ -522,15 +684,15 @@
         "blocks": [
           {
             "type": "p",
-            "text": "CVE-2026-145705 (Microsoft Windows): listed in CISA KEV on 2026-12-16 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-16. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-107101 (HX): reported exploited by ENISA EUVD since 2026-12-16. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-13403 (CVE-2026-13403): reported exploited by ENISA EUVD since 2026-12-16. No named actor, verified victim count or campaign is established in tracked sources. No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds."
+            "text": "CVE-2026-154269 (Drupal Core): listed in CISA KEV on 2026-12-17 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-17. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-151754 (Barracuda Networks Email Security Gateway (ESG)): listed in CISA KEV on 2026-12-17 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-17. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-133146 (Ping Identity PingAM): listed in CISA KEV on 2026-12-17 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-17. No named actor, verified victim count or campaign is established in tracked sources. No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds."
           },
           {
             "type": "p",
-            "text": "CISA added 1 vulnerability to the KEV catalog in the reporting window: Microsoft Windows. The federal remediation deadline is **December 19, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+            "text": "CISA added 3 vulnerabilities to the KEV catalog in the reporting window: Barracuda Networks Email Security Gateway (ESG), Ping Identity PingAM and Drupal Core. The federal remediation deadline is **December 20, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
           },
           {
             "type": "p",
-            "text": "**Defensive hunting:** for Microsoft Windows (CVE-2026-145705), investigate crashes, restarts or core dumps of the affected component associated with crafted input, while avoiding attribution based solely on a crash; for HX (CVE-2026-107101), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for CVE-2026-13403 (CVE-2026-13403), review outbound requests from the service to internal addresses or cloud metadata endpoints; for CVE-2026-149344 (CVE-2026-149344), inspect unexpected file writes outside the application's data directories, new web-accessible files, modified application code, altered SSH authorized_keys files and suspicious scheduled jobs."
+            "text": "**Defensive hunting:** for Drupal Core (CVE-2026-154269), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for Barracuda Networks Email Security Gateway (ESG) (CVE-2026-151754), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Ping Identity PingAM (CVE-2026-133146), review the affected service's logs for unusual requests and changes around the disclosure date; for MiCollab Client Service (CVE-2026-146868), inspect unexpected file writes outside the application's data directories, new web-accessible files, modified application code, altered SSH authorized_keys files and suspicious scheduled jobs."
           }
         ]
       },
@@ -549,31 +711,31 @@
             "rows": [
               [
                 "Healthcare / medical imaging",
-                "Possible CVE-2026-13403, CVE-2026-135648 and CVE-2026-149344 exposure; targeting unknown"
+                "Possible Audio, Barracuda Networks Email Security Gateway (ESG) and Drupal Core exposure; targeting unknown"
               ],
               [
                 "Education / research",
-                "Possible CVE-2026-13403, CVE-2026-135648 and CVE-2026-149344 exposure; targeting unknown"
+                "Possible Audio, Barracuda Networks Email Security Gateway (ESG) and Drupal Core exposure; targeting unknown"
               ],
               [
                 "Technology / software",
-                "Potential CVE-2026-13403, CVE-2026-135648, CVE-2026-149344 and HX dependency exposure"
+                "Potential Audio, Barracuda Networks Email Security Gateway (ESG), Drupal Core and MiCollab Client Service dependency exposure"
               ],
               [
                 "Government / defense",
-                "Possible CVE-2026-13403, CVE-2026-135648 and CVE-2026-149344 exposure; no new sector-specific targeting confirmed"
+                "Possible Audio, Barracuda Networks Email Security Gateway (ESG) and Drupal Core exposure; no new sector-specific targeting confirmed"
               ],
               [
                 "Financial services",
-                "Possible CVE-2026-13403, CVE-2026-135648 and CVE-2026-149344 exposure; targeting unknown"
+                "Possible Audio, Barracuda Networks Email Security Gateway (ESG) and Drupal Core exposure; targeting unknown"
               ],
               [
                 "Manufacturing / energy / utilities",
-                "Possible CVE-2026-13403, CVE-2026-135648 and CVE-2026-149344 exposure; targeting unknown"
+                "Possible Audio, Barracuda Networks Email Security Gateway (ESG) and Drupal Core exposure; targeting unknown"
               ],
               [
                 "Retail / transportation",
-                "Possible CVE-2026-13403, CVE-2026-135648 and CVE-2026-149344 exposure; targeting unknown"
+                "Possible Audio, Barracuda Networks Email Security Gateway (ESG) and Drupal Core exposure; targeting unknown"
               ]
             ]
           },
@@ -597,34 +759,34 @@
             ],
             "rows": [
               [
-                "Microsoft Windows operators",
+                "Drupal Core operators",
                 "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
               ],
               [
-                "HX operators",
+                "Barracuda Networks Email Security Gateway (ESG) operators",
                 "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
               ],
               [
-                "CVE-2026-13403 operators",
+                "Ping Identity PingAM operators",
                 "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
               ],
               [
-                "CVE-2026-149344 operators",
+                "MiCollab Client Service operators",
                 "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
               ],
               [
-                "In Eclipse Grizzly Memcached operators",
-                "No confirmed malicious exploitation or attribution."
+                "Audio operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
               ],
               [
-                "CVE-2026-135648 operators",
-                "No confirmed malicious exploitation or attribution."
+                "Audio operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Microsoft Windows, HX, CVE-2026-13403 and CVE-2026-149344 services. These mappings support defensive detection and do not establish actor attribution."
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Drupal Core, Barracuda Networks Email Security Gateway (ESG), Ping Identity PingAM and MiCollab Client Service services. These mappings support defensive detection and do not establish actor attribution."
           }
         ]
       },
@@ -644,38 +806,38 @@
             "rows": [
               [
                 "Emergency",
-                "Microsoft Windows (CVE-2026-145705) reachable from untrusted networks",
+                "Drupal Core (CVE-2026-154269) reachable from untrusted networks",
                 "Isolate immediately; investigate and mitigate within 24 hours"
               ],
               [
                 "Emergency",
-                "HX (CVE-2026-107101) reachable from untrusted networks",
+                "Barracuda Networks Email Security Gateway (ESG) (CVE-2026-151754) reachable from untrusted networks",
                 "Isolate immediately; investigate and mitigate within 24 hours"
               ],
               [
                 "Emergency",
-                "CVE-2026-13403 reachable from untrusted networks",
+                "Ping Identity PingAM (CVE-2026-133146) reachable from untrusted networks",
                 "Isolate immediately; investigate and mitigate within 24 hours"
               ],
               [
                 "Emergency",
-                "CVE-2026-149344 reachable from untrusted networks",
+                "MiCollab Client Service (CVE-2026-146868) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "Audio (CVE-2026-146888) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "Audio (CVE-2026-155112) reachable from untrusted networks",
                 "Isolate immediately; investigate and mitigate within 24 hours"
               ],
               [
                 "Emergency",
                 "Unremediated confirmed-exploited ADOdb, Acronis Backup, Adobe Experience Manager, Apache HTTP Server or Apache Tomcat exposure",
                 "Immediate containment and applicable forensic triage"
-              ],
-              [
-                "Urgent",
-                "Vulnerable In Eclipse Grizzly Memcached (CVE-2026-88821)",
-                "Apply applicable vendor fix in 24-72 hours"
-              ],
-              [
-                "Urgent",
-                "Vulnerable CVE-2026-135648 (CVE-2026-135648)",
-                "Apply applicable vendor fix in 24-72 hours"
               ],
               [
                 "Routine",
@@ -709,6 +871,34 @@
             ],
             "rows": [
               [
+                "Microsoft Windows CVE-2026-145705",
+                "No significant new development established since December 17"
+              ],
+              [
+                "HX CVE-2026-107101",
+                "No significant new development established since December 17"
+              ],
+              [
+                "CVE-2026-13403 CVE-2026-13403",
+                "No significant new development established since December 17"
+              ],
+              [
+                "CVE-2026-149344 CVE-2026-149344",
+                "No significant new development established since December 17"
+              ],
+              [
+                "In Eclipse Grizzly Memcached CVE-2026-88821",
+                "No significant new development established since December 17"
+              ],
+              [
+                "CVE-2026-135648 CVE-2026-135648",
+                "No significant new development established since December 17"
+              ],
+              [
+                "CC_Ent_Create CVE-2026-154161",
+                "No significant new development established since December 17"
+              ],
+              [
                 "Vercel Next.js CVE-2025-29927",
                 "No significant new development established since December 16"
               ],
@@ -718,35 +908,7 @@
               ],
               [
                 "Fortinet FortiWeb CVE-2026-142383",
-                "Fixed-version or patch reference added"
-              ],
-              [
-                "Apache HTTP Server CVE-2024-38474",
-                "No significant new development established since December 16"
-              ],
-              [
-                "Google Chromium CVE-2024-3157",
-                "No significant new development established since December 16"
-              ],
-              [
-                "Veeam Service Provider Console CVE-2026-58073",
-                "Fixed-version or patch reference added"
-              ],
-              [
-                "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software CVE-2026-131524",
-                "No significant new development established since December 16"
-              ],
-              [
-                "Zyxel Multiple Firewalls CVE-2022-0342",
-                "No significant new development established since December 16"
-              ],
-              [
-                "Apache Tomcat CVE-2023-45648",
-                "EPSS rose from 0.06 to 0.25"
-              ],
-              [
-                "Liferay Portal and DXP CVE-2025-4388",
-                "EPSS rose from 0.04 to 0.17"
+                "EPSS rose from 0.05 to 0.58"
               ]
             ]
           }
@@ -755,32 +917,36 @@
     ],
     "references": [
       {
-        "label": "Microsoft Windows vendor advisory",
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+        "label": "Drupal Core vendor advisory",
+        "url": "https://www.drupal.org/sa-core-2026-020"
       },
       {
-        "label": "CVE-2026-145705 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
+        "label": "CVE-2026-154269 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
       },
       {
-        "label": "CVE-2026-107101 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
+        "label": "Barracuda Networks Email Security Gateway (ESG) vendor advisory",
+        "url": "https://trust.barracuda.com/security/cve-2026-151754"
       },
       {
-        "label": "CVE-2026-13403 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
+        "label": "CVE-2026-151754 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
       },
       {
-        "label": "CVE-2026-149344 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149344"
+        "label": "CVE-2026-133146 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
       },
       {
-        "label": "CVE-2026-88821 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88821"
+        "label": "CVE-2026-146868 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
       },
       {
-        "label": "CVE-2026-135648 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135648"
+        "label": "CVE-2026-146888 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+      },
+      {
+        "label": "CVE-2026-155112 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
       },
       {
         "label": "CISA KEV catalog",
@@ -791,17 +957,24 @@
         "url": "https://www.first.org/epss/"
       }
     ],
-    "footer": "Enterprise Cyber Threat Intelligence | 17 Dec 2026",
+    "footer": "Enterprise Cyber Threat Intelligence | 18 Dec 2026",
     "reviewedBy": null,
-    "generatedAt": "2026-12-17T17:01:38Z",
+    "generatedAt": "2026-12-18T16:32:55Z",
     "prioritized": [
-      "CVE-2026-145705",
-      "CVE-2026-107101",
-      "CVE-2026-13403",
-      "CVE-2026-149344",
-      "CVE-2026-88821",
-      "CVE-2026-135648",
-      "CVE-2026-154161"
+      "CVE-2026-154269",
+      "CVE-2026-151754",
+      "CVE-2026-133146",
+      "CVE-2026-146868",
+      "CVE-2026-146888",
+      "CVE-2026-155112",
+      "CVE-2026-155111",
+      "CVE-2026-146857",
+      "CVE-2026-146859",
+      "CVE-2026-146879",
+      "CVE-2026-155117",
+      "CVE-2026-150239",
+      "CVE-2026-143945",
+      "CVE-2026-128988"
     ]
   }
 }
