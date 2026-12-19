@@ -1,8 +1,8 @@
 {
   "repo": "projectdiscovery/nuclei-templates",
-  "commit": "e971897",
-  "indexedAt": "2026-12-18T16:31:22Z",
-  "count": 5086,
+  "commit": "4b4ce55",
+  "indexedAt": "2026-12-19T15:39:13Z",
+  "count": 5087,
   "templates": {
     "CVE-2014-0160": [
       {
@@ -90823,6 +90823,24 @@
         "protocol": "network",
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/network/cves/2018/CVE-2018-10933.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2018-14847": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2018-14847",
+        "name": "MikroTik RouterOS - WinBox Unauthenticated Directory Traversal",
+        "path": "network/cves/2018/CVE-2018-14847.yaml",
+        "protocol": "network",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/network/cves/2018/CVE-2018-14847.yaml",
         "templateSeverity": "critical",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",

@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "month": "2026-12",
   "complete": false,
-  "updatedAt": "2026-12-18T16:31:18Z",
+  "updatedAt": "2026-12-19T15:38:11Z",
   "metrics": [
     {
       "id": "kev_added",
       "label": "New KEV entries",
-      "value": 43,
+      "value": 51,
       "rule": "CVE entries whose CISA dateAdded falls in the month.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-18 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-18T16:31:18Z"
+      "window": "2026-12-01 to 2026-12-19 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-19T15:38:11Z"
     },
     {
       "id": "vendors",
       "label": "Distinct vendors",
-      "value": 28,
+      "value": 29,
       "rule": "Unique vendorProject values among the month’s KEV entries.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-18 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-18T16:31:18Z"
+      "window": "2026-12-01 to 2026-12-19 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-19T15:38:11Z"
     },
     {
       "id": "ransomware",
@@ -28,17 +28,17 @@
       "value": 1,
       "rule": "Month’s KEV entries where CISA sets knownRansomwareCampaignUse = Known.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-18 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-18T16:31:18Z"
+      "window": "2026-12-01 to 2026-12-19 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-19T15:38:11Z"
     },
     {
       "id": "epss90",
       "label": "EPSS ≥ 90th percentile",
-      "value": 27,
-      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-18).",
+      "value": 26,
+      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-19).",
       "source": "FIRST EPSS",
-      "window": "2026-12-01 to 2026-12-18 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-18T16:31:18Z"
+      "window": "2026-12-01 to 2026-12-19 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-19T15:38:11Z"
     }
   ],
   "notice": "These are CISA KEV catalog counts, not a count of total cyber incidents.",
@@ -50,7 +50,7 @@
       "product": "Acronis Backup",
       "concern": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.92441,
+      "epssPercentile": 0.9245,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -61,29 +61,7 @@
       "product": "Azure API Management (APIM)",
       "concern": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.96255,
-      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
-      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-    },
-    {
-      "date": "2026-12-04",
-      "cve": "CVE-2026-80325",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "concern": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "ransomware": "unknown",
-      "epssPercentile": 0.98427,
-      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
-      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-    },
-    {
-      "date": "2026-12-04",
-      "cve": "CVE-2026-80326",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "concern": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-      "ransomware": "unknown",
-      "epssPercentile": 0.81853,
+      "epssPercentile": 0.9626,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -94,7 +72,7 @@
       "product": "Exchange Server",
       "concern": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98303,
+      "epssPercentile": 0.98305,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -105,7 +83,7 @@
       "product": "Secure Email Gateway",
       "concern": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.95882,
+      "epssPercentile": 0.95887,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -116,7 +94,7 @@
       "product": ".NET Framework",
       "concern": "Microsoft .NET Framework Code Injection Vulnerability",
       "ransomware": "known",
-      "epssPercentile": 0.99958,
+      "epssPercentile": 0.99961,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -127,7 +105,7 @@
       "product": "AI Guardrails and Red Team",
       "concern": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.92764,
+      "epssPercentile": 0.92772,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -138,7 +116,7 @@
       "product": "BIG-IP APM",
       "concern": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.96413,
+      "epssPercentile": 0.96709,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -149,7 +127,7 @@
       "product": "WhatsApp",
       "concern": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.86488,
+      "epssPercentile": 0.86499,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -160,7 +138,7 @@
       "product": "Kernel",
       "concern": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.53622,
+      "epssPercentile": 0.53555,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -171,7 +149,7 @@
       "product": "PAN-OS",
       "concern": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.91639,
+      "epssPercentile": 0.91679,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -204,7 +182,7 @@
       "product": "FortiAnalyzer and FortiManager",
       "concern": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.91048,
+      "epssPercentile": 0.96012,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -237,7 +215,7 @@
       "product": "Workspace",
       "concern": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98211,
+      "epssPercentile": 0.98409,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -248,7 +226,7 @@
       "product": "Multiple Firewalls",
       "concern": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99961,
+      "epssPercentile": 0.99956,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -259,7 +237,7 @@
       "product": "Multiple Products",
       "concern": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.87204,
+      "epssPercentile": 0.87216,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -270,7 +248,7 @@
       "product": "Multiple Products",
       "concern": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.83822,
+      "epssPercentile": 0.83836,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -281,7 +259,7 @@
       "product": "Tomcat",
       "concern": "Apache Tomcat Improper Input Validation Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98178,
+      "epssPercentile": 0.98181,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -292,7 +270,7 @@
       "product": "Portal and DXP",
       "concern": "Liferay Portal and DXP Open Redirect Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.82323,
+      "epssPercentile": 0.82337,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -303,7 +281,7 @@
       "product": "Chromium",
       "concern": "Google Chromium Out-of-Bounds Write Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.8023,
+      "epssPercentile": 0.80711,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -314,7 +292,7 @@
       "product": "Argo CD",
       "concern": "Argo Project Argo CD Improper Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.97563,
+      "epssPercentile": 0.97567,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -325,7 +303,7 @@
       "product": "HTTP Server",
       "concern": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.91864,
+      "epssPercentile": 0.91873,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -358,7 +336,7 @@
       "product": "Portal and DXP",
       "concern": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.97232,
+      "epssPercentile": 0.97235,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -369,7 +347,7 @@
       "product": "Portal and DXP",
       "concern": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.89779,
+      "epssPercentile": 0.89788,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -380,7 +358,7 @@
       "product": "ADOdb",
       "concern": "ADOdb SQL Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.77127,
+      "epssPercentile": 0.77145,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -391,7 +369,7 @@
       "product": "Experience Manager",
       "concern": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98061,
+      "epssPercentile": 0.98064,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -402,7 +380,7 @@
       "product": "NetWeaver AS ABAP and ABAP Platform",
       "concern": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.66842,
+      "epssPercentile": 0.72049,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -413,7 +391,7 @@
       "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
       "concern": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.95778,
+      "epssPercentile": 0.95783,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -424,7 +402,7 @@
       "product": "FortiWeb",
       "concern": "Fortinet FortiWeb Path Traversal Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.9913,
+      "epssPercentile": 0.99542,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -435,7 +413,7 @@
       "product": "Windows",
       "concern": "Microsoft Windows Out-of-bounds Read Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99611,
+      "epssPercentile": 0.9964,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -446,7 +424,7 @@
       "product": "BIG-IP",
       "concern": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.60328,
+      "epssPercentile": 0.60293,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -457,7 +435,7 @@
       "product": "Service Provider Console",
       "concern": "Veeam Service Provider Console Path Traversal Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.74671,
+      "epssPercentile": 0.7469,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -468,7 +446,7 @@
       "product": "Service Provider Console",
       "concern": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.77521,
+      "epssPercentile": 0.7754,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -479,7 +457,7 @@
       "product": "FileMaker Server",
       "concern": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.95971,
+      "epssPercentile": 0.95976,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -490,7 +468,7 @@
       "product": "PingAM",
       "concern": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.60004,
+      "epssPercentile": 0.84836,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -501,7 +479,7 @@
       "product": "Email Security Gateway (ESG)",
       "concern": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.84181,
+      "epssPercentile": 0.87144,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -512,7 +490,117 @@
       "product": "Core",
       "concern": "Drupal Core Missing Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.50522,
+      "epssPercentile": 0.76799,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-18",
+      "cve": "CVE-2026-146857",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "concern": "Mitel MiCollab SQL Injection Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.77819,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-18",
+      "cve": "CVE-2026-146859",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "concern": "Mitel MiCollab OS Command Injection Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.89478,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-18",
+      "cve": "CVE-2026-146868",
+      "vendor": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "concern": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.8267,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-18",
+      "cve": "CVE-2026-146879",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "concern": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.76743,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-18",
+      "cve": "CVE-2026-146888",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "concern": "Mitel MiCollab OS Command Injection Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.88329,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-18",
+      "cve": "CVE-2026-152070",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "concern": "Acronis Backup Improper Authorization Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.58433,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-18",
+      "cve": "CVE-2026-152079",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "concern": "Acronis Backup OS Command Injection Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.89773,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-18",
+      "cve": "CVE-2026-155111",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "concern": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.7773,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-18",
+      "cve": "CVE-2026-155112",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "concern": "Mitel MiCollab OS Command Injection Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.88856,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-18",
+      "cve": "CVE-2026-155117",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "concern": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.50332,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     }
@@ -525,7 +613,7 @@
       "THREAT INTELLIGENCE SUMMARY"
     ],
     "dateLabel": "December 2026",
-    "window": "Reporting period: December 1-18, 2026 (month to date)",
+    "window": "Reporting period: December 1-19, 2026 (month to date)",
     "prepared": "Automated summary, refreshed daily at 7:00 AM ET",
     "sourceNote": "Compiled automatically from CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, VulnCheck, Metasploit, Exploit-DB, PoC-in-GitHub and MITRE ATT&CK. Counts are catalog counts, not a count of cyber incidents; anything the sources do not establish is stated as not established.",
     "sections": [
@@ -537,7 +625,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "CISA added **43 vulnerabilities** to the KEV catalog in December 2026 (month to date through December 18, 2026), spanning 28 vendors. CISA flags known ransomware use for 1 of them. The highest-likelihood additions by EPSS were **CVE-2022-0342 (Zyxel Multiple Firewalls)** and **CVE-2026-142748 (Microsoft .NET Framework)**. Outside KEV, 8 further CVEs were reported exploited or tracked as zero-days by Google Project Zero, ENISA EUVD or VulnCheck."
+            "text": "CISA added **51 vulnerabilities** to the KEV catalog in December 2026 (month to date through December 19, 2026), spanning 29 vendors. CISA flags known ransomware use for 1 of them. The highest-likelihood additions by EPSS were **CVE-2026-142748 (Microsoft .NET Framework)** and **CVE-2022-0342 (Zyxel Multiple Firewalls)**. Outside KEV, 10 further CVEs were reported exploited or tracked as zero-days by Google Project Zero, ENISA EUVD or VulnCheck."
           },
           {
             "type": "table",
@@ -548,11 +636,11 @@
             "rows": [
               [
                 "New KEV entries",
-                "43"
+                "51"
               ],
               [
                 "Distinct vendors",
-                "28"
+                "29"
               ],
               [
                 "Known ransomware use",
@@ -560,11 +648,11 @@
               ],
               [
                 "EPSS ≥ 90th percentile",
-                "27 of the month's KEV entries"
+                "26 of the month's KEV entries"
               ],
               [
                 "Exploited or zero-day outside KEV",
-                "8 (Project Zero, ENISA EUVD, VulnCheck)"
+                "10 (Project Zero, ENISA EUVD, VulnCheck)"
               ],
               [
                 "Public exploit code referenced",
@@ -572,7 +660,7 @@
               ],
               [
                 "CVEs published to NVD",
-                "14,580 (6,850 High/Critical)"
+                "14,729 (6,967 High/Critical)"
               ]
             ]
           },
@@ -582,7 +670,7 @@
           },
           {
             "type": "p",
-            "text": "**Top five actions:** (1) Isolate or patch exposed Zyxel Multiple Firewalls (CVE-2022-0342); (2) isolate or patch exposed Microsoft .NET Framework (CVE-2026-142748); (3) isolate or patch exposed Vercel Next.js (CVE-2025-29927); (4) isolate or patch exposed Microsoft Windows (CVE-2026-105519); (5) examine Zyxel Multiple Firewalls hosts for unauthorized administrative access and configuration changes."
+            "text": "**Top five actions:** (1) Isolate or patch exposed Microsoft .NET Framework (CVE-2026-142748); (2) isolate or patch exposed Zyxel Multiple Firewalls (CVE-2022-0342); (3) isolate or patch exposed Vercel Next.js (CVE-2025-29927); (4) isolate or patch exposed Microsoft Windows (CVE-2026-105519); (5) examine Microsoft .NET Framework hosts for unexpected child processes and outbound connections."
           }
         ]
       },
@@ -602,16 +690,16 @@
             ],
             "rows": [
               [
-                "CVE-2022-0342",
-                "Zyxel Multiple Firewalls",
-                "authentication bypass",
-                "CISA KEV 2026-12-16; ENISA EUVD; EPSS 99th pct; no public exploit identified"
-              ],
-              [
                 "CVE-2026-142748",
                 "Microsoft .NET Framework",
                 "code injection",
                 "CISA KEV 2026-12-09; ENISA EUVD; EPSS 99th pct; public exploit"
+              ],
+              [
+                "CVE-2022-0342",
+                "Zyxel Multiple Firewalls",
+                "authentication bypass",
+                "CISA KEV 2026-12-16; ENISA EUVD; EPSS 99th pct; no public exploit identified"
               ],
               [
                 "CVE-2025-29927",
@@ -644,10 +732,10 @@
                 "CISA KEV 2026-12-16; ENISA EUVD; EPSS 99th pct; public exploit"
               ],
               [
-                "CVE-2026-136858",
-                "JetBrains TeamCity",
-                "authorization bypass",
-                "CISA KEV 2026-12-10; ENISA EUVD; EPSS 99th pct; public exploit"
+                "CVE-2026-142383",
+                "Fortinet FortiWeb",
+                "path traversal",
+                "CISA KEV 2026-12-16; ENISA EUVD; EPSS 99th pct; public exploit"
               ],
               [
                 "CVE-2025-52913",
@@ -656,20 +744,20 @@
                 "ENISA EUVD; EPSS 50th pct; public exploit"
               ],
               [
-                "CVE-2026-85978",
-                "Policy Manager",
-                "incorrect authorization",
-                "ENISA EUVD; EPSS 60th pct; no public exploit identified"
+                "CVE-2026-80325",
+                "Pingidentity Pingidm",
+                "vulnerability",
+                "ENISA EUVD; EPSS 94th pct; no public exploit identified"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**CVE-2022-0342 - Zyxel Multiple Firewalls authentication bypass (CVSS 9.8).** An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an… Fixed version (first unaffected release per NVD ranges): usg40 firmware 4.71, usg40w firmware 4.71, usg60 firmware 4.71, usg60w firmware 4.71. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-142748 - Microsoft .NET Framework code injection (CVSS 9.8).** Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network. Fixed package release: not mapped in NVD ranges; 2 vendor patch or advisory references available. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "p",
-            "text": "**CVE-2026-142748 - Microsoft .NET Framework code injection (CVSS 9.8).** Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network. Fixed package release: not mapped in NVD ranges; 2 vendor patch or advisory references available. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2022-0342 - Zyxel Multiple Firewalls authentication bypass (CVSS 9.8).** An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an… Fixed version (first unaffected release per NVD ranges): usg40 firmware 4.71, usg40w firmware 4.71, usg60 firmware 4.71, usg60w firmware 4.71. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "p",
@@ -685,7 +773,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "KEV additions by week: week of Nov 30: 4; week of Dec 7: 12; week of Dec 14: 27."
+            "text": "KEV additions by week: week of Nov 30: 2; week of Dec 7: 12; week of Dec 14: 37."
           },
           {
             "type": "p",
@@ -702,6 +790,16 @@
               [
                 "2026-12-02",
                 "CVE-2025-52913 (NuPoint Unified Messaging)",
+                "ENISA EUVD"
+              ],
+              [
+                "2026-12-04",
+                "CVE-2026-80325 (Pingidentity Pingidm)",
+                "ENISA EUVD"
+              ],
+              [
+                "2026-12-04",
+                "CVE-2026-80326 (Pingidentity Pingidm)",
                 "ENISA EUVD"
               ],
               [
@@ -747,7 +845,7 @@
           },
           {
             "type": "p",
-            "text": "**Defensive hunting focus:** unauthorized administrative access and configuration changes (15 CVEs); unusual requests and changes (13 CVEs); unexpected child processes and outbound connections (9 CVEs)."
+            "text": "**Defensive hunting focus:** unauthorized administrative access and configuration changes (17 CVEs); unusual requests and changes (14 CVEs); unexpected child processes and outbound connections (14 CVEs)."
           }
         ]
       },
@@ -766,9 +864,19 @@
             ],
             "rows": [
               [
+                "Mitel",
+                "8",
+                "MiCollab and MiCollab and MiVoice"
+              ],
+              [
                 "Microsoft",
                 "5",
                 ".NET Framework, Azure API Management (APIM), Exchange Server and Windows"
+              ],
+              [
+                "Acronis",
+                "3",
+                "Acronis Backup"
               ],
               [
                 "F5",
@@ -779,11 +887,6 @@
                 "Liferay",
                 "3",
                 "Portal and DXP"
-              ],
-              [
-                "Ping Identity",
-                "3",
-                "PingAM and PingIDM"
               ],
               [
                 "Apache",
@@ -809,11 +912,6 @@
                 "Veeam",
                 "2",
                 "Service Provider Console"
-              ],
-              [
-                "ADOdb",
-                "1",
-                "ADOdb"
               ]
             ]
           },
@@ -826,31 +924,31 @@
             "rows": [
               [
                 "Healthcare / medical imaging",
-                "Possible Broadcom VMware vCenter Server, CVE-2026-141170 and Grafana exposure; targeting unknown"
+                "Possible Broadcom VMware vCenter Server, Fortinet FortiWeb and Grafana exposure; targeting unknown"
               ],
               [
                 "Education / research",
-                "Possible Broadcom VMware vCenter Server, CVE-2026-141170 and Grafana exposure; targeting unknown"
+                "Possible Broadcom VMware vCenter Server, Fortinet FortiWeb and Grafana exposure; targeting unknown"
               ],
               [
                 "Technology / software",
-                "Potential Broadcom VMware vCenter Server, CVE-2026-141170, Grafana and HX dependency exposure"
+                "Potential Broadcom VMware vCenter Server, Fortinet FortiWeb, Grafana and Microsoft .NET Framework dependency exposure"
               ],
               [
                 "Government / defense",
-                "Possible Broadcom VMware vCenter Server, CVE-2026-141170 and Grafana exposure; no new sector-specific targeting confirmed"
+                "Possible Broadcom VMware vCenter Server, Fortinet FortiWeb and Grafana exposure; no new sector-specific targeting confirmed"
               ],
               [
                 "Financial services",
-                "Possible Broadcom VMware vCenter Server, CVE-2026-141170 and Grafana exposure; targeting unknown"
+                "Possible Broadcom VMware vCenter Server, Fortinet FortiWeb and Grafana exposure; targeting unknown"
               ],
               [
                 "Manufacturing / energy / utilities",
-                "Possible Broadcom VMware vCenter Server, CVE-2026-141170 and Grafana exposure; targeting unknown"
+                "Possible Broadcom VMware vCenter Server, Fortinet FortiWeb and Grafana exposure; targeting unknown"
               ],
               [
                 "Retail / transportation",
-                "Possible Broadcom VMware vCenter Server, CVE-2026-141170 and Grafana exposure; targeting unknown"
+                "Possible Broadcom VMware vCenter Server, Fortinet FortiWeb and Grafana exposure; targeting unknown"
               ]
             ]
           },
@@ -874,7 +972,7 @@
             ],
             "rows": [
               [
-                "Remaining 51 exploited CVEs",
+                "Remaining 61 exploited CVEs",
                 "Unknown; identity, motivation and geographic targeting not established in tracked sources."
               ]
             ]
@@ -911,7 +1009,7 @@
               ],
               [
                 "Urgent",
-                "Local or client-side KEV entries: Apple Multiple Products and Linux Kernel",
+                "Local or client-side KEV entries: Acronis Backup, Apple Multiple Products, Linux Kernel and Mitel MiCollab",
                 "Patch within 7 days"
               ],
               [
@@ -934,16 +1032,6 @@
               "Product"
             ],
             "rows": [
-              [
-                "December 18, 2026",
-                "CVE-2026-123903",
-                "Broadcom VMware vCenter Server"
-              ],
-              [
-                "December 18, 2026",
-                "CVE-2026-142119",
-                "ONLYOFFICE Workspace"
-              ],
               [
                 "December 19, 2026",
                 "CVE-2022-0342",
@@ -993,6 +1081,16 @@
                 "December 19, 2026",
                 "CVE-2025-46337",
                 "ADOdb"
+              ],
+              [
+                "December 19, 2026",
+                "CVE-2026-120017",
+                "SAP NetWeaver AS ABAP and ABAP Platform"
+              ],
+              [
+                "December 19, 2026",
+                "CVE-2026-131524",
+                "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software"
               ]
             ]
           },
@@ -1034,12 +1132,12 @@
               [
                 "2026-12-04",
                 "CVE-2026-80325",
-                "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability"
+                "Pingidentity Pingidm: exploitation reported by ENISA EUVD"
               ],
               [
                 "2026-12-04",
                 "CVE-2026-80326",
-                "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability"
+                "Pingidentity Pingidm: exploitation reported by ENISA EUVD"
               ],
               [
                 "2026-12-07",
@@ -1270,6 +1368,56 @@
                 "2026-12-17",
                 "CVE-2026-154269",
                 "Drupal Core Missing Authorization Vulnerability"
+              ],
+              [
+                "2026-12-18",
+                "CVE-2026-146857",
+                "Mitel MiCollab SQL Injection Vulnerability"
+              ],
+              [
+                "2026-12-18",
+                "CVE-2026-146859",
+                "Mitel MiCollab OS Command Injection Vulnerability"
+              ],
+              [
+                "2026-12-18",
+                "CVE-2026-146868",
+                "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability"
+              ],
+              [
+                "2026-12-18",
+                "CVE-2026-146879",
+                "Mitel MiCollab Use of Hard-coded Credentials Vulnerability"
+              ],
+              [
+                "2026-12-18",
+                "CVE-2026-146888",
+                "Mitel MiCollab OS Command Injection Vulnerability"
+              ],
+              [
+                "2026-12-18",
+                "CVE-2026-152070",
+                "Acronis Backup Improper Authorization Vulnerability"
+              ],
+              [
+                "2026-12-18",
+                "CVE-2026-152079",
+                "Acronis Backup OS Command Injection Vulnerability"
+              ],
+              [
+                "2026-12-18",
+                "CVE-2026-155111",
+                "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability"
+              ],
+              [
+                "2026-12-18",
+                "CVE-2026-155112",
+                "Mitel MiCollab OS Command Injection Vulnerability"
+              ],
+              [
+                "2026-12-18",
+                "CVE-2026-155117",
+                "Mitel MiCollab Untrusted Search Path Vulnerability"
               ]
             ]
           }
@@ -1278,12 +1426,12 @@
     ],
     "references": [
       {
-        "label": "Zyxel Multiple Firewalls vendor advisory",
-        "url": "https://www.zyxel.com/support/Zyxel-security-advisory-for-authentication-bypass-vulnerability-of-firewalls.shtml"
-      },
-      {
         "label": "Microsoft .NET Framework vendor advisory",
         "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+      },
+      {
+        "label": "Zyxel Multiple Firewalls vendor advisory",
+        "url": "https://www.zyxel.com/support/Zyxel-security-advisory-for-authentication-bypass-vulnerability-of-firewalls.shtml"
       },
       {
         "label": "Vercel Next.js vendor advisory",
@@ -1315,6 +1463,6 @@
       }
     ],
     "footer": "Enterprise Cyber Threat Intelligence | December 2026",
-    "generatedAt": "2026-12-18T16:32:56Z"
+    "generatedAt": "2026-12-19T15:41:36Z"
   }
 }
