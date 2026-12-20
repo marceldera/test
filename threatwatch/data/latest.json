@@ -1,30 +1,25 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-19",
-  "publishedAt": "2026-12-19T15:38:11Z",
+  "edition": "2026-12-20",
+  "publishedAt": "2026-12-20T15:53:51Z",
   "window": {
-    "start": "2026-12-18T16:31:18Z",
-    "end": "2026-12-19T15:38:11Z",
+    "start": "2026-12-19T15:38:11Z",
+    "end": "2026-12-20T15:53:51Z",
     "note": "KEV additions not present in the previous edition’s catalog snapshot."
   },
   "executive": {
-    "summary": "CISA added 10 vulnerabilities to the Known Exploited Vulnerabilities catalog since the previous edition, affecting Mitel, Acronis. 4 meet the emergency criteria (confirmed exploitation plus critical severity or unauthenticated network exposure).",
+    "summary": "CISA published no new Known Exploited Vulnerabilities since the previous edition. That does not mean no new threats emerged — KEV is one confirmed-exploitation source, and campaigns or zero-days outside it are not covered by today’s automated feeds.",
     "summarySource": "generated",
     "counts": {
-      "kevAdded": 10,
+      "kevAdded": 0,
       "kevRansomware": 0,
-      "emergency": 4,
-      "urgent": 1,
-      "criticalHigh": 9,
-      "materialChanges": 1,
+      "emergency": 0,
+      "urgent": 0,
+      "criticalHigh": 0,
+      "materialChanges": 0,
       "kevTotal": 1861
     },
-    "developments": [
-      "CVE-2026-146888 — Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability (emergency)",
-      "CVE-2026-146868 — Mitel MiCollab and MiVoice: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability (emergency)",
-      "CVE-2026-155111 — Mitel MiCollab: Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability (emergency)",
-      "CVE-2026-142383: EPSS rose from 0.58 to 0.76 (score date 2026-12-19)."
-    ]
+    "developments": []
   },
   "kevLatest": {
     "date": "2026-12-18",
@@ -84,740 +79,8 @@
       }
     ]
   },
-  "actions": [
-    {
-      "rank": 1,
-      "cve": "CVE-2026-146888",
-      "priority": "emergency",
-      "title": "Patch or mitigate Mitel MiCollab (CVE-2026-146888)",
-      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.0; network-reachable without authentication.",
-      "steps": [
-        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Identify internet-facing and internal Mitel MiCollab instances.",
-        "Confirm fixed versions in the vendor advisory before closing the action.",
-        "CISA due date for federal agencies: 2026-12-21."
-      ],
-      "evidence": [
-        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
-        "https://www.first.org/epss/"
-      ]
-    },
-    {
-      "rank": 2,
-      "cve": "CVE-2026-146868",
-      "priority": "emergency",
-      "title": "Patch or mitigate Mitel MiCollab and MiVoice (CVE-2026-146868)",
-      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.9.",
-      "steps": [
-        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Identify internet-facing and internal Mitel MiCollab and MiVoice instances.",
-        "Confirm fixed versions in the vendor advisory before closing the action.",
-        "CISA due date for federal agencies: 2026-12-21."
-      ],
-      "evidence": [
-        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
-        "https://www.first.org/epss/"
-      ]
-    },
-    {
-      "rank": 3,
-      "cve": "CVE-2026-155111",
-      "priority": "emergency",
-      "title": "Patch or mitigate Mitel MiCollab (CVE-2026-155111)",
-      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 8.1; network-reachable without authentication.",
-      "steps": [
-        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Identify internet-facing and internal Mitel MiCollab instances.",
-        "Confirm fixed versions in the vendor advisory before closing the action.",
-        "CISA due date for federal agencies: 2026-12-21."
-      ],
-      "evidence": [
-        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
-        "https://www.first.org/epss/"
-      ]
-    },
-    {
-      "rank": 4,
-      "cve": "CVE-2026-146879",
-      "priority": "emergency",
-      "title": "Patch or mitigate Mitel MiCollab (CVE-2026-146879)",
-      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 6.5; network-reachable without authentication.",
-      "steps": [
-        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Identify internet-facing and internal Mitel MiCollab instances.",
-        "Confirm fixed versions in the vendor advisory before closing the action.",
-        "CISA due date for federal agencies: 2026-12-21."
-      ],
-      "evidence": [
-        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
-        "https://www.first.org/epss/"
-      ]
-    },
-    {
-      "rank": 5,
-      "cve": "CVE-2026-155112",
-      "priority": "urgent",
-      "title": "Patch or mitigate Mitel MiCollab (CVE-2026-155112)",
-      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 8.8.",
-      "steps": [
-        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Identify internet-facing and internal Mitel MiCollab instances.",
-        "Confirm fixed versions in the vendor advisory before closing the action.",
-        "CISA due date for federal agencies: 2026-12-21."
-      ],
-      "evidence": [
-        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
-        "https://www.first.org/epss/"
-      ]
-    }
-  ],
-  "cves": [
-    {
-      "cve": "CVE-2026-146888",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab OS Command Injection Vulnerability",
-      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-      "kev": {
-        "dateAdded": "2026-12-18",
-        "dueDate": "2026-12-21",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "3.1",
-        "score": 9.0,
-        "severity": "CRITICAL",
-        "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
-        "attackVector": "NETWORK",
-        "privileges": "NONE",
-        "userInteraction": "NONE",
-        "source": "cve@mitre.org"
-      },
-      "epss": {
-        "score": 0.03068,
-        "percentile": 0.88329,
-        "date": "2026-12-19"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-78"
-      ],
-      "nvdStatus": "Deferred",
-      "priority": "emergency",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.0; network-reachable without authentication.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-146868",
-      "vendor": "Mitel",
-      "product": "MiCollab and MiVoice",
-      "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
-      "kev": {
-        "dateAdded": "2026-12-18",
-        "dueDate": "2026-12-21",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "3.1",
-        "score": 9.9,
-        "severity": "CRITICAL",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-        "attackVector": "NETWORK",
-        "privileges": "LOW",
-        "userInteraction": "NONE",
-        "source": "cve@mitre.org"
-      },
-      "epss": {
-        "score": 0.02095,
-        "percentile": 0.8267,
-        "date": "2026-12-19"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-434"
-      ],
-      "nvdStatus": "Awaiting Analysis",
-      "priority": "emergency",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.9.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-155111",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-      "description": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
-      "kev": {
-        "dateAdded": "2026-12-18",
-        "dueDate": "2026-12-21",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "3.1",
-        "score": 8.1,
-        "severity": "HIGH",
-        "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-        "attackVector": "NETWORK",
-        "privileges": "NONE",
-        "userInteraction": "NONE",
-        "source": "cve@mitre.org"
-      },
-      "epss": {
-        "score": 0.01642,
-        "percentile": 0.7773,
-        "date": "2026-12-19"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-1188"
-      ],
-      "nvdStatus": "Deferred",
-      "priority": "emergency",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 8.1; network-reachable without authentication.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-146879",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-      "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
-      "kev": {
-        "dateAdded": "2026-12-18",
-        "dueDate": "2026-12-21",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "3.1",
-        "score": 6.5,
-        "severity": "MEDIUM",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-        "attackVector": "NETWORK",
-        "privileges": "NONE",
-        "userInteraction": "NONE",
-        "source": "cve@mitre.org"
-      },
-      "epss": {
-        "score": 0.01572,
-        "percentile": 0.76743,
-        "date": "2026-12-19"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-798"
-      ],
-      "nvdStatus": "Deferred",
-      "priority": "emergency",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 6.5; network-reachable without authentication.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-155112",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab OS Command Injection Vulnerability",
-      "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
-      "kev": {
-        "dateAdded": "2026-12-18",
-        "dueDate": "2026-12-21",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "3.1",
-        "score": 8.8,
-        "severity": "HIGH",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-        "attackVector": "NETWORK",
-        "privileges": "LOW",
-        "userInteraction": "NONE",
-        "source": "cve@mitre.org"
-      },
-      "epss": {
-        "score": 0.03215,
-        "percentile": 0.88856,
-        "date": "2026-12-19"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-78"
-      ],
-      "nvdStatus": "Deferred",
-      "priority": "urgent",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 8.8.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-152079",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "name": "Acronis Backup OS Command Injection Vulnerability",
-      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "kev": {
-        "dateAdded": "2026-12-18",
-        "dueDate": "2027-01-01",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "3.0",
-        "score": 8.8,
-        "severity": "HIGH",
-        "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-        "attackVector": "LOCAL",
-        "privileges": "LOW",
-        "userInteraction": "NONE",
-        "source": "security@acronis.com"
-      },
-      "epss": {
-        "score": 0.03502,
-        "percentile": 0.89773,
-        "date": "2026-12-19"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-78"
-      ],
-      "nvdStatus": "Awaiting Analysis",
-      "priority": "routine",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.0 8.8; requires local access or high privileges.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://security-advisory.acronis.com/advisories/SEC-12778"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-146859",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab OS Command Injection Vulnerability",
-      "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
-      "kev": {
-        "dateAdded": "2026-12-18",
-        "dueDate": "2026-12-21",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "3.1",
-        "score": 7.2,
-        "severity": "HIGH",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-        "attackVector": "NETWORK",
-        "privileges": "HIGH",
-        "userInteraction": "NONE",
-        "source": "cve@mitre.org"
-      },
-      "epss": {
-        "score": 0.03403,
-        "percentile": 0.89478,
-        "date": "2026-12-19"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-78"
-      ],
-      "nvdStatus": "Deferred",
-      "priority": "routine",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 7.2; requires local access or high privileges.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-146857",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab SQL Injection Vulnerability",
-      "description": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
-      "kev": {
-        "dateAdded": "2026-12-18",
-        "dueDate": "2026-12-21",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "3.1",
-        "score": 7.2,
-        "severity": "HIGH",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-        "attackVector": "NETWORK",
-        "privileges": "HIGH",
-        "userInteraction": "NONE",
-        "source": "cve@mitre.org"
-      },
-      "epss": {
-        "score": 0.01649,
-        "percentile": 0.77819,
-        "date": "2026-12-19"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-89"
-      ],
-      "nvdStatus": "Deferred",
-      "priority": "routine",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 7.2; requires local access or high privileges.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-152070",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "name": "Acronis Backup Improper Authorization Vulnerability",
-      "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
-      "kev": {
-        "dateAdded": "2026-12-18",
-        "dueDate": "2027-01-01",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "3.0",
-        "score": 8.8,
-        "severity": "HIGH",
-        "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-        "attackVector": "LOCAL",
-        "privileges": "LOW",
-        "userInteraction": "NONE",
-        "source": "security@acronis.com"
-      },
-      "epss": {
-        "score": 0.00801,
-        "percentile": 0.58433,
-        "date": "2026-12-19"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-863"
-      ],
-      "nvdStatus": "Awaiting Analysis",
-      "priority": "routine",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.0 8.8; requires local access or high privileges.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://security-advisory.acronis.com/advisories/SEC-12765"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-155117",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
-      "description": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
-      "kev": {
-        "dateAdded": "2026-12-18",
-        "dueDate": "2026-12-21",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "3.1",
-        "score": 7.8,
-        "severity": "HIGH",
-        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-        "attackVector": "LOCAL",
-        "privileges": "LOW",
-        "userInteraction": "NONE",
-        "source": "cve@mitre.org"
-      },
-      "epss": {
-        "score": 0.00601,
-        "percentile": 0.50332,
-        "date": "2026-12-19"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-426"
-      ],
-      "nvdStatus": "Deferred",
-      "priority": "routine",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 7.8; requires local access or high privileges.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    }
-  ],
+  "actions": [],
+  "cves": [],
   "overflow": 0,
   "campaigns": {
     "status": "not_covered",
@@ -836,22 +99,9 @@
   },
   "remediation": {
     "groups": {
-      "emergency": [
-        "CVE-2026-146888",
-        "CVE-2026-146868",
-        "CVE-2026-155111",
-        "CVE-2026-146879"
-      ],
-      "urgent": [
-        "CVE-2026-155112"
-      ],
-      "routine": [
-        "CVE-2026-152079",
-        "CVE-2026-146859",
-        "CVE-2026-146857",
-        "CVE-2026-152070",
-        "CVE-2026-155117"
-      ],
+      "emergency": [],
+      "urgent": [],
+      "routine": [],
       "monitor": []
     },
     "guidance": {
@@ -861,84 +111,28 @@
       "monitor": "Track for exploitation or scope changes."
     }
   },
-  "changes": [
-    {
-      "cve": "CVE-2026-146888",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-18."
-    },
-    {
-      "cve": "CVE-2026-146868",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-18."
-    },
-    {
-      "cve": "CVE-2026-155111",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-18."
-    },
-    {
-      "cve": "CVE-2026-146879",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-18."
-    },
-    {
-      "cve": "CVE-2026-155112",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-18."
-    },
-    {
-      "cve": "CVE-2026-152079",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-18."
-    },
-    {
-      "cve": "CVE-2026-146859",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-18."
-    },
-    {
-      "cve": "CVE-2026-146857",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-18."
-    },
-    {
-      "cve": "CVE-2026-152070",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-18."
-    },
-    {
-      "cve": "CVE-2026-155117",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-18."
-    },
-    {
-      "cve": "CVE-2026-142383",
-      "type": "epss_change",
-      "detail": "EPSS rose from 0.58 to 0.76 (score date 2026-12-19)."
-    }
-  ],
+  "changes": [],
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "version": "2026.12.18",
       "released": "2026-12-18T19:46:51.5617Z",
-      "fetchedAt": "2026-12-19T15:38:12Z",
+      "fetchedAt": "2026-12-20T15:53:51Z",
       "status": "ok"
     },
     {
       "name": "FIRST EPSS",
       "url": "https://www.first.org/epss/",
-      "fetchedAt": "2026-12-19T15:38:12Z",
+      "fetchedAt": "2026-12-20T15:53:51Z",
       "status": "ok",
       "note": "Probability estimate; not evidence of exploitation."
     },
     {
       "name": "NVD CVE API 2.0",
       "url": "https://nvd.nist.gov/",
-      "fetchedAt": "2026-12-19T15:38:12Z",
-      "status": "ok",
+      "fetchedAt": "2026-12-20T15:53:51Z",
+      "status": "no data",
       "note": "Enrichment can lag publication by days."
     }
   ],
@@ -953,11 +147,7 @@
       "Zero-days not yet in CISA KEV",
       "Vendor-specific fixed-version validation"
     ],
-    "unknownFields": [
-      "Affected versions",
-      "Exploit maturity",
-      "Fixed versions"
-    ],
+    "unknownFields": [],
     "editorial": {
       "present": false,
       "reviewedBy": null,
@@ -970,8 +160,8 @@
       "DAILY ENTERPRISE CYBERSECURITY",
       "THREAT INTELLIGENCE BRIEF"
     ],
-    "dateLabel": "Saturday, December 19, 2026",
-    "window": "Reporting window: December 18-19, 2026",
+    "dateLabel": "Sunday, December 20, 2026",
+    "window": "Reporting window: December 19-20, 2026",
     "prepared": "Automated edition, issued 7:00 AM ET",
     "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
     "sections": [
@@ -983,7 +173,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "The leading newly prioritized issue is **CVE-2026-146859 (Mitel MiCollab)**, a high OS command injection flaw; it is listed in CISA KEV on 2026-12-18 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-02. No fixed release is mapped in NVD data yet. **CVE-2026-155112 (Mitel MiCollab)** is another important newly highlighted issue; it is listed in CISA KEV on 2026-12-18 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-02."
+            "text": "The leading newly prioritized issue is **CVE-2026-152009 (CVE-2026-152009)**, a critical code injection flaw. Malicious exploitation was not confirmed by tracked sources. No fixed release is mapped in NVD data yet."
           },
           {
             "type": "table",
@@ -994,7 +184,7 @@
             "rows": [
               [
                 "Newly prioritized CVEs",
-                "13: Mitel MiCollab, Mitel MiCollab, Mitel MiCollab, Mitel MiCollab and MiVoice, Mitel MiCollab, Mitel MiCollab and 7 more"
+                "1: CVE-2026-152009"
               ],
               [
                 "Latest KEV baseline",
@@ -1002,25 +192,21 @@
               ],
               [
                 "New KEV additions",
-                "CVE-2026-146859 (Mitel MiCollab), CVE-2026-155112 (Mitel MiCollab), CVE-2026-146888 (Mitel MiCollab), CVE-2026-146868 (Mitel MiCollab and MiVoice), CVE-2026-146857 (Mitel MiCollab) and 5 more"
-              ],
-              [
-                "New zero-day / in-the-wild reports",
-                "CVE-2026-146859 (Mitel MiCollab), CVE-2026-155112 (Mitel MiCollab), CVE-2026-146888 (Mitel MiCollab) and CVE-2026-146868 (Mitel MiCollab and MiVoice)"
+                "None verified in reporting window"
               ],
               [
                 "Emergency candidates",
-                "7 newly highlighted: exposed Mitel MiCollab, exposed Mitel MiCollab, exposed Mitel MiCollab and exposed Mitel MiCollab and MiVoice"
+                "None newly highlighted"
               ],
               [
                 "Complete worldwide High/Critical count",
-                "Not established; 323 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+                "Not established; 5 High/Critical CVEs published to NVD in the window (NVD-scored only)"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**Top five actions:** (1) Isolate or patch exposed Mitel MiCollab (CVE-2026-146859); (2) isolate or patch exposed Mitel MiCollab (CVE-2026-155112); (3) isolate or patch exposed Mitel MiCollab (CVE-2026-146888); (4) close previously reported Microsoft Azure API Management (APIM), Ping Identity PingIDM, Ping Identity PingIDM and Project MONAI MONAI Label KEV exposure; (5) examine Mitel MiCollab hosts for unexpected child processes and outbound connections."
+            "text": "**Top five actions:** (1) Apply the vendor fix for CVE-2026-152009 (CVE-2026-152009); (2) close previously reported Project MONAI MONAI Label, Vates Xen Orchestra, N-able MailAssure and Idunno AntiCsrf KEV exposure; (3) validate remediation of Tribulant Software Newsletters CVE-2026-141047 and Booknetic Booknetic CVE-2026-138480; (4) examine CVE-2026-152009 hosts for unexpected child processes and outbound connections."
           }
         ]
       },
@@ -1032,7 +218,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "**CVE-2026-146859 - Mitel MiCollab OS command injection (CVSS 7.2).** A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; high-privileged authentication required; no user interaction required."
+            "text": "**CVE-2026-152009 - CVE-2026-152009 code injection (CVSS 9.4).** Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main server process after upload. An authenticated builder able to install a datasource plugin can cause its code to run with the server process's privileges, which may be root in the default container. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; high-privileged authentication required; no user interaction required."
           },
           {
             "type": "table",
@@ -1043,15 +229,15 @@
             "rows": [
               [
                 "EPSS / percentile",
-                "3.4% probability / 89th percentile (FIRST EPSS)"
+                "0.7% probability / 55th percentile (FIRST EPSS)"
               ],
               [
                 "CISA KEV",
-                "Listed 2026-12-18; federal due date 2026-12-21"
+                "Not listed in latest verified baseline"
               ],
               [
                 "Exploitation",
-                "Listed in CISA KEV on 2026-12-18 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-02; independently corroborated victim evidence not established"
+                "No malicious exploitation confirmed by tracked sources"
               ],
               [
                 "Public exploit",
@@ -1059,178 +245,9 @@
               ],
               [
                 "Mitigation",
-                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; monitor for exploitation"
               ]
             ]
-          },
-          {
-            "type": "p",
-            "text": "**CVE-2026-155112 - Mitel MiCollab OS command injection (CVSS 8.8).** A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; low-privileged authentication required; no user interaction required."
-          },
-          {
-            "type": "table",
-            "columns": [
-              "Field",
-              "Status"
-            ],
-            "rows": [
-              [
-                "EPSS / percentile",
-                "3.2% probability / 88th percentile (FIRST EPSS)"
-              ],
-              [
-                "CISA KEV",
-                "Listed 2026-12-18; federal due date 2026-12-21"
-              ],
-              [
-                "Exploitation",
-                "Listed in CISA KEV on 2026-12-18 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-02; independently corroborated victim evidence not established"
-              ],
-              [
-                "Public exploit",
-                "No public exploit or proof-of-concept identified in tracked sources"
-              ],
-              [
-                "Mitigation",
-                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "**CVE-2026-146888 - Mitel MiCollab OS command injection (CVSS 9).** A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
-          },
-          {
-            "type": "table",
-            "columns": [
-              "Field",
-              "Status"
-            ],
-            "rows": [
-              [
-                "EPSS / percentile",
-                "3.1% probability / 88th percentile (FIRST EPSS)"
-              ],
-              [
-                "CISA KEV",
-                "Listed 2026-12-18; federal due date 2026-12-21"
-              ],
-              [
-                "Exploitation",
-                "Listed in CISA KEV on 2026-12-18 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-02; independently corroborated victim evidence not established"
-              ],
-              [
-                "Public exploit",
-                "No public exploit or proof-of-concept identified in tracked sources"
-              ],
-              [
-                "Mitigation",
-                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "**CVE-2026-146868 - Mitel MiCollab and MiVoice unrestricted file upload (CVSS 9.9).** An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; low-privileged authentication required; no user interaction required."
-          },
-          {
-            "type": "table",
-            "columns": [
-              "Field",
-              "Status"
-            ],
-            "rows": [
-              [
-                "EPSS / percentile",
-                "2.1% probability / 82nd percentile (FIRST EPSS)"
-              ],
-              [
-                "CISA KEV",
-                "Listed 2026-12-18; federal due date 2026-12-21"
-              ],
-              [
-                "Exploitation",
-                "Listed in CISA KEV on 2026-12-18 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-02; independently corroborated victim evidence not established"
-              ],
-              [
-                "Public exploit",
-                "No public exploit or proof-of-concept identified in tracked sources"
-              ],
-              [
-                "Mitigation",
-                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "**CVE-2026-146857 - Mitel MiCollab SQL injection (CVSS 7.2).** A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; high-privileged authentication required; no user interaction required."
-          },
-          {
-            "type": "table",
-            "columns": [
-              "Field",
-              "Status"
-            ],
-            "rows": [
-              [
-                "EPSS / percentile",
-                "1.6% probability / 77th percentile (FIRST EPSS)"
-              ],
-              [
-                "CISA KEV",
-                "Listed 2026-12-18; federal due date 2026-12-21"
-              ],
-              [
-                "Exploitation",
-                "Listed in CISA KEV on 2026-12-18 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-02; independently corroborated victim evidence not established"
-              ],
-              [
-                "Public exploit",
-                "No public exploit or proof-of-concept identified in tracked sources"
-              ],
-              [
-                "Mitigation",
-                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "**CVE-2026-155111 - Mitel MiCollab remote code execution (CVSS 8.1).** A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
-          },
-          {
-            "type": "table",
-            "columns": [
-              "Field",
-              "Status"
-            ],
-            "rows": [
-              [
-                "EPSS / percentile",
-                "1.6% probability / 77th percentile (FIRST EPSS)"
-              ],
-              [
-                "CISA KEV",
-                "Listed 2026-12-18; federal due date 2026-12-21"
-              ],
-              [
-                "Exploitation",
-                "Listed in CISA KEV on 2026-12-18 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-02; independently corroborated victim evidence not established"
-              ],
-              [
-                "Public exploit",
-                "No public exploit or proof-of-concept identified in tracked sources"
-              ],
-              [
-                "Mitigation",
-                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Also prioritized: CVE-2026-146879 (Mitel MiCollab, emergency); CVE-2026-152079 (Acronis Backup, urgent); CVE-2026-152070 (Acronis Backup, urgent); CVE-2026-155117 (Mitel MiCollab, urgent); CVE-2026-155908 (Agenta, urgent); CVE-2026-155645 (Wrapper, urgent); CVE-2026-155121 (NuPoint Unified Messaging, urgent). Details are in the Vulnerability Validation catalog."
           }
         ]
       },
@@ -1242,15 +259,15 @@
         "blocks": [
           {
             "type": "p",
-            "text": "CVE-2026-146859 (Mitel MiCollab): listed in CISA KEV on 2026-12-18 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-02. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-155112 (Mitel MiCollab): listed in CISA KEV on 2026-12-18 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-02. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-146888 (Mitel MiCollab): listed in CISA KEV on 2026-12-18 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-02. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-146868 (Mitel MiCollab and MiVoice): listed in CISA KEV on 2026-12-18 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-02. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-146857 (Mitel MiCollab): listed in CISA KEV on 2026-12-18 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-02. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-155111 (Mitel MiCollab): listed in CISA KEV on 2026-12-18 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-02. No named actor, verified victim count or campaign is established in tracked sources. No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds."
+            "text": "No new zero-day or in-the-wild exploitation reports beyond CISA KEV were identified for newly prioritized CVEs in tracked sources (Google Project Zero, ENISA EUVD, VulnCheck KEV). No reliable campaign-specific IP addresses, hashes or domains were identified."
           },
           {
             "type": "p",
-            "text": "CISA added 10 vulnerabilities to the KEV catalog in the reporting window: Mitel MiCollab, Mitel MiCollab and MiVoice, Mitel MiCollab, Mitel MiCollab, Mitel MiCollab and Acronis Acronis Backup and others. The federal remediation deadline is **December 21, 2026** (latest January 1, 2027). This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+            "text": "No new CISA KEV additions were verified in the reporting window. The latest additions remain the 10 entries added December 18, 2026: Mitel MiCollab, Mitel MiCollab, Mitel MiCollab and MiVoice, Mitel MiCollab, Mitel MiCollab and Acronis Acronis Backup. The federal remediation deadline for those entries is **December 21, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
           },
           {
             "type": "p",
-            "text": "**Defensive hunting:** for Mitel MiCollab (CVE-2026-146859), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Mitel MiCollab (CVE-2026-155112), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Mitel MiCollab (CVE-2026-146888), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Mitel MiCollab and MiVoice (CVE-2026-146868), inspect unexpected file writes outside the application's data directories, new web-accessible files, modified application code, altered SSH authorized_keys files and suspicious scheduled jobs."
+            "text": "**Defensive hunting:** for CVE-2026-152009 (CVE-2026-152009), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host."
           }
         ]
       },
@@ -1269,31 +286,31 @@
             "rows": [
               [
                 "Healthcare / medical imaging",
-                "Possible Mitel MiCollab and Mitel MiCollab and MiVoice exposure; targeting unknown"
+                "Possible CVE-2026-152009 exposure; targeting unknown"
               ],
               [
                 "Education / research",
-                "Possible Mitel MiCollab and Mitel MiCollab and MiVoice exposure; targeting unknown"
+                "Possible CVE-2026-152009 exposure; targeting unknown"
               ],
               [
                 "Technology / software",
-                "Potential Mitel MiCollab and Mitel MiCollab and MiVoice dependency exposure"
+                "Potential CVE-2026-152009 dependency exposure"
               ],
               [
                 "Government / defense",
-                "Possible Mitel MiCollab and Mitel MiCollab and MiVoice exposure; no new sector-specific targeting confirmed"
+                "Possible CVE-2026-152009 exposure; no new sector-specific targeting confirmed"
               ],
               [
                 "Financial services",
-                "Possible Mitel MiCollab and Mitel MiCollab and MiVoice exposure; targeting unknown"
+                "Possible CVE-2026-152009 exposure; targeting unknown"
               ],
               [
                 "Manufacturing / energy / utilities",
-                "Possible Mitel MiCollab and Mitel MiCollab and MiVoice exposure; targeting unknown"
+                "Possible CVE-2026-152009 exposure; targeting unknown"
               ],
               [
                 "Retail / transportation",
-                "Possible Mitel MiCollab and Mitel MiCollab and MiVoice exposure; targeting unknown"
+                "Possible CVE-2026-152009 exposure; targeting unknown"
               ]
             ]
           },
@@ -1317,34 +334,14 @@
             ],
             "rows": [
               [
-                "Mitel MiCollab operators",
-                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
-              ],
-              [
-                "Mitel MiCollab operators",
-                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
-              ],
-              [
-                "Mitel MiCollab operators",
-                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
-              ],
-              [
-                "Mitel MiCollab and MiVoice operators",
-                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
-              ],
-              [
-                "Mitel MiCollab operators",
-                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
-              ],
-              [
-                "Mitel MiCollab operators",
-                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+                "CVE-2026-152009 operators",
+                "No confirmed malicious exploitation or attribution."
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Mitel MiCollab, Mitel MiCollab, Mitel MiCollab and Mitel MiCollab and MiVoice services. These mappings support defensive detection and do not establish actor attribution."
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed CVE-2026-152009 services. These mappings support defensive detection and do not establish actor attribution."
           }
         ]
       },
@@ -1362,36 +359,6 @@
               "Suggested window"
             ],
             "rows": [
-              [
-                "Emergency",
-                "Mitel MiCollab (CVE-2026-146859) reachable from untrusted networks",
-                "Isolate immediately; investigate and mitigate within 24 hours"
-              ],
-              [
-                "Emergency",
-                "Mitel MiCollab (CVE-2026-155112) reachable from untrusted networks",
-                "Isolate immediately; investigate and mitigate within 24 hours"
-              ],
-              [
-                "Emergency",
-                "Mitel MiCollab (CVE-2026-146888) reachable from untrusted networks",
-                "Isolate immediately; investigate and mitigate within 24 hours"
-              ],
-              [
-                "Emergency",
-                "Mitel MiCollab and MiVoice (CVE-2026-146868) reachable from untrusted networks",
-                "Isolate immediately; investigate and mitigate within 24 hours"
-              ],
-              [
-                "Emergency",
-                "Mitel MiCollab (CVE-2026-146857) reachable from untrusted networks",
-                "Isolate immediately; investigate and mitigate within 24 hours"
-              ],
-              [
-                "Emergency",
-                "Mitel MiCollab (CVE-2026-155111) reachable from untrusted networks",
-                "Isolate immediately; investigate and mitigate within 24 hours"
-              ],
               [
                 "Emergency",
                 "Unremediated confirmed-exploited ADOdb, Acronis Backup, Adobe Experience Manager, Apache HTTP Server or Apache Tomcat exposure",
@@ -1429,6 +396,26 @@
             ],
             "rows": [
               [
+                "Acronis Backup CVE-2026-152079",
+                "No significant new development established since December 19"
+              ],
+              [
+                "Acronis Backup CVE-2026-152070",
+                "No significant new development established since December 19"
+              ],
+              [
+                "Agenta CVE-2026-155908",
+                "No significant new development established since December 19"
+              ],
+              [
+                "Wrapper CVE-2026-155645",
+                "No significant new development established since December 19"
+              ],
+              [
+                "NuPoint Unified Messaging CVE-2026-155121",
+                "Public exploit code now referenced"
+              ],
+              [
                 "Drupal Core CVE-2026-154269",
                 "No significant new development established since December 18"
               ],
@@ -1438,35 +425,15 @@
               ],
               [
                 "Ping Identity PingAM CVE-2026-133146",
-                "No significant new development established since December 18"
+                "Public exploit code now referenced"
               ],
               [
                 "Mitel MiCollab and MiVoice CVE-2026-146868",
-                "Added to CISA KEV on 2026-12-18; exploitation now reported by ENISA EUVD"
+                "No significant new development established since December 18"
               ],
               [
                 "Mitel MiCollab CVE-2026-146888",
-                "Added to CISA KEV on 2026-12-18; exploitation now reported by ENISA EUVD"
-              ],
-              [
-                "Mitel MiCollab CVE-2026-155112",
-                "Added to CISA KEV on 2026-12-18; exploitation now reported by ENISA EUVD"
-              ],
-              [
-                "Mitel MiCollab CVE-2026-155111",
-                "Added to CISA KEV on 2026-12-18; exploitation now reported by ENISA EUVD"
-              ],
-              [
-                "Mitel MiCollab CVE-2026-146857",
-                "Added to CISA KEV on 2026-12-18; exploitation now reported by ENISA EUVD"
-              ],
-              [
-                "Mitel MiCollab CVE-2026-146859",
-                "Added to CISA KEV on 2026-12-18; exploitation now reported by ENISA EUVD"
-              ],
-              [
-                "Mitel MiCollab CVE-2026-146879",
-                "Added to CISA KEV on 2026-12-18; exploitation now reported by ENISA EUVD"
+                "Public exploit code now referenced"
               ]
             ]
           }
@@ -1475,28 +442,8 @@
     ],
     "references": [
       {
-        "label": "CVE-2026-146859 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
-      },
-      {
-        "label": "CVE-2026-155112 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
-      },
-      {
-        "label": "CVE-2026-146888 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
-      },
-      {
-        "label": "CVE-2026-146868 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
-      },
-      {
-        "label": "CVE-2026-146857 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
-      },
-      {
-        "label": "CVE-2026-155111 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+        "label": "CVE-2026-152009 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152009"
       },
       {
         "label": "CISA KEV catalog",
@@ -1507,23 +454,11 @@
         "url": "https://www.first.org/epss/"
       }
     ],
-    "footer": "Enterprise Cyber Threat Intelligence | 19 Dec 2026",
+    "footer": "Enterprise Cyber Threat Intelligence | 20 Dec 2026",
     "reviewedBy": null,
-    "generatedAt": "2026-12-19T15:41:35Z",
+    "generatedAt": "2026-12-20T15:55:26Z",
     "prioritized": [
-      "CVE-2026-146859",
-      "CVE-2026-155112",
-      "CVE-2026-146888",
-      "CVE-2026-146868",
-      "CVE-2026-146857",
-      "CVE-2026-155111",
-      "CVE-2026-146879",
-      "CVE-2026-152079",
-      "CVE-2026-152070",
-      "CVE-2026-155117",
-      "CVE-2026-155908",
-      "CVE-2026-155645",
-      "CVE-2026-155121"
+      "CVE-2026-152009"
     ]
   }
 }
