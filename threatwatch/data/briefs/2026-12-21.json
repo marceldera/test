@@ -1,0 +1,586 @@
+{
+  "schemaVersion": 1,
+  "edition": "2026-12-21",
+  "publishedAt": "2026-12-21T19:59:06Z",
+  "window": {
+    "start": "2026-12-20T15:53:51Z",
+    "end": "2026-12-21T19:59:06Z",
+    "note": "KEV additions not present in the previous edition’s catalog snapshot."
+  },
+  "executive": {
+    "summary": "CISA published no new Known Exploited Vulnerabilities since the previous edition. That does not mean no new threats emerged — KEV is one confirmed-exploitation source, and campaigns or zero-days outside it are not covered by today’s automated feeds.",
+    "summarySource": "generated",
+    "counts": {
+      "kevAdded": 0,
+      "kevRansomware": 0,
+      "emergency": 0,
+      "urgent": 0,
+      "criticalHigh": 0,
+      "materialChanges": 0,
+      "kevTotal": 1861
+    },
+    "developments": []
+  },
+  "kevLatest": {
+    "date": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "catalogVersion": "2026.12.18",
+    "released": "2026-12-18T19:46:51.5617Z",
+    "items": [
+      {
+        "cve": "CVE-2026-146857",
+        "vendor": "Mitel",
+        "product": "MiCollab"
+      },
+      {
+        "cve": "CVE-2026-146859",
+        "vendor": "Mitel",
+        "product": "MiCollab"
+      },
+      {
+        "cve": "CVE-2026-146868",
+        "vendor": "Mitel",
+        "product": "MiCollab and MiVoice"
+      },
+      {
+        "cve": "CVE-2026-146879",
+        "vendor": "Mitel",
+        "product": "MiCollab"
+      },
+      {
+        "cve": "CVE-2026-146888",
+        "vendor": "Mitel",
+        "product": "MiCollab"
+      },
+      {
+        "cve": "CVE-2026-152070",
+        "vendor": "Acronis",
+        "product": "Acronis Backup"
+      },
+      {
+        "cve": "CVE-2026-152079",
+        "vendor": "Acronis",
+        "product": "Acronis Backup"
+      },
+      {
+        "cve": "CVE-2026-155111",
+        "vendor": "Mitel",
+        "product": "MiCollab"
+      },
+      {
+        "cve": "CVE-2026-155112",
+        "vendor": "Mitel",
+        "product": "MiCollab"
+      },
+      {
+        "cve": "CVE-2026-155117",
+        "vendor": "Mitel",
+        "product": "MiCollab"
+      }
+    ]
+  },
+  "actions": [],
+  "cves": [],
+  "overflow": 0,
+  "campaigns": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "industries": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "actors": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "remediation": {
+    "groups": {
+      "emergency": [],
+      "urgent": [],
+      "routine": [],
+      "monitor": []
+    },
+    "guidance": {
+      "emergency": "Mitigate exposed instances within 24–72 hours (guidance, not policy).",
+      "urgent": "Remediate within the CISA due date or your next emergency change window.",
+      "routine": "Remediate in the normal patch cycle; prerequisites limit exposure.",
+      "monitor": "Track for exploitation or scope changes."
+    }
+  },
+  "changes": [],
+  "sources": [
+    {
+      "name": "CISA Known Exploited Vulnerabilities",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "version": "2026.12.18",
+      "released": "2026-12-18T19:46:51.5617Z",
+      "fetchedAt": "2026-12-21T19:59:06Z",
+      "status": "ok"
+    },
+    {
+      "name": "FIRST EPSS",
+      "url": "https://www.first.org/epss/",
+      "fetchedAt": "2026-12-21T19:59:06Z",
+      "status": "ok",
+      "note": "Probability estimate; not evidence of exploitation."
+    },
+    {
+      "name": "NVD CVE API 2.0",
+      "url": "https://nvd.nist.gov/",
+      "fetchedAt": "2026-12-21T19:59:06Z",
+      "status": "no data",
+      "note": "Enrichment can lag publication by days."
+    }
+  ],
+  "coverage": {
+    "covered": [
+      "CISA KEV additions",
+      "FIRST EPSS",
+      "NVD CVSS and references"
+    ],
+    "notCovered": [
+      "Campaign, threat actor and industry analysis (requires reviewed editorial input)",
+      "Zero-days not yet in CISA KEV",
+      "Vendor-specific fixed-version validation"
+    ],
+    "unknownFields": [],
+    "editorial": {
+      "present": false,
+      "reviewedBy": null,
+      "reviewedAt": null
+    }
+  },
+  "report": {
+    "version": 1,
+    "title": [
+      "DAILY ENTERPRISE CYBERSECURITY",
+      "THREAT INTELLIGENCE BRIEF"
+    ],
+    "dateLabel": "Monday, December 21, 2026",
+    "window": "Reporting window: December 20-21, 2026",
+    "prepared": "Automated edition, issued 7:00 AM ET",
+    "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
+    "sections": [
+      {
+        "id": "summary",
+        "num": 1,
+        "title": "Executive Intelligence Summary",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The leading newly prioritized issue is **CVE-2026-156441 (Squarebox)**, a critical missing authentication flaw; it is described in its CVE record as exploited in the wild (not yet corroborated by CISA KEV, Project Zero, EUVD or VulnCheck). No fixed release is mapped in NVD data yet. **CVE-2026-156442 (Squarebox)** is another important newly highlighted issue; it is described in its CVE record as exploited in the wild (not yet corroborated by CISA KEV, Project Zero, EUVD or VulnCheck)."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Metric",
+              "Assessment"
+            ],
+            "rows": [
+              [
+                "Newly prioritized CVEs",
+                "5: Squarebox, Squarebox, LoginController, Lambda and Kerberos 5"
+              ],
+              [
+                "Latest KEV baseline",
+                "1,861 (catalog version 2026.12.18, released 2026-12-18)"
+              ],
+              [
+                "New KEV additions",
+                "None verified in reporting window"
+              ],
+              [
+                "New zero-day / in-the-wild reports",
+                "CVE-2026-156441 (Squarebox) and CVE-2026-156442 (Squarebox)"
+              ],
+              [
+                "Emergency candidates",
+                "2 newly highlighted: exposed Squarebox and exposed Squarebox"
+              ],
+              [
+                "Complete worldwide High/Critical count",
+                "Not established; 435 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**Top five actions:** (1) Isolate or patch exposed Squarebox (CVE-2026-156441); (2) isolate or patch exposed Squarebox (CVE-2026-156442); (3) apply the vendor fix for LoginController (CVE-2026-156125); (4) close previously reported Microsoft Exchange Server, Vates Xen Orchestra, N-able MailAssure and Project MONAI MONAI Label KEV exposure; (5) examine Squarebox hosts for unauthorized administrative access and configuration changes."
+          }
+        ]
+      },
+      {
+        "id": "critical",
+        "num": 2,
+        "title": "Critical Vulnerability Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**CVE-2026-156441 - Squarebox missing authentication (CVSS 9.1).** Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "0.6% probability / 50th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Not listed in latest verified baseline"
+              ],
+              [
+                "Exploitation",
+                "Described in its CVE record as exploited in the wild (not yet corroborated by CISA KEV, Project Zero, EUVD or VulnCheck); independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; investigate for signs of prior compromise"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-156442 - Squarebox SQL injection (CVSS 7.7).** Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; high-privileged authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "0.5% probability / 41st percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Not listed in latest verified baseline"
+              ],
+              [
+                "Exploitation",
+                "Described in its CVE record as exploited in the wild (not yet corroborated by CISA KEV, Project Zero, EUVD or VulnCheck); independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; investigate for signs of prior compromise"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-156125 - LoginController authentication bypass (CVSS 9.3).** Grokability Snipe-IT before 8.8.1 contains an authentication bypass vulnerability in LoginController::loginViaRemoteUser that allows unauthenticated attackers to log in as any user by spoofing HTTP headers. When login_remote_user_header_name is set to an HTTP_-prefixed value, attackers can send the matching header on GET /login to hijack superuser sessions without MFA or audit logging. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 1.7% probability / 78th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-156317 - Lambda arbitrary file write (CVSS 9.3).** Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem. Attackers can call CreateFunction or UpdateFunctionCode with Code.S3Bucket set to hot-reload and an absolute host path in Code.S3Key to bind-mount it at /var/task, reading host files and writing them before 2.2.0. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 0.9% probability / 62nd percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-155441 - Kerberos 5 vulnerability (CVSS 9.9).** In MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an invalid pointer during a password-change request. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; low-privileged authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 0.9% probability / 61st percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; monitor for exploitation."
+          }
+        ]
+      },
+      {
+        "id": "exploitation",
+        "num": 3,
+        "title": "Active Exploitation and Threat Campaigns",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "No new zero-day or in-the-wild exploitation reports beyond CISA KEV were identified for newly prioritized CVEs in tracked sources (Google Project Zero, ENISA EUVD, VulnCheck KEV). No reliable campaign-specific IP addresses, hashes or domains were identified."
+          },
+          {
+            "type": "p",
+            "text": "No new CISA KEV additions were verified in the reporting window. The latest additions remain the 10 entries added December 18, 2026: Mitel MiCollab, Mitel MiCollab, Mitel MiCollab and MiVoice, Mitel MiCollab, Mitel MiCollab and Acronis Acronis Backup. The federal remediation deadline for those entries is **December 21, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+          },
+          {
+            "type": "p",
+            "text": "**Defensive hunting:** for Squarebox (CVE-2026-156441), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for Squarebox (CVE-2026-156442), review database errors and anomalous queries originating from the application; for LoginController (CVE-2026-156125), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for Lambda (CVE-2026-156317), inspect unexpected file writes outside the application's data directories, new web-accessible files, modified application code, altered SSH authorized_keys files and suspicious scheduled jobs."
+          }
+        ]
+      },
+      {
+        "id": "industry",
+        "num": 4,
+        "title": "Industry and Market Threat Landscape",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Industry / market",
+              "Observed activity vs. possible exposure"
+            ],
+            "rows": [
+              [
+                "Healthcare / medical imaging",
+                "Possible Kerberos 5, Lambda and LoginController exposure; targeting unknown"
+              ],
+              [
+                "Education / research",
+                "Possible Kerberos 5, Lambda and LoginController exposure; targeting unknown"
+              ],
+              [
+                "Technology / software",
+                "Potential Kerberos 5, Lambda, LoginController and Squarebox dependency exposure"
+              ],
+              [
+                "Government / defense",
+                "Possible Kerberos 5, Lambda and LoginController exposure; no new sector-specific targeting confirmed"
+              ],
+              [
+                "Financial services",
+                "Possible Kerberos 5, Lambda and LoginController exposure; targeting unknown"
+              ],
+              [
+                "Manufacturing / energy / utilities",
+                "Possible Kerberos 5, Lambda and LoginController exposure; targeting unknown"
+              ],
+              [
+                "Retail / transportation",
+                "Possible Kerberos 5, Lambda and LoginController exposure; targeting unknown"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Geography and organization-size targeting were not reliably established. Product use indicates possible exposure, not observed attacker selection."
+          }
+        ]
+      },
+      {
+        "id": "actors",
+        "num": 5,
+        "title": "Threat Actor Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Actor / cluster",
+              "Attribution and activity"
+            ],
+            "rows": [
+              [
+                "Squarebox operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "Squarebox operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "LoginController operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "Lambda operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "Kerberos 5 operators",
+                "No confirmed malicious exploitation or attribution."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Squarebox, Squarebox, LoginController and Lambda services. These mappings support defensive detection and do not establish actor attribution."
+          }
+        ]
+      },
+      {
+        "id": "remediation",
+        "num": 6,
+        "title": "Enterprise Risk and Remediation Decisions",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Priority",
+              "Scenario",
+              "Suggested window"
+            ],
+            "rows": [
+              [
+                "Emergency",
+                "Squarebox (CVE-2026-156441) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "Squarebox (CVE-2026-156442) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "Unremediated confirmed-exploited ADOdb, Acronis Backup, Adobe Experience Manager, Apache HTTP Server or Apache Tomcat exposure",
+                "Immediate containment and applicable forensic triage"
+              ],
+              [
+                "Urgent",
+                "Vulnerable LoginController (CVE-2026-156125)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Lambda (CVE-2026-156317)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Kerberos 5 (CVE-2026-155441)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Routine",
+                "Affected but effectively restricted software",
+                "Controlled maintenance window"
+              ],
+              [
+                "Monitor",
+                "Verified fixed or nonaffected software",
+                "Watch for material new evidence"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Response windows are recommendations, not mandatory policy. No organization-specific exposure, compromise, asset criticality or patch status was established."
+          }
+        ]
+      },
+      {
+        "id": "changes",
+        "num": 7,
+        "title": "Significant Changes to Previously Reported Issues",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Issue",
+              "Material development"
+            ],
+            "rows": [
+              [
+                "CVE-2026-152009 CVE-2026-152009",
+                "No significant new development established since December 20"
+              ],
+              [
+                "Acronis Backup CVE-2026-152079",
+                "Fixed-version or patch reference added"
+              ],
+              [
+                "Acronis Backup CVE-2026-152070",
+                "Public exploit code now referenced; fixed-version or patch reference added"
+              ],
+              [
+                "Agenta CVE-2026-155908",
+                "No significant new development established since December 19"
+              ],
+              [
+                "Wrapper CVE-2026-155645",
+                "No significant new development established since December 19"
+              ],
+              [
+                "NuPoint Unified Messaging CVE-2026-155121",
+                "No significant new development established since December 19"
+              ],
+              [
+                "Drupal Core CVE-2026-154269",
+                "No significant new development established since December 18"
+              ],
+              [
+                "Barracuda Networks Email Security Gateway (ESG) CVE-2026-151754",
+                "No significant new development established since December 18"
+              ],
+              [
+                "Ping Identity PingAM CVE-2026-133146",
+                "No significant new development established since December 18"
+              ],
+              [
+                "Mitel MiCollab and MiVoice CVE-2026-146868",
+                "Public exploit code now referenced; fixed-version or patch reference added"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "CVE-2026-156441 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+      },
+      {
+        "label": "CVE-2026-156442 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+      },
+      {
+        "label": "CVE-2026-156125 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156125"
+      },
+      {
+        "label": "CVE-2026-156317 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156317"
+      },
+      {
+        "label": "CVE-2026-155441 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155441"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "FIRST EPSS",
+        "url": "https://www.first.org/epss/"
+      }
+    ],
+    "footer": "Enterprise Cyber Threat Intelligence | 21 Dec 2026",
+    "reviewedBy": null,
+    "generatedAt": "2026-12-21T20:01:52Z",
+    "prioritized": [
+      "CVE-2026-156441",
+      "CVE-2026-156442",
+      "CVE-2026-156125",
+      "CVE-2026-156317",
+      "CVE-2026-155441"
+    ]
+  }
+}

@@ -220,7 +220,7 @@
         "type": "auxiliary",
         "rank": "normal",
         "check": false,
-        "disclosed": null,
+        "disclosed": "2010-04-26",
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/sap/sap_icm_urlscan.rb"
       },
       {
@@ -388,7 +388,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/sap/cve_2020_6287_ws_add_user.rb"
       }
     ],
-    "CVE-2017-0146": [
+    "CVE-2017-0147": [
       {
         "name": "MS17-010 EternalRomance/EternalSynergy/EternalChampion SMB Remote Windows Command Execution",
         "module": "auxiliary/admin/smb/ms17_010_command",
@@ -435,7 +435,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/smb/smb_doublepulsar_rce.rb"
       }
     ],
-    "CVE-2017-0147": [
+    "CVE-2017-0146": [
       {
         "name": "MS17-010 EternalRomance/EternalSynergy/EternalChampion SMB Remote Windows Command Execution",
         "module": "auxiliary/admin/smb/ms17_010_command",
@@ -922,17 +922,6 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/gather/pulse_secure_file_disclosure.rb"
       }
     ],
-    "CVE-2019-7195": [
-      {
-        "name": "QNAP QTS and Photo Station Local File Inclusion",
-        "module": "auxiliary/gather/qnap_lfi",
-        "type": "auxiliary",
-        "rank": "normal",
-        "check": true,
-        "disclosed": "2019-11-25",
-        "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/gather/qnap_lfi.rb"
-      }
-    ],
     "CVE-2019-7194": [
       {
         "name": "QNAP QTS and Photo Station Local File Inclusion",
@@ -945,6 +934,17 @@
       }
     ],
     "CVE-2019-7192": [
+      {
+        "name": "QNAP QTS and Photo Station Local File Inclusion",
+        "module": "auxiliary/gather/qnap_lfi",
+        "type": "auxiliary",
+        "rank": "normal",
+        "check": true,
+        "disclosed": "2019-11-25",
+        "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/gather/qnap_lfi.rb"
+      }
+    ],
+    "CVE-2019-7195": [
       {
         "name": "QNAP QTS and Photo Station Local File Inclusion",
         "module": "auxiliary/gather/qnap_lfi",
@@ -1094,35 +1094,6 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/apache_flink_jobmanager_traversal.rb"
       }
     ],
-    "CVE-2014-6278": [
-      {
-        "name": "Apache mod_cgi Bash Environment Variable Injection (Shellshock) Scanner",
-        "module": "auxiliary/scanner/http/apache_mod_cgi_bash_env",
-        "type": "auxiliary",
-        "rank": "normal",
-        "check": true,
-        "disclosed": "2014-09-24",
-        "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/apache_mod_cgi_bash_env.rb"
-      },
-      {
-        "name": "Apache mod_cgi Bash Environment Variable Code Injection (Shellshock)",
-        "module": "exploit/multi/http/apache_mod_cgi_bash_env_exec",
-        "type": "exploit",
-        "rank": "excellent",
-        "check": true,
-        "disclosed": "2014-09-24",
-        "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/apache_mod_cgi_bash_env_exec.rb"
-      },
-      {
-        "name": "CUPS Filter Bash Environment Variable Code Injection (Shellshock)",
-        "module": "exploit/multi/http/cups_bash_env_exec",
-        "type": "exploit",
-        "rank": "excellent",
-        "check": true,
-        "disclosed": "2014-09-24",
-        "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/cups_bash_env_exec.rb"
-      }
-    ],
     "CVE-2014-6271": [
       {
         "name": "Apache mod_cgi Bash Environment Variable Injection (Shellshock) Scanner",
@@ -1213,6 +1184,35 @@
         "check": false,
         "disclosed": "2014-09-24",
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/smtp/qmail_bash_env_exec.rb"
+      }
+    ],
+    "CVE-2014-6278": [
+      {
+        "name": "Apache mod_cgi Bash Environment Variable Injection (Shellshock) Scanner",
+        "module": "auxiliary/scanner/http/apache_mod_cgi_bash_env",
+        "type": "auxiliary",
+        "rank": "normal",
+        "check": true,
+        "disclosed": "2014-09-24",
+        "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/apache_mod_cgi_bash_env.rb"
+      },
+      {
+        "name": "Apache mod_cgi Bash Environment Variable Code Injection (Shellshock)",
+        "module": "exploit/multi/http/apache_mod_cgi_bash_env_exec",
+        "type": "exploit",
+        "rank": "excellent",
+        "check": true,
+        "disclosed": "2014-09-24",
+        "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/apache_mod_cgi_bash_env_exec.rb"
+      },
+      {
+        "name": "CUPS Filter Bash Environment Variable Code Injection (Shellshock)",
+        "module": "exploit/multi/http/cups_bash_env_exec",
+        "type": "exploit",
+        "rank": "excellent",
+        "check": true,
+        "disclosed": "2014-09-24",
+        "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/cups_bash_env_exec.rb"
       }
     ],
     "CVE-2026-119618": [
@@ -1363,7 +1363,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/intel_amt_digest_bypass.rb"
       }
     ],
-    "CVE-2010-1428": [
+    "CVE-2017-12149": [
       {
         "name": "JBoss Vulnerability Scanner",
         "module": "auxiliary/scanner/http/jboss_vulnscan",
@@ -1374,7 +1374,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/jboss_vulnscan.rb"
       }
     ],
-    "CVE-2017-12149": [
+    "CVE-2010-1428": [
       {
         "name": "JBoss Vulnerability Scanner",
         "module": "auxiliary/scanner/http/jboss_vulnscan",
@@ -1405,6 +1405,17 @@
         "check": true,
         "disclosed": "2026-04-20",
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/litellm_proxy_sqli.rb"
+      }
+    ],
+    "CVE-2021-45046": [
+      {
+        "name": "Log4Shell HTTP Scanner",
+        "module": "auxiliary/scanner/http/log4shell_scanner",
+        "type": "auxiliary",
+        "rank": "normal",
+        "check": false,
+        "disclosed": "2021-12-09",
+        "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/log4shell_scanner.rb"
       }
     ],
     "CVE-2021-44228": [
@@ -1452,17 +1463,6 @@
         "check": true,
         "disclosed": "2021-12-09",
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/vmware_vcenter_log4shell.rb"
-      }
-    ],
-    "CVE-2021-45046": [
-      {
-        "name": "Log4Shell HTTP Scanner",
-        "module": "auxiliary/scanner/http/log4shell_scanner",
-        "type": "auxiliary",
-        "rank": "normal",
-        "check": false,
-        "disclosed": "2021-12-09",
-        "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/log4shell_scanner.rb"
       }
     ],
     "CVE-2019-15949": [
@@ -1693,7 +1693,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/smb/smb_doublepulsar_rce.rb"
       }
     ],
-    "CVE-2017-0148": [
+    "CVE-2017-0144": [
       {
         "name": "MS17-010 SMB RCE Detection",
         "module": "auxiliary/scanner/smb/smb_ms17_010",
@@ -1722,7 +1722,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/smb/smb_doublepulsar_rce.rb"
       }
     ],
-    "CVE-2017-0144": [
+    "CVE-2017-0148": [
       {
         "name": "MS17-010 SMB RCE Detection",
         "module": "auxiliary/scanner/smb/smb_ms17_010",
@@ -1826,7 +1826,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/apple_ios/browser/webkit_trident.rb"
       }
     ],
-    "CVE-2016-4656": [
+    "CVE-2016-4657": [
       {
         "name": "WebKit not_number defineProperties UAF",
         "module": "exploit/apple_ios/browser/webkit_trident",
@@ -1837,7 +1837,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/apple_ios/browser/webkit_trident.rb"
       }
     ],
-    "CVE-2016-4657": [
+    "CVE-2016-4656": [
       {
         "name": "WebKit not_number defineProperties UAF",
         "module": "exploit/apple_ios/browser/webkit_trident",
@@ -1870,7 +1870,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/freebsd/http/citrix_netscaler_cve_2026_88771.rb"
       }
     ],
-    "CVE-2026-88772": [
+    "CVE-2026-88771": [
       {
         "name": "Citrix NetScaler Unauthenticated Login Log Command Injection (CVE-2026-88771)",
         "module": "exploit/freebsd/http/citrix_netscaler_cve_2026_88771",
@@ -1881,7 +1881,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/freebsd/http/citrix_netscaler_cve_2026_88771.rb"
       }
     ],
-    "CVE-2026-88771": [
+    "CVE-2026-88772": [
       {
         "name": "Citrix NetScaler Unauthenticated Login Log Command Injection (CVE-2026-88771)",
         "module": "exploit/freebsd/http/citrix_netscaler_cve_2026_88771",
@@ -2055,7 +2055,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/cisco_fmc_auth_bypass_rce.rb"
       }
     ],
-    "CVE-2021-1497": [
+    "CVE-2021-1498": [
       {
         "name": "Cisco HyperFlex HX Data Platform Command Execution",
         "module": "exploit/linux/http/cisco_hyperflex_hx_data_platform_cmd_exec",
@@ -2066,7 +2066,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/cisco_hyperflex_hx_data_platform_cmd_exec.rb"
       }
     ],
-    "CVE-2021-1498": [
+    "CVE-2021-1497": [
       {
         "name": "Cisco HyperFlex HX Data Platform Command Execution",
         "module": "exploit/linux/http/cisco_hyperflex_hx_data_platform_cmd_exec",
@@ -2143,7 +2143,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/craftcms_preauth_rce_cve_2025_32432.rb"
       }
     ],
-    "CVE-2026-109618": [
+    "CVE-2026-109619": [
       {
         "name": "PHP Apache mod_php OOM and Session UAF RCE (PHP2Shell)",
         "module": "exploit/linux/http/cve_2026_109618",
@@ -2154,7 +2154,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/cve_2026_109618.rb"
       }
     ],
-    "CVE-2026-109619": [
+    "CVE-2026-109618": [
       {
         "name": "PHP Apache mod_php OOM and Session UAF RCE (PHP2Shell)",
         "module": "exploit/linux/http/cve_2026_109618",
@@ -2394,6 +2394,17 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/ibm_drm_rce.rb"
       }
     ],
+    "CVE-2023-46805": [
+      {
+        "name": "Ivanti Connect Secure Unauthenticated Remote Code Execution",
+        "module": "exploit/linux/http/ivanti_connect_secure_rce_cve_2023_46805",
+        "type": "exploit",
+        "rank": "excellent",
+        "check": true,
+        "disclosed": "2024-01-10",
+        "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/ivanti_connect_secure_rce_cve_2023_46805.rb"
+      }
+    ],
     "CVE-2024-21887": [
       {
         "name": "Ivanti Connect Secure Unauthenticated Remote Code Execution",
@@ -2412,17 +2423,6 @@
         "check": true,
         "disclosed": "2024-01-31",
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/ivanti_connect_secure_rce_cve_2024_21893.rb"
-      }
-    ],
-    "CVE-2023-46805": [
-      {
-        "name": "Ivanti Connect Secure Unauthenticated Remote Code Execution",
-        "module": "exploit/linux/http/ivanti_connect_secure_rce_cve_2023_46805",
-        "type": "exploit",
-        "rank": "excellent",
-        "check": true,
-        "disclosed": "2024-01-10",
-        "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/ivanti_connect_secure_rce_cve_2023_46805.rb"
       }
     ],
     "CVE-2024-21893": [
@@ -2568,7 +2568,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/nable_ncentral_unauth_rce_cve_2026_86218.rb"
       }
     ],
-    "CVE-2021-25296": [
+    "CVE-2021-25298": [
       {
         "name": "Nagios XI 5.5.6 to 5.7.5 - ConfigWizards Authenticated Remote Code Exection",
         "module": "exploit/linux/http/nagios_xi_configwizards_authenticated_rce",
@@ -2590,7 +2590,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/nagios_xi_configwizards_authenticated_rce.rb"
       }
     ],
-    "CVE-2021-25298": [
+    "CVE-2021-25296": [
       {
         "name": "Nagios XI 5.5.6 to 5.7.5 - ConfigWizards Authenticated Remote Code Exection",
         "module": "exploit/linux/http/nagios_xi_configwizards_authenticated_rce",
@@ -2797,7 +2797,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/saltstack_salt_api_cmd_exec.rb"
       }
     ],
-    "CVE-2026-83549": [
+    "CVE-2026-83548": [
       {
         "name": "SonicWall SMA1000 WorkPlace SSRF to Root Remote Code Execution",
         "module": "exploit/linux/http/sonicwall_sma1000_couchdb_rce",
@@ -2808,7 +2808,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/sonicwall_sma1000_couchdb_rce.rb"
       }
     ],
-    "CVE-2026-83548": [
+    "CVE-2026-83549": [
       {
         "name": "SonicWall SMA1000 WorkPlace SSRF to Root Remote Code Execution",
         "module": "exploit/linux/http/sonicwall_sma1000_couchdb_rce",
@@ -3017,17 +3017,6 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/zimbra_cpio_cve_2022_41352.rb"
       }
     ],
-    "CVE-2022-27925": [
-      {
-        "name": "Zip Path Traversal in Zimbra (mboximport) (CVE-2022-27925)",
-        "module": "exploit/linux/http/zimbra_mboximport_cve_2022_27925",
-        "type": "exploit",
-        "rank": "excellent",
-        "check": false,
-        "disclosed": "2022-05-10",
-        "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/zimbra_mboximport_cve_2022_27925.rb"
-      }
-    ],
     "CVE-2022-37042": [
       {
         "name": "Zip Path Traversal in Zimbra (mboximport) (CVE-2022-27925)",
@@ -3039,7 +3028,18 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/zimbra_mboximport_cve_2022_27925.rb"
       }
     ],
-    "CVE-2019-9670": [
+    "CVE-2022-27925": [
+      {
+        "name": "Zip Path Traversal in Zimbra (mboximport) (CVE-2022-27925)",
+        "module": "exploit/linux/http/zimbra_mboximport_cve_2022_27925",
+        "type": "exploit",
+        "rank": "excellent",
+        "check": false,
+        "disclosed": "2022-05-10",
+        "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/zimbra_mboximport_cve_2022_27925.rb"
+      }
+    ],
+    "CVE-2019-9621": [
       {
         "name": "Zimbra Collaboration Autodiscover Servlet XXE and ProxyServlet SSRF",
         "module": "exploit/linux/http/zimbra_xxe_rce",
@@ -3050,7 +3050,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/zimbra_xxe_rce.rb"
       }
     ],
-    "CVE-2019-9621": [
+    "CVE-2019-9670": [
       {
         "name": "Zimbra Collaboration Autodiscover Servlet XXE and ProxyServlet SSRF",
         "module": "exploit/linux/http/zimbra_xxe_rce",
@@ -3446,7 +3446,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/browser/adobe_flash_hacking_team_uaf.rb"
       }
     ],
-    "CVE-2015-3043": [
+    "CVE-2015-3113": [
       {
         "name": "Adobe Flash Player Nellymoser Audio Decoding Buffer Overflow",
         "module": "exploit/multi/browser/adobe_flash_nellymoser_bof",
@@ -3457,7 +3457,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/browser/adobe_flash_nellymoser_bof.rb"
       }
     ],
-    "CVE-2015-3113": [
+    "CVE-2015-3043": [
       {
         "name": "Adobe Flash Player Nellymoser Audio Decoding Buffer Overflow",
         "module": "exploit/multi/browser/adobe_flash_nellymoser_bof",
@@ -3741,7 +3741,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/apache_couchdb_erlang_rce.rb"
       }
     ],
-    "CVE-2024-32113": [
+    "CVE-2024-38856": [
       {
         "name": "Apache OFBiz forgotPassword/ProgramExport RCE",
         "module": "exploit/multi/http/apache_ofbiz_forgot_password_directory_traversal",
@@ -3752,7 +3752,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/apache_ofbiz_forgot_password_directory_traversal.rb"
       }
     ],
-    "CVE-2024-38856": [
+    "CVE-2024-32113": [
       {
         "name": "Apache OFBiz forgotPassword/ProgramExport RCE",
         "module": "exploit/multi/http/apache_ofbiz_forgot_password_directory_traversal",
@@ -3884,7 +3884,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/confluence_widget_connector.rb"
       }
     ],
-    "CVE-2024-1709": [
+    "CVE-2024-1708": [
       {
         "name": "ConnectWise ScreenConnect Unauthenticated Remote Code Execution",
         "module": "exploit/multi/http/connectwise_screenconnect_rce_cve_2024_1709",
@@ -3895,7 +3895,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/connectwise_screenconnect_rce_cve_2024_1709.rb"
       }
     ],
-    "CVE-2024-1708": [
+    "CVE-2024-1709": [
       {
         "name": "ConnectWise ScreenConnect Unauthenticated Remote Code Execution",
         "module": "exploit/multi/http/connectwise_screenconnect_rce_cve_2024_1709",
@@ -3972,7 +3972,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/geoserver_wfs_hsqldb_unauth_rce.rb"
       }
     ],
-    "CVE-2026-129245": [
+    "CVE-2026-129243": [
       {
         "name": "GeoServer WFS and HSQLDB Unauthenticated Remote Code Execution",
         "module": "exploit/multi/http/geoserver_wfs_hsqldb_unauth_rce",
@@ -3994,7 +3994,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/geoserver_wfs_hsqldb_unauth_rce.rb"
       }
     ],
-    "CVE-2026-120705": [
+    "CVE-2026-129245": [
       {
         "name": "GeoServer WFS and HSQLDB Unauthenticated Remote Code Execution",
         "module": "exploit/multi/http/geoserver_wfs_hsqldb_unauth_rce",
@@ -4005,7 +4005,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/geoserver_wfs_hsqldb_unauth_rce.rb"
       }
     ],
-    "CVE-2026-129243": [
+    "CVE-2026-120705": [
       {
         "name": "GeoServer WFS and HSQLDB Unauthenticated Remote Code Execution",
         "module": "exploit/multi/http/geoserver_wfs_hsqldb_unauth_rce",
@@ -4569,7 +4569,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/smartermail_guid_file_upload.rb"
       }
     ],
-    "CVE-2025-40536": [
+    "CVE-2025-40551": [
       {
         "name": "SolarWinds Web Help Desk unauthenticated RCE",
         "module": "exploit/multi/http/solarwinds_webhelpdesk_rce",
@@ -4580,7 +4580,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/solarwinds_webhelpdesk_rce.rb"
       }
     ],
-    "CVE-2025-40551": [
+    "CVE-2025-40536": [
       {
         "name": "SolarWinds Web Help Desk unauthenticated RCE",
         "module": "exploit/multi/http/solarwinds_webhelpdesk_rce",
@@ -5282,7 +5282,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/webapp/phpmyadmin_config.rb"
       }
     ],
-    "CVE-2019-9082": [
+    "CVE-2018-20062": [
       {
         "name": "ThinkPHP Multiple PHP Injection RCEs",
         "module": "exploit/unix/webapp/thinkphp_rce",
@@ -5293,7 +5293,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/webapp/thinkphp_rce.rb"
       }
     ],
-    "CVE-2018-20062": [
+    "CVE-2019-9082": [
       {
         "name": "ThinkPHP Multiple PHP Injection RCEs",
         "module": "exploit/unix/webapp/thinkphp_rce",
@@ -5660,7 +5660,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ms10_090_ie_css_clip.rb"
       }
     ],
-    "CVE-2013-0074": [
+    "CVE-2013-3896": [
       {
         "name": "MS13-022 Microsoft Silverlight ScriptObject Unsafe Memory Access",
         "module": "exploit/windows/browser/ms13_022_silverlight_script_object",
@@ -5671,7 +5671,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ms13_022_silverlight_script_object.rb"
       }
     ],
-    "CVE-2013-3896": [
+    "CVE-2013-0074": [
       {
         "name": "MS13-022 Microsoft Silverlight ScriptObject Unsafe Memory Access",
         "module": "exploit/windows/browser/ms13_022_silverlight_script_object",
@@ -5781,7 +5781,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/msxml_get_definition_code_exec.rb"
       }
     ],
-    "CVE-2021-1675": [
+    "CVE-2021-34527": [
       {
         "name": "Print Spooler Remote DLL Injection",
         "module": "exploit/windows/dcerpc/cve_2021_1675_printnightmare",
@@ -5792,7 +5792,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/dcerpc/cve_2021_1675_printnightmare.rb"
       }
     ],
-    "CVE-2021-34527": [
+    "CVE-2021-1675": [
       {
         "name": "Print Spooler Remote DLL Injection",
         "module": "exploit/windows/dcerpc/cve_2021_1675_printnightmare",
@@ -6074,7 +6074,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/dnn_cookie_deserialization_rce.rb"
       }
     ],
-    "CVE-2018-18325": [
+    "CVE-2018-15811": [
       {
         "name": "DotNetNuke Cookie Deserialization Remote Code Excecution",
         "module": "exploit/windows/http/dnn_cookie_deserialization_rce",
@@ -6085,7 +6085,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/dnn_cookie_deserialization_rce.rb"
       }
     ],
-    "CVE-2018-15811": [
+    "CVE-2018-18325": [
       {
         "name": "DotNetNuke Cookie Deserialization Remote Code Excecution",
         "module": "exploit/windows/http/dnn_cookie_deserialization_rce",
@@ -6129,7 +6129,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/exchange_proxylogon_rce.rb"
       }
     ],
-    "CVE-2022-41082": [
+    "CVE-2022-41040": [
       {
         "name": "Microsoft Exchange ProxyNotShell RCE",
         "module": "exploit/windows/http/exchange_proxynotshell_rce",
@@ -6140,7 +6140,7 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/exchange_proxynotshell_rce.rb"
       }
     ],
-    "CVE-2022-41040": [
+    "CVE-2022-41082": [
       {
         "name": "Microsoft Exchange ProxyNotShell RCE",
         "module": "exploit/windows/http/exchange_proxynotshell_rce",
@@ -6371,6 +6371,17 @@
         "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/sharepoint_dynamic_proxy_generator_auth_bypass_rce.rb"
       }
     ],
+    "CVE-2025-49706": [
+      {
+        "name": "Microsoft SharePoint Server ToolPane Unauthenticated Remote Code Execution (aka ToolShell)",
+        "module": "exploit/windows/http/sharepoint_toolpane_rce",
+        "type": "exploit",
+        "rank": "excellent",
+        "check": true,
+        "disclosed": "2025-07-08",
+        "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/sharepoint_toolpane_rce.rb"
+      }
+    ],
     "CVE-2025-49704": [
       {
         "name": "Microsoft SharePoint Server ToolPane Unauthenticated Remote Code Execution (aka ToolShell)",
@@ -6383,17 +6394,6 @@
       }
     ],
     "CVE-2025-53770": [
-      {
-        "name": "Microsoft SharePoint Server ToolPane Unauthenticated Remote Code Execution (aka ToolShell)",
-        "module": "exploit/windows/http/sharepoint_toolpane_rce",
-        "type": "exploit",
-        "rank": "excellent",
-        "check": true,
-        "disclosed": "2025-07-08",
-        "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/sharepoint_toolpane_rce.rb"
-      }
-    ],
-    "CVE-2025-49706": [
       {
         "name": "Microsoft SharePoint Server ToolPane Unauthenticated Remote Code Execution (aka ToolShell)",
         "module": "exploit/windows/http/sharepoint_toolpane_rce",

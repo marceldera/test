@@ -1,8 +1,8 @@
 {
   "repo": "projectdiscovery/nuclei-templates",
-  "commit": "b482b29",
-  "indexedAt": "2026-12-20T15:53:53Z",
-  "count": 5087,
+  "commit": "a88e6ba",
+  "indexedAt": "2026-12-21T19:59:08Z",
+  "count": 5094,
   "templates": {
     "CVE-2014-0160": [
       {
@@ -1076,7 +1076,7 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2000/CVE-2000-0114.yaml",
         "templateSeverity": "medium",
-        "upstreamVerified": false,
+        "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
@@ -14777,6 +14777,24 @@
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": true,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2019-1003029": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2019-1003029",
+        "name": "Jenkins Script Security Plugin <= 1.53 - Sandbox Bypass via Script Instantiation",
+        "path": "http/cves/2019/CVE-2019-1003029.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2019/CVE-2019-1003029.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": false,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
         "reviewStatus": "unreviewed",
         "lastReviewed": null,
         "reviewNote": null
@@ -67702,6 +67720,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2025-15030": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2025-15030",
+        "name": "User Profile Builder WordPress - Authentication Bypass",
+        "path": "http/cves/2025/CVE-2025-15030.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-15030.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "intrusive",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2025-15403": [
       {
         "method": "nuclei",
@@ -76702,6 +76738,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-120705": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-120705",
+        "name": "GeoServer - XML External Entity Injection",
+        "path": "http/cves/2026/CVE-2026-120705.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-120705.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "intrusive",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-120735": [
       {
         "method": "nuclei",
@@ -76876,6 +76930,24 @@
         "templateSeverity": "critical",
         "upstreamVerified": true,
         "invasiveness": "intrusive",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-123349": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-123349",
+        "name": "Kestra - Unauthenticated Flow Enumeration",
+        "path": "http/cves/2026/CVE-2026-123349.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-123349.yaml",
+        "templateSeverity": "medium",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
         "lastReviewed": null,
@@ -78190,6 +78262,24 @@
         "templateSeverity": "critical",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-143945": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-143945",
+        "name": "Node.js V8 JSON Parser - Use After Free",
+        "path": "http/cves/2026/CVE-2026-143945.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-143945.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "intrusive",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
         "lastReviewed": null,
@@ -79558,6 +79648,24 @@
         "templateSeverity": "high",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-22765": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-22765",
+        "name": "Dell Wyse Management Suite - Broken Access Control",
+        "path": "http/cves/2026/CVE-2026-22765.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-22765.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "intrusive",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
         "lastReviewed": null,
@@ -87196,6 +87304,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-71203": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-71203",
+        "name": "changedetection.io - Information Disclosure",
+        "path": "http/cves/2026/CVE-2026-71203.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-71203.yaml",
+        "templateSeverity": "medium",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-71209": [
       {
         "method": "nuclei",
@@ -88892,13 +89018,13 @@
       {
         "method": "nuclei",
         "id": "CVE-2026-90436",
-        "name": "Apache Axis 1.x <= 1.4 - SOAP Fault Remote Class Instantiation",
+        "name": "Apache Axis - Insecure Deserialization",
         "path": "http/cves/2026/CVE-2026-90436.yaml",
         "protocol": "http",
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-90436.yaml",
         "templateSeverity": "critical",
-        "upstreamVerified": false,
+        "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
