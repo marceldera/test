@@ -1,0 +1,521 @@
+{
+  "schemaVersion": 1,
+  "edition": "2026-12-22",
+  "publishedAt": "2026-12-22T17:44:20Z",
+  "window": {
+    "start": "2026-12-21T19:59:06Z",
+    "end": "2026-12-22T17:44:20Z",
+    "note": "KEV additions not present in the previous edition’s catalog snapshot."
+  },
+  "executive": {
+    "summary": "CISA published no new Known Exploited Vulnerabilities since the previous edition. That does not mean no new threats emerged — KEV is one confirmed-exploitation source, and campaigns or zero-days outside it are not covered by today’s automated feeds.",
+    "summarySource": "generated",
+    "counts": {
+      "kevAdded": 0,
+      "kevRansomware": 0,
+      "emergency": 0,
+      "urgent": 0,
+      "criticalHigh": 0,
+      "materialChanges": 1,
+      "kevTotal": 1861
+    },
+    "developments": [
+      "CVE-2026-120705: EPSS rose from 0.40 to 0.72 (score date 2026-12-22)."
+    ]
+  },
+  "kevLatest": {
+    "date": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "catalogVersion": "2026.12.22",
+    "released": "2026-12-22T15:13:22.7987Z",
+    "items": [
+      {
+        "cve": "CVE-2026-146857",
+        "vendor": "Mitel",
+        "product": "MiCollab"
+      },
+      {
+        "cve": "CVE-2026-146859",
+        "vendor": "Mitel",
+        "product": "MiCollab"
+      },
+      {
+        "cve": "CVE-2026-146868",
+        "vendor": "Mitel",
+        "product": "MiCollab and MiVoice"
+      },
+      {
+        "cve": "CVE-2026-146879",
+        "vendor": "Mitel",
+        "product": "MiCollab"
+      },
+      {
+        "cve": "CVE-2026-146888",
+        "vendor": "Mitel",
+        "product": "MiCollab"
+      },
+      {
+        "cve": "CVE-2026-152070",
+        "vendor": "Acronis",
+        "product": "Acronis Backup"
+      },
+      {
+        "cve": "CVE-2026-152079",
+        "vendor": "Acronis",
+        "product": "Acronis Backup"
+      },
+      {
+        "cve": "CVE-2026-155111",
+        "vendor": "Mitel",
+        "product": "MiCollab"
+      },
+      {
+        "cve": "CVE-2026-155112",
+        "vendor": "Mitel",
+        "product": "MiCollab"
+      },
+      {
+        "cve": "CVE-2026-155117",
+        "vendor": "Mitel",
+        "product": "MiCollab"
+      }
+    ]
+  },
+  "actions": [],
+  "cves": [],
+  "overflow": 0,
+  "campaigns": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "industries": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "actors": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "remediation": {
+    "groups": {
+      "emergency": [],
+      "urgent": [],
+      "routine": [],
+      "monitor": []
+    },
+    "guidance": {
+      "emergency": "Mitigate exposed instances within 24–72 hours (guidance, not policy).",
+      "urgent": "Remediate within the CISA due date or your next emergency change window.",
+      "routine": "Remediate in the normal patch cycle; prerequisites limit exposure.",
+      "monitor": "Track for exploitation or scope changes."
+    }
+  },
+  "changes": [
+    {
+      "cve": "CVE-2026-120705",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.40 to 0.72 (score date 2026-12-22)."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CISA Known Exploited Vulnerabilities",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "version": "2026.12.22",
+      "released": "2026-12-22T15:13:22.7987Z",
+      "fetchedAt": "2026-12-22T17:44:20Z",
+      "status": "ok"
+    },
+    {
+      "name": "FIRST EPSS",
+      "url": "https://www.first.org/epss/",
+      "fetchedAt": "2026-12-22T17:44:20Z",
+      "status": "ok",
+      "note": "Probability estimate; not evidence of exploitation."
+    },
+    {
+      "name": "NVD CVE API 2.0",
+      "url": "https://nvd.nist.gov/",
+      "fetchedAt": "2026-12-22T17:44:20Z",
+      "status": "no data",
+      "note": "Enrichment can lag publication by days."
+    }
+  ],
+  "coverage": {
+    "covered": [
+      "CISA KEV additions",
+      "FIRST EPSS",
+      "NVD CVSS and references"
+    ],
+    "notCovered": [
+      "Campaign, threat actor and industry analysis (requires reviewed editorial input)",
+      "Zero-days not yet in CISA KEV",
+      "Vendor-specific fixed-version validation"
+    ],
+    "unknownFields": [],
+    "editorial": {
+      "present": false,
+      "reviewedBy": null,
+      "reviewedAt": null
+    }
+  },
+  "report": {
+    "version": 1,
+    "title": [
+      "DAILY ENTERPRISE CYBERSECURITY",
+      "THREAT INTELLIGENCE BRIEF"
+    ],
+    "dateLabel": "Tuesday, December 22, 2026",
+    "window": "Reporting window: December 21-22, 2026",
+    "prepared": "Automated edition, issued 7:00 AM ET",
+    "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
+    "sections": [
+      {
+        "id": "summary",
+        "num": 1,
+        "title": "Executive Intelligence Summary",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The leading newly prioritized issue is **CVE-2026-156964 (Khoj)**, a critical security flaw. Malicious exploitation was not confirmed by tracked sources. No fixed release is mapped in NVD data yet. **CVE-2026-156569 (Webmin)** is another important newly highlighted issue; malicious exploitation was not confirmed."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Metric",
+              "Assessment"
+            ],
+            "rows": [
+              [
+                "Newly prioritized CVEs",
+                "3: Khoj, Webmin and Daptin"
+              ],
+              [
+                "Latest KEV baseline",
+                "1,861 (catalog version 2026.12.22, released 2026-12-22)"
+              ],
+              [
+                "New KEV additions",
+                "None verified in reporting window"
+              ],
+              [
+                "Emergency candidates",
+                "None newly highlighted"
+              ],
+              [
+                "Complete worldwide High/Critical count",
+                "Not established; 488 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**Top five actions:** (1) Apply the vendor fix for Khoj (CVE-2026-156964); (2) apply the vendor fix for Webmin (CVE-2026-156569); (3) apply the vendor fix for Daptin (CVE-2026-156554); (4) close previously reported ONLYOFFICE Workspace, Idunno AntiCsrf, Drupal Core and Optimizely Web Experimentation KEV exposure; (5) examine Khoj hosts for unusual requests and changes."
+          }
+        ]
+      },
+      {
+        "id": "critical",
+        "num": 2,
+        "title": "Critical Vulnerability Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**CVE-2026-156964 - Khoj vulnerability (CVSS 9.3).** Khoj 1.42.0 before 2.0.0 contains an insecure default configuration that exposes the computer service's VNC port 5900 on all interfaces with a hard-coded password. Unauthenticated remote attackers can log in to the VNC desktop and use passwordless sudo to gain root code execution and reach other Khoj services. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "1.3% probability / 73rd percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Not listed in latest verified baseline"
+              ],
+              [
+                "Exploitation",
+                "No malicious exploitation confirmed by tracked sources"
+              ],
+              [
+                "Public exploit",
+                "Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified"
+              ],
+              [
+                "Mitigation",
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-156569 - Webmin authentication bypass (CVSS 9.3).** Webmin through 2.680 contains an authentication bypass vulnerability in miniserv's full PAM conversation login that allows unauthenticated attackers to forge successful logins via whitespace field injection. Attackers can insert spaces and extra fields into the Host header or username so a failed PAM login is parsed as success, gaining root sessions and executing OS commands. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 1.2% probability / 70th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-156554 - Daptin authentication bypass (CVSS 9.3).** Daptin before 0.13.85 contains an authentication bypass vulnerability that allows unauthenticated attackers to impersonate administrators by writing to an exposed, unauthenticated Olric cache listener. Attackers can store forged jwt-prefixed tokens that CheckExtractedJWT() accepts without signature validation, or delete OTP and rate-limit keys to replay one-time codes. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 1.2% probability / 69th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          }
+        ]
+      },
+      {
+        "id": "exploitation",
+        "num": 3,
+        "title": "Active Exploitation and Threat Campaigns",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "No new zero-day or in-the-wild exploitation reports beyond CISA KEV were identified for newly prioritized CVEs in tracked sources (Google Project Zero, ENISA EUVD, VulnCheck KEV). No reliable campaign-specific IP addresses, hashes or domains were identified."
+          },
+          {
+            "type": "p",
+            "text": "No new CISA KEV additions were verified in the reporting window. The latest additions remain the 10 entries added December 18, 2026: Mitel MiCollab, Mitel MiCollab, Mitel MiCollab and MiVoice, Mitel MiCollab, Mitel MiCollab and Acronis Acronis Backup. The federal remediation deadline for those entries is **December 21, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+          },
+          {
+            "type": "p",
+            "text": "**Defensive hunting:** for Khoj (CVE-2026-156964), review the affected service's logs for unusual requests and changes around the disclosure date; for Webmin (CVE-2026-156569), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for Daptin (CVE-2026-156554), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record."
+          }
+        ]
+      },
+      {
+        "id": "industry",
+        "num": 4,
+        "title": "Industry and Market Threat Landscape",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Industry / market",
+              "Observed activity vs. possible exposure"
+            ],
+            "rows": [
+              [
+                "Healthcare / medical imaging",
+                "Possible Daptin, Khoj and Webmin exposure; targeting unknown"
+              ],
+              [
+                "Education / research",
+                "Possible Daptin, Khoj and Webmin exposure; targeting unknown"
+              ],
+              [
+                "Technology / software",
+                "Potential Daptin, Khoj and Webmin dependency exposure"
+              ],
+              [
+                "Government / defense",
+                "Possible Daptin, Khoj and Webmin exposure; no new sector-specific targeting confirmed"
+              ],
+              [
+                "Financial services",
+                "Possible Daptin, Khoj and Webmin exposure; targeting unknown"
+              ],
+              [
+                "Manufacturing / energy / utilities",
+                "Possible Daptin, Khoj and Webmin exposure; targeting unknown"
+              ],
+              [
+                "Retail / transportation",
+                "Possible Daptin, Khoj and Webmin exposure; targeting unknown"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Geography and organization-size targeting were not reliably established. Product use indicates possible exposure, not observed attacker selection."
+          }
+        ]
+      },
+      {
+        "id": "actors",
+        "num": 5,
+        "title": "Threat Actor Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Actor / cluster",
+              "Attribution and activity"
+            ],
+            "rows": [
+              [
+                "Khoj operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "Webmin operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "Daptin operators",
+                "No confirmed malicious exploitation or attribution."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Khoj, Webmin and Daptin services. These mappings support defensive detection and do not establish actor attribution."
+          }
+        ]
+      },
+      {
+        "id": "remediation",
+        "num": 6,
+        "title": "Enterprise Risk and Remediation Decisions",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Priority",
+              "Scenario",
+              "Suggested window"
+            ],
+            "rows": [
+              [
+                "Emergency",
+                "Unremediated confirmed-exploited ADOdb, Acronis Backup, Adobe Experience Manager, Apache HTTP Server or Apache Tomcat exposure",
+                "Immediate containment and applicable forensic triage"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Khoj (CVE-2026-156964)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Webmin (CVE-2026-156569)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Daptin (CVE-2026-156554)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Routine",
+                "Affected but effectively restricted software",
+                "Controlled maintenance window"
+              ],
+              [
+                "Monitor",
+                "Verified fixed or nonaffected software",
+                "Watch for material new evidence"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Response windows are recommendations, not mandatory policy. No organization-specific exposure, compromise, asset criticality or patch status was established."
+          }
+        ]
+      },
+      {
+        "id": "changes",
+        "num": 7,
+        "title": "Significant Changes to Previously Reported Issues",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Issue",
+              "Material development"
+            ],
+            "rows": [
+              [
+                "Squarebox CVE-2026-156441",
+                "Public exploit code now referenced"
+              ],
+              [
+                "Squarebox CVE-2026-156442",
+                "No significant new development established since December 21"
+              ],
+              [
+                "LoginController CVE-2026-156125",
+                "No significant new development established since December 21"
+              ],
+              [
+                "Lambda CVE-2026-156317",
+                "No significant new development established since December 21"
+              ],
+              [
+                "Kerberos 5 CVE-2026-155441",
+                "No significant new development established since December 21"
+              ],
+              [
+                "CVE-2026-152009 CVE-2026-152009",
+                "No significant new development established since December 20"
+              ],
+              [
+                "Acronis Backup CVE-2026-152079",
+                "No significant new development established since December 19"
+              ],
+              [
+                "Acronis Backup CVE-2026-152070",
+                "No significant new development established since December 19"
+              ],
+              [
+                "Agenta CVE-2026-155908",
+                "No significant new development established since December 19"
+              ],
+              [
+                "Wrapper CVE-2026-155645",
+                "No significant new development established since December 19"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "CVE-2026-156964 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156964"
+      },
+      {
+        "label": "CVE-2026-156569 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156569"
+      },
+      {
+        "label": "CVE-2026-156554 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156554"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "FIRST EPSS",
+        "url": "https://www.first.org/epss/"
+      }
+    ],
+    "footer": "Enterprise Cyber Threat Intelligence | 22 Dec 2026",
+    "reviewedBy": null,
+    "generatedAt": "2026-12-22T17:46:53Z",
+    "prioritized": [
+      "CVE-2026-156964",
+      "CVE-2026-156569",
+      "CVE-2026-156554"
+    ]
+  }
+}

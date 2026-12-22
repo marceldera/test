@@ -1,8 +1,8 @@
 {
   "repo": "projectdiscovery/nuclei-templates",
-  "commit": "a88e6ba",
-  "indexedAt": "2026-12-21T19:59:08Z",
-  "count": 5094,
+  "commit": "97a1e37",
+  "indexedAt": "2026-12-22T17:44:22Z",
+  "count": 5102,
   "templates": {
     "CVE-2014-0160": [
       {
@@ -58756,6 +58756,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2024-28752": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2024-28752",
+        "name": "Apache CXF < 4.0.4 - SSRF/Local File Read via MTOM XOP",
+        "path": "http/cves/2024/CVE-2024-28752.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2024/CVE-2024-28752.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2024-2876": [
       {
         "method": "nuclei",
@@ -74794,6 +74812,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-0920": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-0920",
+        "name": "LA-Studio Element Kit for Elementor - Broken Access Control",
+        "path": "http/cves/2026/CVE-2026-0920.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-0920.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "intrusive",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-0926": [
       {
         "method": "nuclei",
@@ -74806,6 +74842,24 @@
         "templateSeverity": "critical",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-100382": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-100382",
+        "name": "Wikimedia Foundation Mediawiki - ExternalData Extension - OS Command Injection",
+        "path": "http/cves/2026/CVE-2026-100382.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-100382.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "intrusive",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
         "lastReviewed": null,
@@ -74876,6 +74930,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-100885.yaml",
         "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-101767": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-101767",
+        "name": "Oracle Application Object Library - Remote Code Execution",
+        "path": "http/cves/2026/CVE-2026-101767.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-101767.yaml",
+        "templateSeverity": "critical",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
@@ -75910,6 +75982,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-115972": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-115972",
+        "name": "Faveo Helpdesk <= 2.0.3 - Missing Authorization on Ticket Status Change",
+        "path": "http/cves/2026/CVE-2026-115972.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-115972.yaml",
+        "templateSeverity": "medium",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-116000": [
       {
         "method": "nuclei",
@@ -76738,6 +76828,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-120701": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-120701",
+        "name": "GeoServer - Server Side Request Forgery",
+        "path": "http/cves/2026/CVE-2026-120701.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-120701.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": true,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-120705": [
       {
         "method": "nuclei",
@@ -76751,6 +76859,24 @@
         "upstreamVerified": true,
         "invasiveness": "intrusive",
         "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-120706": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-120706",
+        "name": "GeoServer - Server Side Request Forgery",
+        "path": "http/cves/2026/CVE-2026-120706.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-120706.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": true,
         "reviewStatus": "unreviewed",
         "lastReviewed": null,
         "reviewNote": null
@@ -78548,6 +78674,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-1557.yaml",
         "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-156569": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-156569",
+        "name": "Webmin - Authentication Bypass",
+        "path": "http/cves/2026/CVE-2026-156569.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-156569.yaml",
+        "templateSeverity": "critical",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
