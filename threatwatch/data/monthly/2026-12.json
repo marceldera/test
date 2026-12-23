@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "month": "2026-12",
   "complete": false,
-  "updatedAt": "2026-12-22T17:44:20Z",
+  "updatedAt": "2026-12-23T17:38:22Z",
   "metrics": [
     {
       "id": "kev_added",
       "label": "New KEV entries",
-      "value": 51,
+      "value": 53,
       "rule": "CVE entries whose CISA dateAdded falls in the month.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-22 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-22T17:44:20Z"
+      "window": "2026-12-01 to 2026-12-23 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-23T17:38:22Z"
     },
     {
       "id": "vendors",
       "label": "Distinct vendors",
-      "value": 29,
+      "value": 30,
       "rule": "Unique vendorProject values among the month’s KEV entries.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-22 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-22T17:44:20Z"
+      "window": "2026-12-01 to 2026-12-23 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-23T17:38:22Z"
     },
     {
       "id": "ransomware",
@@ -28,17 +28,17 @@
       "value": 1,
       "rule": "Month’s KEV entries where CISA sets knownRansomwareCampaignUse = Known.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-22 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-22T17:44:20Z"
+      "window": "2026-12-01 to 2026-12-23 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-23T17:38:22Z"
     },
     {
       "id": "epss90",
       "label": "EPSS ≥ 90th percentile",
       "value": 27,
-      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-22).",
+      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-23).",
       "source": "FIRST EPSS",
-      "window": "2026-12-01 to 2026-12-22 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-22T17:44:20Z"
+      "window": "2026-12-01 to 2026-12-23 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-23T17:38:22Z"
     }
   ],
   "notice": "These are CISA KEV catalog counts, not a count of total cyber incidents.",
@@ -50,7 +50,7 @@
       "product": "Acronis Backup",
       "concern": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.92469,
+      "epssPercentile": 0.92491,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -61,7 +61,7 @@
       "product": "Azure API Management (APIM)",
       "concern": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.9627,
+      "epssPercentile": 0.9628,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -72,7 +72,7 @@
       "product": "Exchange Server",
       "concern": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98311,
+      "epssPercentile": 0.98315,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -83,7 +83,7 @@
       "product": "Secure Email Gateway",
       "concern": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.959,
+      "epssPercentile": 0.95911,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -105,7 +105,7 @@
       "product": "AI Guardrails and Red Team",
       "concern": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.92791,
+      "epssPercentile": 0.92813,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -116,7 +116,7 @@
       "product": "BIG-IP APM",
       "concern": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.96717,
+      "epssPercentile": 0.96726,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -127,7 +127,7 @@
       "product": "WhatsApp",
       "concern": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.86531,
+      "epssPercentile": 0.86566,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -138,7 +138,7 @@
       "product": "Kernel",
       "concern": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.53583,
+      "epssPercentile": 0.53686,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -149,7 +149,7 @@
       "product": "PAN-OS",
       "concern": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.91702,
+      "epssPercentile": 0.91726,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -160,7 +160,7 @@
       "product": "Windows",
       "concern": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99935,
+      "epssPercentile": 0.99936,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -171,7 +171,7 @@
       "product": "TeamCity",
       "concern": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99362,
+      "epssPercentile": 0.99363,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -182,7 +182,7 @@
       "product": "FortiAnalyzer and FortiManager",
       "concern": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.96023,
+      "epssPercentile": 0.96033,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -193,7 +193,7 @@
       "product": "Vite",
       "concern": "Vite Improper Encoding or Escaping of Output Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99164,
+      "epssPercentile": 0.99167,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -204,7 +204,7 @@
       "product": "VMware vCenter Server",
       "concern": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99736,
+      "epssPercentile": 0.99737,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -215,7 +215,7 @@
       "product": "Workspace",
       "concern": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98479,
+      "epssPercentile": 0.98484,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -237,7 +237,7 @@
       "product": "Multiple Products",
       "concern": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.87246,
+      "epssPercentile": 0.87281,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -248,7 +248,7 @@
       "product": "Multiple Products",
       "concern": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.83869,
+      "epssPercentile": 0.83914,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -259,7 +259,7 @@
       "product": "Tomcat",
       "concern": "Apache Tomcat Improper Input Validation Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98185,
+      "epssPercentile": 0.9819,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -270,7 +270,7 @@
       "product": "Portal and DXP",
       "concern": "Liferay Portal and DXP Open Redirect Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.82376,
+      "epssPercentile": 0.8242,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -281,7 +281,7 @@
       "product": "Chromium",
       "concern": "Google Chromium Out-of-Bounds Write Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.80756,
+      "epssPercentile": 0.80805,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -292,7 +292,7 @@
       "product": "Argo CD",
       "concern": "Argo Project Argo CD Improper Authentication Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.97574,
+      "epssPercentile": 0.97581,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -303,7 +303,7 @@
       "product": "HTTP Server",
       "concern": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.91894,
+      "epssPercentile": 0.91917,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -336,7 +336,7 @@
       "product": "Portal and DXP",
       "concern": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.97243,
+      "epssPercentile": 0.97251,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -347,7 +347,7 @@
       "product": "Portal and DXP",
       "concern": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.89814,
+      "epssPercentile": 0.89841,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -358,7 +358,7 @@
       "product": "ADOdb",
       "concern": "ADOdb SQL Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.77191,
+      "epssPercentile": 0.77251,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -369,7 +369,7 @@
       "product": "Experience Manager",
       "concern": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.9807,
+      "epssPercentile": 0.98075,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -380,7 +380,7 @@
       "product": "NetWeaver AS ABAP and ABAP Platform",
       "concern": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.72106,
+      "epssPercentile": 0.72177,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -391,7 +391,7 @@
       "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
       "concern": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.95796,
+      "epssPercentile": 0.95806,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -402,7 +402,7 @@
       "product": "FortiWeb",
       "concern": "Fortinet FortiWeb Path Traversal Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99543,
+      "epssPercentile": 0.99544,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -424,7 +424,7 @@
       "product": "BIG-IP",
       "concern": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.60345,
+      "epssPercentile": 0.60449,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -435,7 +435,7 @@
       "product": "Service Provider Console",
       "concern": "Veeam Service Provider Console Path Traversal Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.74745,
+      "epssPercentile": 0.7481,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -446,7 +446,7 @@
       "product": "Service Provider Console",
       "concern": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.77587,
+      "epssPercentile": 0.77648,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -457,7 +457,7 @@
       "product": "FileMaker Server",
       "concern": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.95992,
+      "epssPercentile": 0.96002,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -468,7 +468,7 @@
       "product": "PingAM",
       "concern": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.87582,
+      "epssPercentile": 0.87618,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -479,7 +479,7 @@
       "product": "Email Security Gateway (ESG)",
       "concern": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.87174,
+      "epssPercentile": 0.87209,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -490,7 +490,7 @@
       "product": "Core",
       "concern": "Drupal Core Missing Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.78331,
+      "epssPercentile": 0.78389,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -501,7 +501,7 @@
       "product": "MiCollab",
       "concern": "Mitel MiCollab SQL Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.75506,
+      "epssPercentile": 0.75567,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -512,7 +512,7 @@
       "product": "MiCollab",
       "concern": "Mitel MiCollab OS Command Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.88703,
+      "epssPercentile": 0.88735,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -523,7 +523,7 @@
       "product": "MiCollab and MiVoice",
       "concern": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.85276,
+      "epssPercentile": 0.85316,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -534,7 +534,7 @@
       "product": "MiCollab",
       "concern": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.7359,
+      "epssPercentile": 0.73664,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -545,7 +545,7 @@
       "product": "MiCollab",
       "concern": "Mitel MiCollab OS Command Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.90697,
+      "epssPercentile": 0.90722,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -556,7 +556,7 @@
       "product": "Acronis Backup",
       "concern": "Acronis Backup Improper Authorization Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.64627,
+      "epssPercentile": 0.64712,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -567,7 +567,7 @@
       "product": "Acronis Backup",
       "concern": "Acronis Backup OS Command Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.89681,
+      "epssPercentile": 0.89708,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -578,7 +578,7 @@
       "product": "MiCollab",
       "concern": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.78998,
+      "epssPercentile": 0.79053,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -589,7 +589,7 @@
       "product": "MiCollab",
       "concern": "Mitel MiCollab OS Command Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.88573,
+      "epssPercentile": 0.88607,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -600,7 +600,29 @@
       "product": "MiCollab",
       "concern": "Mitel MiCollab Untrusted Search Path Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.48649,
+      "epssPercentile": 0.48731,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-22",
+      "cve": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "concern": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.87443,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-22",
+      "cve": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "concern": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.48994,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     }
@@ -613,7 +635,7 @@
       "THREAT INTELLIGENCE SUMMARY"
     ],
     "dateLabel": "December 2026",
-    "window": "Reporting period: December 1-22, 2026 (month to date)",
+    "window": "Reporting period: December 1-23, 2026 (month to date)",
     "prepared": "Automated summary, refreshed daily at 7:00 AM ET",
     "sourceNote": "Compiled automatically from CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, VulnCheck, Metasploit, Exploit-DB, PoC-in-GitHub and MITRE ATT&CK. Counts are catalog counts, not a count of cyber incidents; anything the sources do not establish is stated as not established.",
     "sections": [
@@ -625,7 +647,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "CISA added **51 vulnerabilities** to the KEV catalog in December 2026 (month to date through December 22, 2026), spanning 29 vendors. CISA flags known ransomware use for 1 of them. The highest-likelihood additions by EPSS were **CVE-2022-0342 (Zyxel Multiple Firewalls)** and **CVE-2026-142748 (Microsoft .NET Framework)**. Outside KEV, 10 further CVEs were reported exploited or tracked as zero-days by Google Project Zero, ENISA EUVD or VulnCheck."
+            "text": "CISA added **53 vulnerabilities** to the KEV catalog in December 2026 (month to date through December 23, 2026), spanning 30 vendors. CISA flags known ransomware use for 1 of them. The highest-likelihood additions by EPSS were **CVE-2022-0342 (Zyxel Multiple Firewalls)** and **CVE-2026-142748 (Microsoft .NET Framework)**. Outside KEV, 10 further CVEs were reported exploited or tracked as zero-days by Google Project Zero, ENISA EUVD or VulnCheck."
           },
           {
             "type": "table",
@@ -636,11 +658,11 @@
             "rows": [
               [
                 "New KEV entries",
-                "51"
+                "53"
               ],
               [
                 "Distinct vendors",
-                "29"
+                "30"
               ],
               [
                 "Known ransomware use",
@@ -656,11 +678,11 @@
               ],
               [
                 "Public exploit code referenced",
-                "29 of the month's KEV entries"
+                "30 of the month's KEV entries"
               ],
               [
                 "CVEs published to NVD",
-                "16,998 (7,731 High/Critical)"
+                "17,774 (8,142 High/Critical)"
               ]
             ]
           },
@@ -773,7 +795,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "KEV additions by week: week of Nov 30: 2; week of Dec 7: 12; week of Dec 14: 37."
+            "text": "KEV additions by week: week of Nov 30: 2; week of Dec 7: 12; week of Dec 14: 37; week of Dec 21: 2."
           },
           {
             "type": "p",
@@ -845,7 +867,7 @@
           },
           {
             "type": "p",
-            "text": "**Defensive hunting focus:** unauthorized administrative access and configuration changes (17 CVEs); unusual requests and changes (14 CVEs); unexpected child processes and outbound connections (14 CVEs)."
+            "text": "**Defensive hunting focus:** unauthorized administrative access and configuration changes (17 CVEs); unexpected child processes and outbound connections (15 CVEs); unusual requests and changes (14 CVEs)."
           }
         ]
       },
@@ -879,6 +901,11 @@
                 "Acronis Backup"
               ],
               [
+                "Apple",
+                "3",
+                "Multiple Products and iOS and iPadOS"
+              ],
+              [
                 "F5",
                 "3",
                 "AI Guardrails and Red Team, BIG-IP and BIG-IP APM"
@@ -892,11 +919,6 @@
                 "Apache",
                 "2",
                 "HTTP Server and Tomcat"
-              ],
-              [
-                "Apple",
-                "2",
-                "Multiple Products"
               ],
               [
                 "Cisco",
@@ -972,7 +994,7 @@
             ],
             "rows": [
               [
-                "Remaining 61 exploited CVEs",
+                "Remaining 63 exploited CVEs",
                 "Unknown; identity, motivation and geographic targeting not established in tracked sources."
               ]
             ]
@@ -1009,7 +1031,7 @@
               ],
               [
                 "Urgent",
-                "Local or client-side KEV entries: Acronis Backup, Apple Multiple Products, Linux Kernel and Mitel MiCollab",
+                "Local or client-side KEV entries: Acronis Backup, Apple Multiple Products, Apple iOS and iPadOS, Linux Kernel and Mitel MiCollab",
                 "Patch within 7 days"
               ],
               [
@@ -1046,6 +1068,16 @@
                 "December 24, 2026",
                 "CVE-2026-0342",
                 "Palo Alto Networks PAN-OS"
+              ],
+              [
+                "December 25, 2026",
+                "CVE-2026-138442",
+                "ServiceNow AI Platform"
+              ],
+              [
+                "December 25, 2026",
+                "CVE-2026-145459",
+                "Apple iOS and iPadOS"
               ],
               [
                 "December 30, 2026",
@@ -1403,6 +1435,16 @@
                 "2026-12-18",
                 "CVE-2026-155117",
                 "Mitel MiCollab Untrusted Search Path Vulnerability"
+              ],
+              [
+                "2026-12-22",
+                "CVE-2026-138442",
+                "ServiceNow AI Platform Unsafe Reflection Vulnerability"
+              ],
+              [
+                "2026-12-22",
+                "CVE-2026-145459",
+                "Apple iOS and iPadOS SQL Injection Vulnerability"
               ]
             ]
           }
@@ -1448,6 +1490,6 @@
       }
     ],
     "footer": "Enterprise Cyber Threat Intelligence | December 2026",
-    "generatedAt": "2026-12-22T17:46:54Z"
+    "generatedAt": "2026-12-23T17:40:55Z"
   }
 }

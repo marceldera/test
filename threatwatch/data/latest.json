@@ -1,88 +1,197 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-22",
-  "publishedAt": "2026-12-22T17:44:20Z",
+  "edition": "2026-12-23",
+  "publishedAt": "2026-12-23T17:38:22Z",
   "window": {
-    "start": "2026-12-21T19:59:06Z",
-    "end": "2026-12-22T17:44:20Z",
+    "start": "2026-12-22T17:44:20Z",
+    "end": "2026-12-23T17:38:22Z",
     "note": "KEV additions not present in the previous edition’s catalog snapshot."
   },
   "executive": {
-    "summary": "CISA published no new Known Exploited Vulnerabilities since the previous edition. That does not mean no new threats emerged — KEV is one confirmed-exploitation source, and campaigns or zero-days outside it are not covered by today’s automated feeds.",
+    "summary": "CISA added 2 vulnerabilities to the Known Exploited Vulnerabilities catalog since the previous edition, affecting ServiceNow, Apple. 1 meet the emergency criteria (confirmed exploitation plus critical severity or unauthenticated network exposure).",
     "summarySource": "generated",
     "counts": {
-      "kevAdded": 0,
+      "kevAdded": 2,
       "kevRansomware": 0,
-      "emergency": 0,
+      "emergency": 1,
       "urgent": 0,
-      "criticalHigh": 0,
-      "materialChanges": 1,
-      "kevTotal": 1861
+      "criticalHigh": 2,
+      "materialChanges": 0,
+      "kevTotal": 1863
     },
     "developments": [
-      "CVE-2026-120705: EPSS rose from 0.40 to 0.72 (score date 2026-12-22)."
+      "CVE-2026-138442 — ServiceNow ServiceNow AI Platform: ServiceNow AI Platform Unsafe Reflection Vulnerability (emergency)",
+      "CVE-2026-145459 — Apple iOS and iPadOS: Apple iOS and iPadOS SQL Injection Vulnerability (routine)"
     ]
   },
   "kevLatest": {
-    "date": "2026-12-18",
-    "dueDate": "2026-12-21",
+    "date": "2026-12-22",
+    "dueDate": "2026-12-25",
     "catalogVersion": "2026.12.22",
-    "released": "2026-12-22T15:13:22.7987Z",
+    "released": "2026-12-22T17:44:22.387Z",
     "items": [
       {
-        "cve": "CVE-2026-146857",
-        "vendor": "Mitel",
-        "product": "MiCollab"
+        "cve": "CVE-2026-138442",
+        "vendor": "ServiceNow",
+        "product": "ServiceNow AI Platform"
       },
       {
-        "cve": "CVE-2026-146859",
-        "vendor": "Mitel",
-        "product": "MiCollab"
-      },
-      {
-        "cve": "CVE-2026-146868",
-        "vendor": "Mitel",
-        "product": "MiCollab and MiVoice"
-      },
-      {
-        "cve": "CVE-2026-146879",
-        "vendor": "Mitel",
-        "product": "MiCollab"
-      },
-      {
-        "cve": "CVE-2026-146888",
-        "vendor": "Mitel",
-        "product": "MiCollab"
-      },
-      {
-        "cve": "CVE-2026-152070",
-        "vendor": "Acronis",
-        "product": "Acronis Backup"
-      },
-      {
-        "cve": "CVE-2026-152079",
-        "vendor": "Acronis",
-        "product": "Acronis Backup"
-      },
-      {
-        "cve": "CVE-2026-155111",
-        "vendor": "Mitel",
-        "product": "MiCollab"
-      },
-      {
-        "cve": "CVE-2026-155112",
-        "vendor": "Mitel",
-        "product": "MiCollab"
-      },
-      {
-        "cve": "CVE-2026-155117",
-        "vendor": "Mitel",
-        "product": "MiCollab"
+        "cve": "CVE-2026-145459",
+        "vendor": "Apple",
+        "product": "iOS and iPadOS"
       }
     ]
   },
-  "actions": [],
-  "cves": [],
+  "actions": [
+    {
+      "rank": 1,
+      "cve": "CVE-2026-138442",
+      "priority": "emergency",
+      "title": "Patch or mitigate ServiceNow ServiceNow AI Platform (CVE-2026-138442)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.3; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal ServiceNow ServiceNow AI Platform instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-25."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+        "https://www.first.org/epss/"
+      ]
+    }
+  ],
+  "cves": [
+    {
+      "cve": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "kev": {
+        "dateAdded": "2026-12-22",
+        "dueDate": "2026-12-25",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "4.0",
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "NONE",
+        "source": "psirt@servicenow.com"
+      },
+      "epss": {
+        "score": 0.02836,
+        "percentile": 0.87443,
+        "date": "2026-12-23"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-470"
+      ],
+      "nvdStatus": "Analyzed",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.3; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    },
+    {
+      "cve": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "kev": {
+        "dateAdded": "2026-12-22",
+        "dueDate": "2026-12-25",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "3.1",
+        "score": 7.0,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+        "attackVector": "LOCAL",
+        "privileges": "NONE",
+        "userInteraction": "REQUIRED",
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+      },
+      "epss": {
+        "score": 0.00574,
+        "percentile": 0.48994,
+        "date": "2026-12-23"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-89"
+      ],
+      "nvdStatus": "Analyzed",
+      "priority": "routine",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 7.0; requires local access or high privileges.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://support.apple.com/en-us/150281"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    }
+  ],
   "overflow": 0,
   "campaigns": {
     "status": "not_covered",
@@ -101,9 +210,13 @@
   },
   "remediation": {
     "groups": {
-      "emergency": [],
+      "emergency": [
+        "CVE-2026-138442"
+      ],
       "urgent": [],
-      "routine": [],
+      "routine": [
+        "CVE-2026-145459"
+      ],
       "monitor": []
     },
     "guidance": {
@@ -115,9 +228,14 @@
   },
   "changes": [
     {
-      "cve": "CVE-2026-120705",
-      "type": "epss_change",
-      "detail": "EPSS rose from 0.40 to 0.72 (score date 2026-12-22)."
+      "cve": "CVE-2026-138442",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-22."
+    },
+    {
+      "cve": "CVE-2026-145459",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-22."
     }
   ],
   "sources": [
@@ -125,22 +243,22 @@
       "name": "CISA Known Exploited Vulnerabilities",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "version": "2026.12.22",
-      "released": "2026-12-22T15:13:22.7987Z",
-      "fetchedAt": "2026-12-22T17:44:20Z",
+      "released": "2026-12-22T17:44:22.387Z",
+      "fetchedAt": "2026-12-23T17:38:23Z",
       "status": "ok"
     },
     {
       "name": "FIRST EPSS",
       "url": "https://www.first.org/epss/",
-      "fetchedAt": "2026-12-22T17:44:20Z",
+      "fetchedAt": "2026-12-23T17:38:23Z",
       "status": "ok",
       "note": "Probability estimate; not evidence of exploitation."
     },
     {
       "name": "NVD CVE API 2.0",
       "url": "https://nvd.nist.gov/",
-      "fetchedAt": "2026-12-22T17:44:20Z",
-      "status": "no data",
+      "fetchedAt": "2026-12-23T17:38:23Z",
+      "status": "ok",
       "note": "Enrichment can lag publication by days."
     }
   ],
@@ -155,7 +273,11 @@
       "Zero-days not yet in CISA KEV",
       "Vendor-specific fixed-version validation"
     ],
-    "unknownFields": [],
+    "unknownFields": [
+      "Affected versions",
+      "Exploit maturity",
+      "Fixed versions"
+    ],
     "editorial": {
       "present": false,
       "reviewedBy": null,
@@ -168,8 +290,8 @@
       "DAILY ENTERPRISE CYBERSECURITY",
       "THREAT INTELLIGENCE BRIEF"
     ],
-    "dateLabel": "Tuesday, December 22, 2026",
-    "window": "Reporting window: December 21-22, 2026",
+    "dateLabel": "Wednesday, December 23, 2026",
+    "window": "Reporting window: December 22-23, 2026",
     "prepared": "Automated edition, issued 7:00 AM ET",
     "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
     "sections": [
@@ -181,7 +303,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "The leading newly prioritized issue is **CVE-2026-156964 (Khoj)**, a critical security flaw. Malicious exploitation was not confirmed by tracked sources. No fixed release is mapped in NVD data yet. **CVE-2026-156569 (Webmin)** is another important newly highlighted issue; malicious exploitation was not confirmed."
+            "text": "The leading newly prioritized issue is **CVE-2026-138442 (ServiceNow AI Platform)**, a critical remote code execution flaw; it is listed in CISA KEV on 2026-12-22 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-22. No fixed release is mapped in NVD data yet. **CVE-2026-145459 (Apple iOS and iPadOS)** is another important newly highlighted issue; it is listed in CISA KEV on 2026-12-22 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-22."
           },
           {
             "type": "table",
@@ -192,29 +314,33 @@
             "rows": [
               [
                 "Newly prioritized CVEs",
-                "3: Khoj, Webmin and Daptin"
+                "5: ServiceNow AI Platform, Apple iOS and iPadOS, ECAL CondDB, CVE-2026-158251 and Admin"
               ],
               [
                 "Latest KEV baseline",
-                "1,861 (catalog version 2026.12.22, released 2026-12-22)"
+                "1,863 (catalog version 2026.12.22, released 2026-12-22)"
               ],
               [
                 "New KEV additions",
-                "None verified in reporting window"
+                "CVE-2026-138442 (ServiceNow AI Platform) and CVE-2026-145459 (Apple iOS and iPadOS)"
+              ],
+              [
+                "New zero-day / in-the-wild reports",
+                "CVE-2026-138442 (ServiceNow AI Platform) and CVE-2026-145459 (Apple iOS and iPadOS)"
               ],
               [
                 "Emergency candidates",
-                "None newly highlighted"
+                "1 newly highlighted: exposed ServiceNow AI Platform"
               ],
               [
                 "Complete worldwide High/Critical count",
-                "Not established; 488 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+                "Not established; 601 High/Critical CVEs published to NVD in the window (NVD-scored only)"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**Top five actions:** (1) Apply the vendor fix for Khoj (CVE-2026-156964); (2) apply the vendor fix for Webmin (CVE-2026-156569); (3) apply the vendor fix for Daptin (CVE-2026-156554); (4) close previously reported ONLYOFFICE Workspace, Idunno AntiCsrf, Drupal Core and Optimizely Web Experimentation KEV exposure; (5) examine Khoj hosts for unusual requests and changes."
+            "text": "**Top five actions:** (1) Isolate or patch exposed ServiceNow AI Platform (CVE-2026-138442); (2) update Apple iOS and iPadOS to 27.3.1 or later (CVE-2026-145459); (3) apply the vendor fix for ECAL CondDB (CVE-2026-157272); (4) close previously reported Microsoft .NET Framework, Meta Platforms WhatsApp, F5 BIG-IP APM and F5 AI Guardrails and Red Team KEV exposure; (5) examine ServiceNow AI Platform hosts for unexpected child processes and outbound connections."
           }
         ]
       },
@@ -226,7 +352,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "**CVE-2026-156964 - Khoj vulnerability (CVSS 9.3).** Khoj 1.42.0 before 2.0.0 contains an insecure default configuration that exposes the computer service's VNC port 5900 on all interfaces with a hard-coded password. Unauthenticated remote attackers can log in to the VNC desktop and use passwordless sudo to gain root code execution and reach other Khoj services. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-138442 - ServiceNow AI Platform remote code execution (CVSS 9.3).** ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. Affected releases (NVD): servicenow = australia; servicenow = brazil; servicenow = zurich; +1 more. Fixed package release: not mapped in NVD ranges; 1 vendor patch or advisory reference available. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "table",
@@ -237,41 +363,57 @@
             "rows": [
               [
                 "EPSS / percentile",
-                "1.3% probability / 73rd percentile (FIRST EPSS)"
+                "2.8% probability / 87th percentile (FIRST EPSS)"
               ],
               [
                 "CISA KEV",
-                "Not listed in latest verified baseline"
+                "Listed 2026-12-22; federal due date 2026-12-25"
               ],
               [
                 "Exploitation",
-                "No malicious exploitation confirmed by tracked sources"
+                "Listed in CISA KEV on 2026-12-22 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-22; independently corroborated victim evidence not established"
               ],
               [
                 "Public exploit",
-                "Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified"
+                "No public exploit or proof-of-concept identified in tracked sources"
               ],
               [
                 "Mitigation",
-                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation"
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**CVE-2026-156569 - Webmin authentication bypass (CVSS 9.3).** Webmin through 2.680 contains an authentication bypass vulnerability in miniserv's full PAM conversation login that allows unauthenticated attackers to forge successful logins via whitespace field injection. Attackers can insert spaces and extra fields into the Host header or username so a failed PAM login is parsed as success, gaining root sessions and executing OS commands. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-145459 - Apple iOS and iPadOS SQL injection (CVSS 7).** The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3. Affected releases (NVD): ipados < 27.3.1; iphone os < 27.3.1. Fixed version (first unaffected release per NVD ranges): ipados 27.3.1, iphone os 27.3.1. Attack path: local access required; no authentication required; user interaction required."
           },
           {
             "type": "p",
-            "text": "EPSS: 1.2% probability / 70th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+            "text": "EPSS: 0.6% probability / 48th percentile (FIRST EPSS). CISA KEV: Listed 2026-12-22; federal due date 2026-12-25. Exploitation: Listed in CISA KEV on 2026-12-22 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-22; independently corroborated victim evidence not established. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable.."
           },
           {
             "type": "p",
-            "text": "**CVE-2026-156554 - Daptin authentication bypass (CVSS 9.3).** Daptin before 0.13.85 contains an authentication bypass vulnerability that allows unauthenticated attackers to impersonate administrators by writing to an exposed, unauthenticated Olric cache listener. Attackers can store forged jwt-prefixed tokens that CheckExtractedJWT() accepts without signature validation, or delete OTP and rate-limit keys to replay one-time codes. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-157272 - ECAL CondDB OS command injection (CVSS 9.3).** CMSSW through CMSSW_20_0_0_patch2 contains an OS command injection vulnerability in the ECAL CondDB web application's plot.php via the run parameter. Unauthenticated attackers can inject shell metacharacters that reach popen() through get_rootplot_handle() unquoted, executing commands with web server privileges. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "p",
-            "text": "EPSS: 1.2% probability / 69th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+            "text": "EPSS: 3.6% probability / 89th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-158251 - CVE-2026-158251 OS command injection (CVSS 9.4).** Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters interpolated into ifupdown2 route or SNAT lines, executing commands as root on every cluster node. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; high-privileged authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 2.4% probability / 84th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-157914 - Admin missing authentication (CVSS 9.3).** Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in the Admin.cfc invoke() method that lets unauthenticated attackers reach the cfadmin schedule action before password checks. Attackers can call Admin.cfc invoke with any password to create a scheduled task that writes attacker-controlled .cfm files under the web root, then request them to execute code. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 1.0% probability / 65th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
           }
         ]
       },
@@ -283,15 +425,15 @@
         "blocks": [
           {
             "type": "p",
-            "text": "No new zero-day or in-the-wild exploitation reports beyond CISA KEV were identified for newly prioritized CVEs in tracked sources (Google Project Zero, ENISA EUVD, VulnCheck KEV). No reliable campaign-specific IP addresses, hashes or domains were identified."
+            "text": "CVE-2026-138442 (ServiceNow AI Platform): listed in CISA KEV on 2026-12-22 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-22. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-145459 (Apple iOS and iPadOS): listed in CISA KEV on 2026-12-22 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-22. No named actor, verified victim count or campaign is established in tracked sources. No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds."
           },
           {
             "type": "p",
-            "text": "No new CISA KEV additions were verified in the reporting window. The latest additions remain the 10 entries added December 18, 2026: Mitel MiCollab, Mitel MiCollab, Mitel MiCollab and MiVoice, Mitel MiCollab, Mitel MiCollab and Acronis Acronis Backup. The federal remediation deadline for those entries is **December 21, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+            "text": "CISA added 2 vulnerabilities to the KEV catalog in the reporting window: ServiceNow ServiceNow AI Platform and Apple iOS and iPadOS. The federal remediation deadline is **December 25, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
           },
           {
             "type": "p",
-            "text": "**Defensive hunting:** for Khoj (CVE-2026-156964), review the affected service's logs for unusual requests and changes around the disclosure date; for Webmin (CVE-2026-156569), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for Daptin (CVE-2026-156554), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record."
+            "text": "**Defensive hunting:** for ServiceNow AI Platform (CVE-2026-138442), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Apple iOS and iPadOS (CVE-2026-145459), review database errors and anomalous queries originating from the application; for ECAL CondDB (CVE-2026-157272), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for CVE-2026-158251 (CVE-2026-158251), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host."
           }
         ]
       },
@@ -310,31 +452,31 @@
             "rows": [
               [
                 "Healthcare / medical imaging",
-                "Possible Daptin, Khoj and Webmin exposure; targeting unknown"
+                "Possible Admin, CVE-2026-158251 and ECAL CondDB exposure; targeting unknown"
               ],
               [
                 "Education / research",
-                "Possible Daptin, Khoj and Webmin exposure; targeting unknown"
+                "Possible Admin, CVE-2026-158251 and ECAL CondDB exposure; targeting unknown"
               ],
               [
                 "Technology / software",
-                "Potential Daptin, Khoj and Webmin dependency exposure"
+                "Potential Admin, Apple iOS and iPadOS, CVE-2026-158251 and ECAL CondDB dependency exposure"
               ],
               [
                 "Government / defense",
-                "Possible Daptin, Khoj and Webmin exposure; no new sector-specific targeting confirmed"
+                "Possible Admin, CVE-2026-158251 and ECAL CondDB exposure; no new sector-specific targeting confirmed"
               ],
               [
                 "Financial services",
-                "Possible Daptin, Khoj and Webmin exposure; targeting unknown"
+                "Possible Admin, CVE-2026-158251 and ECAL CondDB exposure; targeting unknown"
               ],
               [
                 "Manufacturing / energy / utilities",
-                "Possible Daptin, Khoj and Webmin exposure; targeting unknown"
+                "Possible Admin, CVE-2026-158251 and ECAL CondDB exposure; targeting unknown"
               ],
               [
                 "Retail / transportation",
-                "Possible Daptin, Khoj and Webmin exposure; targeting unknown"
+                "Possible Admin, CVE-2026-158251 and ECAL CondDB exposure; targeting unknown"
               ]
             ]
           },
@@ -358,22 +500,30 @@
             ],
             "rows": [
               [
-                "Khoj operators",
+                "ServiceNow AI Platform operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "Apple iOS and iPadOS operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "ECAL CondDB operators",
                 "No confirmed malicious exploitation or attribution."
               ],
               [
-                "Webmin operators",
+                "CVE-2026-158251 operators",
                 "No confirmed malicious exploitation or attribution."
               ],
               [
-                "Daptin operators",
+                "Admin operators",
                 "No confirmed malicious exploitation or attribution."
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Khoj, Webmin and Daptin services. These mappings support defensive detection and do not establish actor attribution."
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed ServiceNow AI Platform, ECAL CondDB, CVE-2026-158251 and Admin services. These mappings support defensive detection and do not establish actor attribution."
           }
         ]
       },
@@ -393,22 +543,32 @@
             "rows": [
               [
                 "Emergency",
+                "ServiceNow AI Platform (CVE-2026-138442) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
                 "Unremediated confirmed-exploited ADOdb, Acronis Backup, Adobe Experience Manager, Apache HTTP Server or Apache Tomcat exposure",
                 "Immediate containment and applicable forensic triage"
               ],
               [
                 "Urgent",
-                "Vulnerable Khoj (CVE-2026-156964)",
+                "Vulnerable Apple iOS and iPadOS (CVE-2026-145459)",
+                "Update to 27.3.1 in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable ECAL CondDB (CVE-2026-157272)",
                 "Apply applicable vendor fix in 24-72 hours"
               ],
               [
                 "Urgent",
-                "Vulnerable Webmin (CVE-2026-156569)",
+                "Vulnerable CVE-2026-158251 (CVE-2026-158251)",
                 "Apply applicable vendor fix in 24-72 hours"
               ],
               [
                 "Urgent",
-                "Vulnerable Daptin (CVE-2026-156554)",
+                "Vulnerable Admin (CVE-2026-157914)",
                 "Apply applicable vendor fix in 24-72 hours"
               ],
               [
@@ -443,8 +603,20 @@
             ],
             "rows": [
               [
+                "Khoj CVE-2026-156964",
+                "No significant new development established since December 22"
+              ],
+              [
+                "Webmin CVE-2026-156569",
+                "No significant new development established since December 22"
+              ],
+              [
+                "Daptin CVE-2026-156554",
+                "No significant new development established since December 22"
+              ],
+              [
                 "Squarebox CVE-2026-156441",
-                "Public exploit code now referenced"
+                "No significant new development established since December 21"
               ],
               [
                 "Squarebox CVE-2026-156442",
@@ -469,18 +641,6 @@
               [
                 "Acronis Backup CVE-2026-152079",
                 "No significant new development established since December 19"
-              ],
-              [
-                "Acronis Backup CVE-2026-152070",
-                "No significant new development established since December 19"
-              ],
-              [
-                "Agenta CVE-2026-155908",
-                "No significant new development established since December 19"
-              ],
-              [
-                "Wrapper CVE-2026-155645",
-                "No significant new development established since December 19"
               ]
             ]
           }
@@ -489,16 +649,32 @@
     ],
     "references": [
       {
-        "label": "CVE-2026-156964 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156964"
+        "label": "ServiceNow AI Platform vendor advisory",
+        "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
       },
       {
-        "label": "CVE-2026-156569 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156569"
+        "label": "CVE-2026-138442 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
       },
       {
-        "label": "CVE-2026-156554 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156554"
+        "label": "Apple iOS and iPadOS vendor advisory",
+        "url": "https://support.apple.com/en-us/150281"
+      },
+      {
+        "label": "CVE-2026-145459 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+      },
+      {
+        "label": "CVE-2026-157272 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157272"
+      },
+      {
+        "label": "CVE-2026-158251 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251"
+      },
+      {
+        "label": "CVE-2026-157914 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157914"
       },
       {
         "label": "CISA KEV catalog",
@@ -509,13 +685,15 @@
         "url": "https://www.first.org/epss/"
       }
     ],
-    "footer": "Enterprise Cyber Threat Intelligence | 22 Dec 2026",
+    "footer": "Enterprise Cyber Threat Intelligence | 23 Dec 2026",
     "reviewedBy": null,
-    "generatedAt": "2026-12-22T17:46:53Z",
+    "generatedAt": "2026-12-23T17:40:54Z",
     "prioritized": [
-      "CVE-2026-156964",
-      "CVE-2026-156569",
-      "CVE-2026-156554"
+      "CVE-2026-138442",
+      "CVE-2026-145459",
+      "CVE-2026-157272",
+      "CVE-2026-158251",
+      "CVE-2026-157914"
     ]
   }
 }

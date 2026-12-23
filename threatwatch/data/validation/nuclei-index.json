@@ -1,8 +1,8 @@
 {
   "repo": "projectdiscovery/nuclei-templates",
-  "commit": "97a1e37",
-  "indexedAt": "2026-12-22T17:44:22Z",
-  "count": 5102,
+  "commit": "80b3f91",
+  "indexedAt": "2026-12-23T17:38:27Z",
+  "count": 5112,
   "templates": {
     "CVE-2014-0160": [
       {
@@ -10268,7 +10268,7 @@
       {
         "method": "nuclei",
         "id": "CVE-2017-20194",
-        "name": "Formidable Form Builder < 2.05.03 - Unauthenticated Information Disclosure",
+        "name": "Formidable Form Builder <= 2.05.03 - Unauthenticated Information Disclosure",
         "path": "http/cves/2017/CVE-2017-20194.yaml",
         "protocol": "http",
         "publisher": "ProjectDiscovery nuclei-templates (community)",
@@ -67648,6 +67648,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2025-14436": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2025-14436",
+        "name": "Brevo for WooCommerce - Stored XSS",
+        "path": "http/cves/2025/CVE-2025-14436.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-14436.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "intrusive",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2025-14437": [
       {
         "method": "nuclei",
@@ -67714,6 +67732,24 @@
         "templateSeverity": "medium",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2025-14736": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2025-14736",
+        "name": "DynamiApps Frontend Admin - Privilege Escalation",
+        "path": "http/cves/2025/CVE-2025-14736.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-14736.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "intrusive",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
         "lastReviewed": null,
@@ -75370,6 +75406,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-10750": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-10750",
+        "name": "Royal MCP WordPress - Broken Access Control",
+        "path": "http/cves/2026/CVE-2026-10750.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-10750.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-107654": [
       {
         "method": "nuclei",
@@ -77548,6 +77602,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-128050": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-128050",
+        "name": "Mirth Connect, Open Integration Engine, BridgeLink - Default Administrator API Access",
+        "path": "http/cves/2026/CVE-2026-128050.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-128050.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-1281": [
       {
         "method": "nuclei",
@@ -78556,6 +78628,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-14849": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-14849",
+        "name": "Paid Membership Subscriptions WordPress - Information Disclosure",
+        "path": "http/cves/2026/CVE-2026-14849.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-14849.yaml",
+        "templateSeverity": "low",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-14870": [
       {
         "method": "nuclei",
@@ -78664,6 +78754,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-154269": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-154269",
+        "name": "Drupal Core JSON:API - Restricted Resource Information Disclosure",
+        "path": "http/cves/2026/CVE-2026-154269.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-154269.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-1557": [
       {
         "method": "nuclei",
@@ -78712,6 +78820,24 @@
         "templateSeverity": "critical",
         "upstreamVerified": true,
         "invasiveness": "intrusive",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-157914": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-157914",
+        "name": "Lucee - Missing Authentication",
+        "path": "http/cves/2026/CVE-2026-157914.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-157914.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
         "lastReviewed": null,
@@ -79178,6 +79304,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-19092.yaml",
         "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-19251": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-19251",
+        "name": "Ultimate Member WordPress - Information Disclosure",
+        "path": "http/cves/2026/CVE-2026-19251.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-19251.yaml",
+        "templateSeverity": "medium",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
@@ -87430,6 +87574,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-69157": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-69157",
+        "name": "Atomic Server - Broken Access Control",
+        "path": "http/cves/2026/CVE-2026-69157.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-69157.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-69251": [
       {
         "method": "nuclei",
@@ -89691,6 +89853,24 @@
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-97359.yaml",
         "templateSeverity": "critical",
         "upstreamVerified": false,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-97875": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-97875",
+        "name": "Rojo < 7.7.0 - DNS Rebinding via Local API",
+        "path": "http/cves/2026/CVE-2026-97875.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-97875.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
