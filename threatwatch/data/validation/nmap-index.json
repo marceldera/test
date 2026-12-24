@@ -1,7 +1,7 @@
 {
   "repo": "nmap/nmap",
   "commit": "690fc63",
-  "indexedAt": "2026-12-23T17:38:27Z",
+  "indexedAt": "2026-12-24T17:28:52Z",
   "count": 55,
   "scripts": {
     "CVE-2010-0533": [
@@ -1171,7 +1171,7 @@
         "reviewNote": null
       }
     ],
-    "CVE-2016-0703": [
+    "CVE-2016-0800": [
       {
         "method": "nmap-nse",
         "id": "sslv2-drown",
@@ -1193,7 +1193,7 @@
         "reviewNote": null
       }
     ],
-    "CVE-2016-0800": [
+    "CVE-2016-0703": [
       {
         "method": "nmap-nse",
         "id": "sslv2-drown",

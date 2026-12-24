@@ -1,77 +1,142 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-23",
-  "publishedAt": "2026-12-23T17:38:22Z",
+  "edition": "2026-12-24",
+  "publishedAt": "2026-12-24T17:28:47Z",
   "window": {
-    "start": "2026-12-22T17:44:20Z",
-    "end": "2026-12-23T17:38:22Z",
+    "start": "2026-12-23T17:38:22Z",
+    "end": "2026-12-24T17:28:47Z",
     "note": "KEV additions not present in the previous edition’s catalog snapshot."
   },
   "executive": {
-    "summary": "CISA added 2 vulnerabilities to the Known Exploited Vulnerabilities catalog since the previous edition, affecting ServiceNow, Apple. 1 meet the emergency criteria (confirmed exploitation plus critical severity or unauthenticated network exposure).",
+    "summary": "CISA added 4 vulnerabilities to the Known Exploited Vulnerabilities catalog since the previous edition, affecting Six Apart, Quantum. 3 meet the emergency criteria (confirmed exploitation plus critical severity or unauthenticated network exposure).",
     "summarySource": "generated",
     "counts": {
-      "kevAdded": 2,
+      "kevAdded": 4,
       "kevRansomware": 0,
-      "emergency": 1,
-      "urgent": 0,
-      "criticalHigh": 2,
+      "emergency": 3,
+      "urgent": 1,
+      "criticalHigh": 4,
       "materialChanges": 0,
-      "kevTotal": 1863
+      "kevTotal": 1867
     },
     "developments": [
-      "CVE-2026-138442 — ServiceNow ServiceNow AI Platform: ServiceNow AI Platform Unsafe Reflection Vulnerability (emergency)",
-      "CVE-2026-145459 — Apple iOS and iPadOS: Apple iOS and iPadOS SQL Injection Vulnerability (routine)"
+      "CVE-2026-125615 — Six Apart Movable Type: Six Apart Movable Type OS Command Injection Vulnerability (emergency)",
+      "CVE-2026-156441 — Quantum CatDV: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability (emergency)",
+      "CVE-2026-144980 — Six Apart Movable Type: Six Apart Movable Type Observable Discrepancy Vulnerability (emergency)"
     ]
   },
   "kevLatest": {
-    "date": "2026-12-22",
-    "dueDate": "2026-12-25",
-    "catalogVersion": "2026.12.22",
-    "released": "2026-12-22T17:44:22.387Z",
+    "date": "2026-12-23",
+    "dueDate": "2026-12-26",
+    "catalogVersion": "2026.12.23",
+    "released": "2026-12-23T17:48:01.4745Z",
     "items": [
       {
-        "cve": "CVE-2026-138442",
-        "vendor": "ServiceNow",
-        "product": "ServiceNow AI Platform"
+        "cve": "CVE-2026-125615",
+        "vendor": "Six Apart",
+        "product": "Movable Type"
       },
       {
-        "cve": "CVE-2026-145459",
-        "vendor": "Apple",
-        "product": "iOS and iPadOS"
+        "cve": "CVE-2026-144980",
+        "vendor": "Six Apart",
+        "product": "Movable Type"
+      },
+      {
+        "cve": "CVE-2026-156441",
+        "vendor": "Quantum",
+        "product": "CatDV"
+      },
+      {
+        "cve": "CVE-2026-156442",
+        "vendor": "Quantum",
+        "product": "CatDV"
       }
     ]
   },
   "actions": [
     {
       "rank": 1,
-      "cve": "CVE-2026-138442",
+      "cve": "CVE-2026-125615",
       "priority": "emergency",
-      "title": "Patch or mitigate ServiceNow ServiceNow AI Platform (CVE-2026-138442)",
+      "title": "Patch or mitigate Six Apart Movable Type (CVE-2026-125615)",
       "why": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.3; network-reachable without authentication.",
       "steps": [
         "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Identify internet-facing and internal ServiceNow ServiceNow AI Platform instances.",
+        "Identify internet-facing and internal Six Apart Movable Type instances.",
         "Confirm fixed versions in the vendor advisory before closing the action.",
-        "CISA due date for federal agencies: 2026-12-25."
+        "CISA due date for federal agencies: 2026-12-26."
       ],
       "evidence": [
         "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+        "https://www.first.org/epss/"
+      ]
+    },
+    {
+      "rank": 2,
+      "cve": "CVE-2026-156441",
+      "priority": "emergency",
+      "title": "Patch or mitigate Quantum CatDV (CVE-2026-156441)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.1; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal Quantum CatDV instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-26."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+        "https://www.first.org/epss/"
+      ]
+    },
+    {
+      "rank": 3,
+      "cve": "CVE-2026-144980",
+      "priority": "emergency",
+      "title": "Patch or mitigate Six Apart Movable Type (CVE-2026-144980)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 4.0 8.7; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal Six Apart Movable Type instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-26."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+        "https://www.first.org/epss/"
+      ]
+    },
+    {
+      "rank": 4,
+      "cve": "CVE-2026-156442",
+      "priority": "urgent",
+      "title": "Patch or mitigate Quantum CatDV (CVE-2026-156442)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 8.1.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal Quantum CatDV instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-26."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
         "https://www.first.org/epss/"
       ]
     }
   ],
   "cves": [
     {
-      "cve": "CVE-2026-138442",
-      "vendor": "ServiceNow",
-      "product": "ServiceNow AI Platform",
-      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-      "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "cve": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
       "kev": {
-        "dateAdded": "2026-12-22",
-        "dueDate": "2026-12-25",
+        "dateAdded": "2026-12-23",
+        "dueDate": "2026-12-26",
         "ransomware": "unknown",
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
       },
@@ -88,17 +153,17 @@
         "attackVector": "NETWORK",
         "privileges": "NONE",
         "userInteraction": "NONE",
-        "source": "psirt@servicenow.com"
+        "source": "vultures@jpcert.or.jp"
       },
       "epss": {
-        "score": 0.02836,
-        "percentile": 0.87443,
+        "score": 0.26413,
+        "percentile": 0.98109,
         "date": "2026-12-23"
       },
       "affectedVersions": null,
       "fixedVersions": null,
       "cwes": [
-        "CWE-470"
+        "CWE-78"
       ],
       "nvdStatus": "Analyzed",
       "priority": "emergency",
@@ -110,7 +175,7 @@
         },
         {
           "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
         },
         {
           "label": "FIRST EPSS",
@@ -118,7 +183,15 @@
         },
         {
           "label": "Vendor advisory",
-          "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+          "url": "https://movabletype.org/news/2026/12/mt-932-released.html"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://www.powercms.jp/news/cve-2026-125615.html"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html"
         }
       ],
       "unknown": [
@@ -128,14 +201,14 @@
       ]
     },
     {
-      "cve": "CVE-2026-145459",
-      "vendor": "Apple",
-      "product": "iOS and iPadOS",
-      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
-      "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "cve": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
       "kev": {
-        "dateAdded": "2026-12-22",
-        "dueDate": "2026-12-25",
+        "dateAdded": "2026-12-23",
+        "dueDate": "2026-12-26",
         "ransomware": "unknown",
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
       },
@@ -146,17 +219,161 @@
       "exploitMaturity": null,
       "cvss": {
         "version": "3.1",
-        "score": 7.0,
-        "severity": "HIGH",
-        "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-        "attackVector": "LOCAL",
+        "score": 9.1,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+        "attackVector": "NETWORK",
         "privileges": "NONE",
-        "userInteraction": "REQUIRED",
-        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+        "userInteraction": "NONE",
+        "source": "cve@mitre.org"
       },
       "epss": {
-        "score": 0.00574,
-        "percentile": 0.48994,
+        "score": 0.00817,
+        "percentile": 0.59096,
+        "date": "2026-12-23"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-306"
+      ],
+      "nvdStatus": "Analyzed",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.1; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://www.quantum.com/en/service-support/security-bulletins/"
+        },
+        {
+          "label": "KEV reference",
+          "url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv"
+        },
+        {
+          "label": "KEV reference",
+          "url": "https://www.squarebox.com/download/ServerReleaseNotes.html"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    },
+    {
+      "cve": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "kev": {
+        "dateAdded": "2026-12-23",
+        "dueDate": "2026-12-26",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "4.0",
+        "score": 8.7,
+        "severity": "HIGH",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "NONE",
+        "source": "vultures@jpcert.or.jp"
+      },
+      "epss": {
+        "score": 0.00759,
+        "percentile": 0.5719,
+        "date": "2026-12-23"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-203"
+      ],
+      "nvdStatus": "Analyzed",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 8.7; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://movabletype.org/news/2026/12/mt-933-released.html"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    },
+    {
+      "cve": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "kev": {
+        "dateAdded": "2026-12-23",
+        "dueDate": "2026-12-26",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "3.1",
+        "score": 8.1,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+        "attackVector": "NETWORK",
+        "privileges": "LOW",
+        "userInteraction": "NONE",
+        "source": "nvd@nist.gov"
+      },
+      "epss": {
+        "score": 0.00457,
+        "percentile": 0.41259,
         "date": "2026-12-23"
       },
       "affectedVersions": null,
@@ -165,8 +382,8 @@
         "CWE-89"
       ],
       "nvdStatus": "Analyzed",
-      "priority": "routine",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 7.0; requires local access or high privileges.",
+      "priority": "urgent",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 8.1.",
       "sources": [
         {
           "label": "CISA KEV",
@@ -174,7 +391,7 @@
         },
         {
           "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
         },
         {
           "label": "FIRST EPSS",
@@ -182,7 +399,19 @@
         },
         {
           "label": "Vendor advisory",
-          "url": "https://support.apple.com/en-us/150281"
+          "url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://www.quantum.com/en/service-support/security-bulletins/"
+        },
+        {
+          "label": "KEV reference",
+          "url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv"
+        },
+        {
+          "label": "KEV reference",
+          "url": "https://www.squarebox.com/download/ServerReleaseNotes.html"
         }
       ],
       "unknown": [
@@ -211,12 +440,14 @@
   "remediation": {
     "groups": {
       "emergency": [
-        "CVE-2026-138442"
+        "CVE-2026-125615",
+        "CVE-2026-156441",
+        "CVE-2026-144980"
       ],
-      "urgent": [],
-      "routine": [
-        "CVE-2026-145459"
+      "urgent": [
+        "CVE-2026-156442"
       ],
+      "routine": [],
       "monitor": []
     },
     "guidance": {
@@ -228,36 +459,46 @@
   },
   "changes": [
     {
-      "cve": "CVE-2026-138442",
+      "cve": "CVE-2026-125615",
       "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-22."
+      "detail": "Added to CISA KEV on 2026-12-23."
     },
     {
-      "cve": "CVE-2026-145459",
+      "cve": "CVE-2026-156441",
       "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-22."
+      "detail": "Added to CISA KEV on 2026-12-23."
+    },
+    {
+      "cve": "CVE-2026-144980",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-23."
+    },
+    {
+      "cve": "CVE-2026-156442",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-23."
     }
   ],
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "version": "2026.12.22",
-      "released": "2026-12-22T17:44:22.387Z",
-      "fetchedAt": "2026-12-23T17:38:23Z",
+      "version": "2026.12.23",
+      "released": "2026-12-23T17:48:01.4745Z",
+      "fetchedAt": "2026-12-24T17:28:47Z",
       "status": "ok"
     },
     {
       "name": "FIRST EPSS",
       "url": "https://www.first.org/epss/",
-      "fetchedAt": "2026-12-23T17:38:23Z",
+      "fetchedAt": "2026-12-24T17:28:47Z",
       "status": "ok",
       "note": "Probability estimate; not evidence of exploitation."
     },
     {
       "name": "NVD CVE API 2.0",
       "url": "https://nvd.nist.gov/",
-      "fetchedAt": "2026-12-23T17:38:23Z",
+      "fetchedAt": "2026-12-24T17:28:47Z",
       "status": "ok",
       "note": "Enrichment can lag publication by days."
     }
@@ -290,8 +531,8 @@
       "DAILY ENTERPRISE CYBERSECURITY",
       "THREAT INTELLIGENCE BRIEF"
     ],
-    "dateLabel": "Wednesday, December 23, 2026",
-    "window": "Reporting window: December 22-23, 2026",
+    "dateLabel": "Thursday, December 24, 2026",
+    "window": "Reporting window: December 23-24, 2026",
     "prepared": "Automated edition, issued 7:00 AM ET",
     "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
     "sections": [
@@ -303,7 +544,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "The leading newly prioritized issue is **CVE-2026-138442 (ServiceNow AI Platform)**, a critical remote code execution flaw; it is listed in CISA KEV on 2026-12-22 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-22. No fixed release is mapped in NVD data yet. **CVE-2026-145459 (Apple iOS and iPadOS)** is another important newly highlighted issue; it is listed in CISA KEV on 2026-12-22 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-22."
+            "text": "The leading newly prioritized issue is **CVE-2026-125615 (Six Apart Movable Type)**, a critical OS command injection flaw; it is listed in CISA KEV on 2026-12-23 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-23. A fixed release is identified (movable type 2.20). **CVE-2026-156441 (Quantum CatDV)** is another important newly highlighted issue; it is listed in CISA KEV on 2026-12-23 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-23."
           },
           {
             "type": "table",
@@ -314,33 +555,33 @@
             "rows": [
               [
                 "Newly prioritized CVEs",
-                "5: ServiceNow AI Platform, Apple iOS and iPadOS, ECAL CondDB, CVE-2026-158251 and Admin"
+                "8: Six Apart Movable Type, Quantum CatDV, Six Apart Movable Type, Quantum CatDV, Forgejo, CVE-2026-139968 and 2 more"
               ],
               [
                 "Latest KEV baseline",
-                "1,863 (catalog version 2026.12.22, released 2026-12-22)"
+                "1,867 (catalog version 2026.12.23, released 2026-12-23)"
               ],
               [
                 "New KEV additions",
-                "CVE-2026-138442 (ServiceNow AI Platform) and CVE-2026-145459 (Apple iOS and iPadOS)"
+                "CVE-2026-125615 (Six Apart Movable Type), CVE-2026-156441 (Quantum CatDV), CVE-2026-144980 (Six Apart Movable Type) and CVE-2026-156442 (Quantum CatDV)"
               ],
               [
                 "New zero-day / in-the-wild reports",
-                "CVE-2026-138442 (ServiceNow AI Platform) and CVE-2026-145459 (Apple iOS and iPadOS)"
+                "CVE-2026-125615 (Six Apart Movable Type), CVE-2026-156441 (Quantum CatDV), CVE-2026-144980 (Six Apart Movable Type) and CVE-2026-156442 (Quantum CatDV)"
               ],
               [
                 "Emergency candidates",
-                "1 newly highlighted: exposed ServiceNow AI Platform"
+                "5 newly highlighted: exposed Six Apart Movable Type, exposed Quantum CatDV, exposed Six Apart Movable Type and exposed Quantum CatDV"
               ],
               [
                 "Complete worldwide High/Critical count",
-                "Not established; 601 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+                "Not established; 415 High/Critical CVEs published to NVD in the window (NVD-scored only)"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**Top five actions:** (1) Isolate or patch exposed ServiceNow AI Platform (CVE-2026-138442); (2) update Apple iOS and iPadOS to 27.3.1 or later (CVE-2026-145459); (3) apply the vendor fix for ECAL CondDB (CVE-2026-157272); (4) close previously reported Microsoft .NET Framework, Meta Platforms WhatsApp, F5 BIG-IP APM and F5 AI Guardrails and Red Team KEV exposure; (5) examine ServiceNow AI Platform hosts for unexpected child processes and outbound connections."
+            "text": "**Top five actions:** (1) Isolate or patch exposed Six Apart Movable Type (CVE-2026-125615); (2) isolate or patch exposed Quantum CatDV (CVE-2026-156441); (3) isolate or patch exposed Six Apart Movable Type (CVE-2026-144980); (4) close previously reported JetBrains TeamCity, Fortinet FortiAnalyzer and FortiManager, Palo Alto Networks PAN-OS and Microsoft Windows KEV exposure; (5) examine Six Apart Movable Type hosts for unexpected child processes and outbound connections."
           }
         ]
       },
@@ -352,7 +593,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "**CVE-2026-138442 - ServiceNow AI Platform remote code execution (CVSS 9.3).** ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. Affected releases (NVD): servicenow = australia; servicenow = brazil; servicenow = zurich; +1 more. Fixed package release: not mapped in NVD ranges; 1 vendor patch or advisory reference available. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-125615 - Six Apart Movable Type OS command injection (CVSS 9.3).** Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed. Affected releases (NVD): movable type < 2.20; movable type < 8.8.8; movable type >= 9.0.0, < 9.0.12; +5 more. Fixed version (first unaffected release per NVD ranges): movable type 2.20, movable type 8.8.8, movable type 9.0.12, movable type 9.3.2. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "table",
@@ -363,15 +604,81 @@
             "rows": [
               [
                 "EPSS / percentile",
-                "2.8% probability / 87th percentile (FIRST EPSS)"
+                "74.6% probability / 99th percentile (FIRST EPSS)"
               ],
               [
                 "CISA KEV",
-                "Listed 2026-12-22; federal due date 2026-12-25"
+                "Listed 2026-12-23; federal due date 2026-12-26"
               ],
               [
                 "Exploitation",
-                "Listed in CISA KEV on 2026-12-22 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-22; independently corroborated victim evidence not established"
+                "Listed in CISA KEV on 2026-12-23 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-23; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified"
+              ],
+              [
+                "Mitigation",
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-156441 - Quantum CatDV missing authentication (CVSS 9.1).** Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV. Affected releases (NVD): catdv server < 10.8.1. Fixed version (first unaffected release per NVD ranges): catdv server 10.8.1. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "1.4% probability / 74th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Listed 2026-12-23; federal due date 2026-12-26"
+              ],
+              [
+                "Exploitation",
+                "Listed in CISA KEV on 2026-12-23 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-23; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified"
+              ],
+              [
+                "Mitigation",
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-144980 - Six Apart Movable Type Six Apart Movable Type Observable Discrepancy Vulnerability (CVSS 8.7).** Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information. Affected releases (NVD): movable type < 2.21; movable type < 8.8.9; movable type >= 9.0.0, < 9.0.13; +2 more. Fixed version (first unaffected release per NVD ranges): movable type 2.21, movable type 8.8.9, movable type 9.0.13, movable type 9.3.3. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "1.2% probability / 69th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Listed 2026-12-23; federal due date 2026-12-26"
+              ],
+              [
+                "Exploitation",
+                "Listed in CISA KEV on 2026-12-23 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-23; independently corroborated victim evidence not established"
               ],
               [
                 "Public exploit",
@@ -385,35 +692,81 @@
           },
           {
             "type": "p",
-            "text": "**CVE-2026-145459 - Apple iOS and iPadOS SQL injection (CVSS 7).** The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3. Affected releases (NVD): ipados < 27.3.1; iphone os < 27.3.1. Fixed version (first unaffected release per NVD ranges): ipados 27.3.1, iphone os 27.3.1. Attack path: local access required; no authentication required; user interaction required."
+            "text": "**CVE-2026-156442 - Quantum CatDV SQL injection (CVSS 8.1).** Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV. Affected releases (NVD): catdv server < 10.8.1. Fixed version (first unaffected release per NVD ranges): catdv server 10.8.1. Attack path: network-accessible; low-privileged authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "0.9% probability / 60th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Listed 2026-12-23; federal due date 2026-12-26"
+              ],
+              [
+                "Exploitation",
+                "Listed in CISA KEV on 2026-12-23 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-23; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+              ]
+            ]
           },
           {
             "type": "p",
-            "text": "EPSS: 0.6% probability / 48th percentile (FIRST EPSS). CISA KEV: Listed 2026-12-22; federal due date 2026-12-25. Exploitation: Listed in CISA KEV on 2026-12-22 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-22; independently corroborated victim evidence not established. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable.."
+            "text": "**CVE-2026-159194 - Forgejo type confusion (CVSS 9.9).** Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a pull_request_target event (with access to repository secrets) because a pull request can be created with an unintended Git reference as a base branch, as exploited in the wild in December 2026. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; low-privileged authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "0.6% probability / 50th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Not listed in latest verified baseline"
+              ],
+              [
+                "Exploitation",
+                "Described in its CVE record as exploited in the wild (not yet corroborated by CISA KEV, Project Zero, EUVD or VulnCheck); independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; investigate for signs of prior compromise"
+              ]
+            ]
           },
           {
             "type": "p",
-            "text": "**CVE-2026-157272 - ECAL CondDB OS command injection (CVSS 9.3).** CMSSW through CMSSW_20_0_0_patch2 contains an OS command injection vulnerability in the ECAL CondDB web application's plot.php via the run parameter. Unauthenticated attackers can inject shell metacharacters that reach popen() through get_rootplot_handle() unquoted, executing commands with web server privileges. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-139968 - CVE-2026-139968 code injection (CVSS 9.3).** Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "p",
-            "text": "EPSS: 3.6% probability / 89th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+            "text": "EPSS: 1.1% probability / 67th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
           },
           {
             "type": "p",
-            "text": "**CVE-2026-158251 - CVE-2026-158251 OS command injection (CVSS 9.4).** Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters interpolated into ifupdown2 route or SNAT lines, executing commands as root on every cluster node. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; high-privileged authentication required; no user interaction required."
-          },
-          {
-            "type": "p",
-            "text": "EPSS: 2.4% probability / 84th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; monitor for exploitation."
-          },
-          {
-            "type": "p",
-            "text": "**CVE-2026-157914 - Admin missing authentication (CVSS 9.3).** Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in the Admin.cfc invoke() method that lets unauthenticated attackers reach the cfadmin schedule action before password checks. Attackers can call Admin.cfc invoke with any password to create a scheduled task that writes attacker-controlled .cfm files under the web root, then request them to execute code. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
-          },
-          {
-            "type": "p",
-            "text": "EPSS: 1.0% probability / 65th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+            "text": "Also prioritized: CVE-2026-158813 (HandleAlterConfig, urgent); CVE-2026-14284 (CVE-2026-14284, urgent). Details are in the Vulnerability Validation catalog."
           }
         ]
       },
@@ -425,15 +778,15 @@
         "blocks": [
           {
             "type": "p",
-            "text": "CVE-2026-138442 (ServiceNow AI Platform): listed in CISA KEV on 2026-12-22 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-22. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-145459 (Apple iOS and iPadOS): listed in CISA KEV on 2026-12-22 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-22. No named actor, verified victim count or campaign is established in tracked sources. No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds."
+            "text": "CVE-2026-125615 (Six Apart Movable Type): listed in CISA KEV on 2026-12-23 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-23. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-156441 (Quantum CatDV): listed in CISA KEV on 2026-12-23 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-23. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-144980 (Six Apart Movable Type): listed in CISA KEV on 2026-12-23 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-23. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-156442 (Quantum CatDV): listed in CISA KEV on 2026-12-23 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-23. No named actor, verified victim count or campaign is established in tracked sources. No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds."
           },
           {
             "type": "p",
-            "text": "CISA added 2 vulnerabilities to the KEV catalog in the reporting window: ServiceNow ServiceNow AI Platform and Apple iOS and iPadOS. The federal remediation deadline is **December 25, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+            "text": "CISA added 4 vulnerabilities to the KEV catalog in the reporting window: Six Apart Movable Type, Quantum CatDV, Six Apart Movable Type and Quantum CatDV. The federal remediation deadline is **December 26, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
           },
           {
             "type": "p",
-            "text": "**Defensive hunting:** for ServiceNow AI Platform (CVE-2026-138442), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Apple iOS and iPadOS (CVE-2026-145459), review database errors and anomalous queries originating from the application; for ECAL CondDB (CVE-2026-157272), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for CVE-2026-158251 (CVE-2026-158251), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host."
+            "text": "**Defensive hunting:** for Six Apart Movable Type (CVE-2026-125615), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for Quantum CatDV (CVE-2026-156441), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for Six Apart Movable Type (CVE-2026-144980), review the affected service's logs for unusual requests and changes around the disclosure date; for Quantum CatDV (CVE-2026-156442), review database errors and anomalous queries originating from the application."
           }
         ]
       },
@@ -452,31 +805,31 @@
             "rows": [
               [
                 "Healthcare / medical imaging",
-                "Possible Admin, CVE-2026-158251 and ECAL CondDB exposure; targeting unknown"
+                "Possible CVE-2026-139968, Forgejo and Quantum CatDV exposure; targeting unknown"
               ],
               [
                 "Education / research",
-                "Possible Admin, CVE-2026-158251 and ECAL CondDB exposure; targeting unknown"
+                "Possible CVE-2026-139968, Forgejo and Quantum CatDV exposure; targeting unknown"
               ],
               [
                 "Technology / software",
-                "Potential Admin, Apple iOS and iPadOS, CVE-2026-158251 and ECAL CondDB dependency exposure"
+                "Potential CVE-2026-139968, Forgejo, Quantum CatDV and Six Apart Movable Type dependency exposure"
               ],
               [
                 "Government / defense",
-                "Possible Admin, CVE-2026-158251 and ECAL CondDB exposure; no new sector-specific targeting confirmed"
+                "Possible CVE-2026-139968, Forgejo and Quantum CatDV exposure; no new sector-specific targeting confirmed"
               ],
               [
                 "Financial services",
-                "Possible Admin, CVE-2026-158251 and ECAL CondDB exposure; targeting unknown"
+                "Possible CVE-2026-139968, Forgejo and Quantum CatDV exposure; targeting unknown"
               ],
               [
                 "Manufacturing / energy / utilities",
-                "Possible Admin, CVE-2026-158251 and ECAL CondDB exposure; targeting unknown"
+                "Possible CVE-2026-139968, Forgejo and Quantum CatDV exposure; targeting unknown"
               ],
               [
                 "Retail / transportation",
-                "Possible Admin, CVE-2026-158251 and ECAL CondDB exposure; targeting unknown"
+                "Possible CVE-2026-139968, Forgejo and Quantum CatDV exposure; targeting unknown"
               ]
             ]
           },
@@ -500,30 +853,34 @@
             ],
             "rows": [
               [
-                "ServiceNow AI Platform operators",
+                "Six Apart Movable Type operators",
                 "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
               ],
               [
-                "Apple iOS and iPadOS operators",
+                "Quantum CatDV operators",
                 "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
               ],
               [
-                "ECAL CondDB operators",
-                "No confirmed malicious exploitation or attribution."
+                "Six Apart Movable Type operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
               ],
               [
-                "CVE-2026-158251 operators",
-                "No confirmed malicious exploitation or attribution."
+                "Quantum CatDV operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
               ],
               [
-                "Admin operators",
+                "Forgejo operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "CVE-2026-139968 operators",
                 "No confirmed malicious exploitation or attribution."
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed ServiceNow AI Platform, ECAL CondDB, CVE-2026-158251 and Admin services. These mappings support defensive detection and do not establish actor attribution."
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Six Apart Movable Type, Quantum CatDV, Six Apart Movable Type and Quantum CatDV services. These mappings support defensive detection and do not establish actor attribution."
           }
         ]
       },
@@ -543,7 +900,27 @@
             "rows": [
               [
                 "Emergency",
-                "ServiceNow AI Platform (CVE-2026-138442) reachable from untrusted networks",
+                "Six Apart Movable Type (CVE-2026-125615) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "Quantum CatDV (CVE-2026-156441) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "Six Apart Movable Type (CVE-2026-144980) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "Quantum CatDV (CVE-2026-156442) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "Forgejo (CVE-2026-159194) reachable from untrusted networks",
                 "Isolate immediately; investigate and mitigate within 24 hours"
               ],
               [
@@ -553,22 +930,7 @@
               ],
               [
                 "Urgent",
-                "Vulnerable Apple iOS and iPadOS (CVE-2026-145459)",
-                "Update to 27.3.1 in 24-72 hours"
-              ],
-              [
-                "Urgent",
-                "Vulnerable ECAL CondDB (CVE-2026-157272)",
-                "Apply applicable vendor fix in 24-72 hours"
-              ],
-              [
-                "Urgent",
-                "Vulnerable CVE-2026-158251 (CVE-2026-158251)",
-                "Apply applicable vendor fix in 24-72 hours"
-              ],
-              [
-                "Urgent",
-                "Vulnerable Admin (CVE-2026-157914)",
+                "Vulnerable CVE-2026-139968 (CVE-2026-139968)",
                 "Apply applicable vendor fix in 24-72 hours"
               ],
               [
@@ -603,6 +965,26 @@
             ],
             "rows": [
               [
+                "ServiceNow AI Platform CVE-2026-138442",
+                "No significant new development established since December 23"
+              ],
+              [
+                "Apple iOS and iPadOS CVE-2026-145459",
+                "No significant new development established since December 23"
+              ],
+              [
+                "ECAL CondDB CVE-2026-157272",
+                "No significant new development established since December 23"
+              ],
+              [
+                "CVE-2026-158251 CVE-2026-158251",
+                "No significant new development established since December 23"
+              ],
+              [
+                "Admin CVE-2026-157914",
+                "No significant new development established since December 23"
+              ],
+              [
                 "Khoj CVE-2026-156964",
                 "No significant new development established since December 22"
               ],
@@ -615,32 +997,12 @@
                 "No significant new development established since December 22"
               ],
               [
-                "Squarebox CVE-2026-156441",
-                "No significant new development established since December 21"
+                "Quantum CatDV CVE-2026-156441",
+                "Added to CISA KEV on 2026-12-23; exploitation now reported by ENISA EUVD; fixed-version or patch reference added"
               ],
               [
-                "Squarebox CVE-2026-156442",
-                "No significant new development established since December 21"
-              ],
-              [
-                "LoginController CVE-2026-156125",
-                "No significant new development established since December 21"
-              ],
-              [
-                "Lambda CVE-2026-156317",
-                "No significant new development established since December 21"
-              ],
-              [
-                "Kerberos 5 CVE-2026-155441",
-                "No significant new development established since December 21"
-              ],
-              [
-                "CVE-2026-152009 CVE-2026-152009",
-                "No significant new development established since December 20"
-              ],
-              [
-                "Acronis Backup CVE-2026-152079",
-                "No significant new development established since December 19"
+                "Quantum CatDV CVE-2026-156442",
+                "Added to CISA KEV on 2026-12-23; exploitation now reported by ENISA EUVD; fixed-version or patch reference added"
               ]
             ]
           }
@@ -649,32 +1011,40 @@
     ],
     "references": [
       {
-        "label": "ServiceNow AI Platform vendor advisory",
-        "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+        "label": "Six Apart Movable Type vendor advisory",
+        "url": "https://movabletype.org/news/2026/12/mt-932-released.html"
       },
       {
-        "label": "CVE-2026-138442 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+        "label": "CVE-2026-125615 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
       },
       {
-        "label": "Apple iOS and iPadOS vendor advisory",
-        "url": "https://support.apple.com/en-us/150281"
+        "label": "Quantum CatDV vendor advisory",
+        "url": "https://www.quantum.com/en/service-support/security-bulletins/"
       },
       {
-        "label": "CVE-2026-145459 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+        "label": "CVE-2026-156441 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
       },
       {
-        "label": "CVE-2026-157272 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157272"
+        "label": "Six Apart Movable Type vendor advisory",
+        "url": "https://movabletype.org/news/2026/12/mt-933-released.html"
       },
       {
-        "label": "CVE-2026-158251 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251"
+        "label": "CVE-2026-144980 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
       },
       {
-        "label": "CVE-2026-157914 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157914"
+        "label": "CVE-2026-156442 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+      },
+      {
+        "label": "CVE-2026-159194 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159194"
+      },
+      {
+        "label": "CVE-2026-139968 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
       },
       {
         "label": "CISA KEV catalog",
@@ -685,15 +1055,18 @@
         "url": "https://www.first.org/epss/"
       }
     ],
-    "footer": "Enterprise Cyber Threat Intelligence | 23 Dec 2026",
+    "footer": "Enterprise Cyber Threat Intelligence | 24 Dec 2026",
     "reviewedBy": null,
-    "generatedAt": "2026-12-23T17:40:54Z",
+    "generatedAt": "2026-12-24T17:30:34Z",
     "prioritized": [
-      "CVE-2026-138442",
-      "CVE-2026-145459",
-      "CVE-2026-157272",
-      "CVE-2026-158251",
-      "CVE-2026-157914"
+      "CVE-2026-125615",
+      "CVE-2026-156441",
+      "CVE-2026-144980",
+      "CVE-2026-156442",
+      "CVE-2026-159194",
+      "CVE-2026-139968",
+      "CVE-2026-158813",
+      "CVE-2026-14284"
     ]
   }
 }

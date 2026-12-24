@@ -1,6 +1,11 @@
 {
   "editions": [
     {
+      "edition": "2026-12-24",
+      "kevAdded": 4,
+      "emergency": 3
+    },
+    {
       "edition": "2026-12-23",
       "kevAdded": 2,
       "emergency": 1

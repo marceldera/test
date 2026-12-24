@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "month": "2026-12",
   "complete": false,
-  "updatedAt": "2026-12-23T17:38:22Z",
+  "updatedAt": "2026-12-24T17:28:47Z",
   "metrics": [
     {
       "id": "kev_added",
       "label": "New KEV entries",
-      "value": 53,
+      "value": 57,
       "rule": "CVE entries whose CISA dateAdded falls in the month.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-23 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-23T17:38:22Z"
+      "window": "2026-12-01 to 2026-12-24 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-24T17:28:47Z"
     },
     {
       "id": "vendors",
       "label": "Distinct vendors",
-      "value": 30,
+      "value": 32,
       "rule": "Unique vendorProject values among the month’s KEV entries.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-23 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-23T17:38:22Z"
+      "window": "2026-12-01 to 2026-12-24 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-24T17:28:47Z"
     },
     {
       "id": "ransomware",
@@ -28,17 +28,17 @@
       "value": 1,
       "rule": "Month’s KEV entries where CISA sets knownRansomwareCampaignUse = Known.",
       "source": "CISA KEV",
-      "window": "2026-12-01 to 2026-12-23 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-23T17:38:22Z"
+      "window": "2026-12-01 to 2026-12-24 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-24T17:28:47Z"
     },
     {
       "id": "epss90",
       "label": "EPSS ≥ 90th percentile",
-      "value": 27,
+      "value": 28,
       "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-23).",
       "source": "FIRST EPSS",
-      "window": "2026-12-01 to 2026-12-23 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-23T17:38:22Z"
+      "window": "2026-12-01 to 2026-12-24 (dateAdded, ET calendar)",
+      "updatedAt": "2026-12-24T17:28:47Z"
     }
   ],
   "notice": "These are CISA KEV catalog counts, not a count of total cyber incidents.",
@@ -625,6 +625,50 @@
       "epssPercentile": 0.48994,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-23",
+      "cve": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "concern": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.98109,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-23",
+      "cve": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "concern": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.5719,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-23",
+      "cve": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "concern": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.59096,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "date": "2026-12-23",
+      "cve": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "concern": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "ransomware": "unknown",
+      "epssPercentile": 0.41259,
+      "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     }
   ],
   "report": {
@@ -635,7 +679,7 @@
       "THREAT INTELLIGENCE SUMMARY"
     ],
     "dateLabel": "December 2026",
-    "window": "Reporting period: December 1-23, 2026 (month to date)",
+    "window": "Reporting period: December 1-24, 2026 (month to date)",
     "prepared": "Automated summary, refreshed daily at 7:00 AM ET",
     "sourceNote": "Compiled automatically from CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, VulnCheck, Metasploit, Exploit-DB, PoC-in-GitHub and MITRE ATT&CK. Counts are catalog counts, not a count of cyber incidents; anything the sources do not establish is stated as not established.",
     "sections": [
@@ -647,7 +691,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "CISA added **53 vulnerabilities** to the KEV catalog in December 2026 (month to date through December 23, 2026), spanning 30 vendors. CISA flags known ransomware use for 1 of them. The highest-likelihood additions by EPSS were **CVE-2022-0342 (Zyxel Multiple Firewalls)** and **CVE-2026-142748 (Microsoft .NET Framework)**. Outside KEV, 10 further CVEs were reported exploited or tracked as zero-days by Google Project Zero, ENISA EUVD or VulnCheck."
+            "text": "CISA added **57 vulnerabilities** to the KEV catalog in December 2026 (month to date through December 24, 2026), spanning 32 vendors. CISA flags known ransomware use for 1 of them. The highest-likelihood additions by EPSS were **CVE-2022-0342 (Zyxel Multiple Firewalls)** and **CVE-2026-142748 (Microsoft .NET Framework)**. Outside KEV, 10 further CVEs were reported exploited or tracked as zero-days by Google Project Zero, ENISA EUVD or VulnCheck."
           },
           {
             "type": "table",
@@ -658,11 +702,11 @@
             "rows": [
               [
                 "New KEV entries",
-                "53"
+                "57"
               ],
               [
                 "Distinct vendors",
-                "30"
+                "32"
               ],
               [
                 "Known ransomware use",
@@ -670,7 +714,7 @@
               ],
               [
                 "EPSS ≥ 90th percentile",
-                "27 of the month's KEV entries"
+                "28 of the month's KEV entries"
               ],
               [
                 "Exploited or zero-day outside KEV",
@@ -678,11 +722,11 @@
               ],
               [
                 "Public exploit code referenced",
-                "30 of the month's KEV entries"
+                "32 of the month's KEV entries"
               ],
               [
                 "CVEs published to NVD",
-                "17,774 (8,142 High/Critical)"
+                "18,225 (8,332 High/Critical)"
               ]
             ]
           },
@@ -754,10 +798,10 @@
                 "CISA KEV 2026-12-16; ENISA EUVD; EPSS 99th pct; public exploit"
               ],
               [
-                "CVE-2026-142383",
-                "Fortinet FortiWeb",
-                "path traversal",
-                "CISA KEV 2026-12-16; ENISA EUVD; EPSS 99th pct; public exploit"
+                "CVE-2026-125615",
+                "Six Apart Movable Type",
+                "OS command injection",
+                "CISA KEV 2026-12-23; ENISA EUVD; EPSS 99th pct; public exploit"
               ],
               [
                 "CVE-2025-52913",
@@ -795,7 +839,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "KEV additions by week: week of Nov 30: 2; week of Dec 7: 12; week of Dec 14: 37; week of Dec 21: 2."
+            "text": "KEV additions by week: week of Nov 30: 2; week of Dec 7: 12; week of Dec 14: 37; week of Dec 21: 6."
           },
           {
             "type": "p",
@@ -867,7 +911,7 @@
           },
           {
             "type": "p",
-            "text": "**Defensive hunting focus:** unauthorized administrative access and configuration changes (17 CVEs); unexpected child processes and outbound connections (15 CVEs); unusual requests and changes (14 CVEs)."
+            "text": "**Defensive hunting focus:** unauthorized administrative access and configuration changes (18 CVEs); unexpected child processes and outbound connections (16 CVEs); unusual requests and changes (15 CVEs)."
           }
         ]
       },
@@ -931,9 +975,9 @@
                 "FortiAnalyzer and FortiManager and FortiWeb"
               ],
               [
-                "Veeam",
+                "Quantum",
                 "2",
-                "Service Provider Console"
+                "CatDV"
               ]
             ]
           },
@@ -946,31 +990,31 @@
             "rows": [
               [
                 "Healthcare / medical imaging",
-                "Possible Broadcom VMware vCenter Server, Fortinet FortiWeb and Grafana exposure; targeting unknown"
+                "Possible Broadcom VMware vCenter Server, Grafana and Microsoft .NET Framework exposure; targeting unknown"
               ],
               [
                 "Education / research",
-                "Possible Broadcom VMware vCenter Server, Fortinet FortiWeb and Grafana exposure; targeting unknown"
+                "Possible Broadcom VMware vCenter Server, Grafana and Microsoft .NET Framework exposure; targeting unknown"
               ],
               [
                 "Technology / software",
-                "Potential Broadcom VMware vCenter Server, Fortinet FortiWeb, Grafana and Microsoft .NET Framework dependency exposure"
+                "Potential Broadcom VMware vCenter Server, Grafana, Microsoft .NET Framework and Microsoft Windows dependency exposure"
               ],
               [
                 "Government / defense",
-                "Possible Broadcom VMware vCenter Server, Fortinet FortiWeb and Grafana exposure; no new sector-specific targeting confirmed"
+                "Possible Broadcom VMware vCenter Server, Grafana and Microsoft .NET Framework exposure; no new sector-specific targeting confirmed"
               ],
               [
                 "Financial services",
-                "Possible Broadcom VMware vCenter Server, Fortinet FortiWeb and Grafana exposure; targeting unknown"
+                "Possible Broadcom VMware vCenter Server, Grafana and Microsoft .NET Framework exposure; targeting unknown"
               ],
               [
                 "Manufacturing / energy / utilities",
-                "Possible Broadcom VMware vCenter Server, Fortinet FortiWeb and Grafana exposure; targeting unknown"
+                "Possible Broadcom VMware vCenter Server, Grafana and Microsoft .NET Framework exposure; targeting unknown"
               ],
               [
                 "Retail / transportation",
-                "Possible Broadcom VMware vCenter Server, Fortinet FortiWeb and Grafana exposure; targeting unknown"
+                "Possible Broadcom VMware vCenter Server, Grafana and Microsoft .NET Framework exposure; targeting unknown"
               ]
             ]
           },
@@ -994,7 +1038,7 @@
             ],
             "rows": [
               [
-                "Remaining 63 exploited CVEs",
+                "Remaining 67 exploited CVEs",
                 "Unknown; identity, motivation and geographic targeting not established in tracked sources."
               ]
             ]
@@ -1055,16 +1099,6 @@
             ],
             "rows": [
               [
-                "December 23, 2026",
-                "CVE-2026-144435",
-                "F5 AI Guardrails and Red Team"
-              ],
-              [
-                "December 23, 2026",
-                "CVE-2026-23871",
-                "Meta Platforms WhatsApp"
-              ],
-              [
                 "December 24, 2026",
                 "CVE-2026-0342",
                 "Palo Alto Networks PAN-OS"
@@ -1078,6 +1112,26 @@
                 "December 25, 2026",
                 "CVE-2026-145459",
                 "Apple iOS and iPadOS"
+              ],
+              [
+                "December 26, 2026",
+                "CVE-2026-125615",
+                "Six Apart Movable Type"
+              ],
+              [
+                "December 26, 2026",
+                "CVE-2026-144980",
+                "Six Apart Movable Type"
+              ],
+              [
+                "December 26, 2026",
+                "CVE-2026-156441",
+                "Quantum CatDV"
+              ],
+              [
+                "December 26, 2026",
+                "CVE-2026-156442",
+                "Quantum CatDV"
               ],
               [
                 "December 30, 2026",
@@ -1102,11 +1156,6 @@
               [
                 "January 1, 2027",
                 "CVE-2026-152070",
-                "Acronis Backup"
-              ],
-              [
-                "January 1, 2027",
-                "CVE-2026-152079",
                 "Acronis Backup"
               ]
             ]
@@ -1445,6 +1494,26 @@
                 "2026-12-22",
                 "CVE-2026-145459",
                 "Apple iOS and iPadOS SQL Injection Vulnerability"
+              ],
+              [
+                "2026-12-23",
+                "CVE-2026-125615",
+                "Six Apart Movable Type OS Command Injection Vulnerability"
+              ],
+              [
+                "2026-12-23",
+                "CVE-2026-144980",
+                "Six Apart Movable Type Observable Discrepancy Vulnerability"
+              ],
+              [
+                "2026-12-23",
+                "CVE-2026-156441",
+                "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability"
+              ],
+              [
+                "2026-12-23",
+                "CVE-2026-156442",
+                "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability"
               ]
             ]
           }
@@ -1490,6 +1559,6 @@
       }
     ],
     "footer": "Enterprise Cyber Threat Intelligence | December 2026",
-    "generatedAt": "2026-12-23T17:40:55Z"
+    "generatedAt": "2026-12-24T17:30:35Z"
   }
 }
