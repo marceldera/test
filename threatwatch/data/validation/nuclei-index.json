@@ -1,8 +1,8 @@
 {
   "repo": "projectdiscovery/nuclei-templates",
-  "commit": "0ccb2e1",
-  "indexedAt": "2026-12-24T17:28:52Z",
-  "count": 5113,
+  "commit": "53e4a92",
+  "indexedAt": "2026-12-25T17:25:39Z",
+  "count": 5118,
   "templates": {
     "CVE-2014-0160": [
       {
@@ -76648,6 +76648,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-119155": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-119155",
+        "name": "wpForo Forum - SQL Injection",
+        "path": "http/cves/2026/CVE-2026-119155.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-119155.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-119199": [
       {
         "method": "nuclei",
@@ -84370,6 +84388,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-44573": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-44573",
+        "name": "Next.js Pages Router i18n - Middleware Authorization Bypass",
+        "path": "http/cves/2026/CVE-2026-44573.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-44573.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-44825": [
       {
         "method": "nuclei",
@@ -87250,6 +87286,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-64854": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-64854",
+        "name": "Versity Gateway - LDAP Injection",
+        "path": "http/cves/2026/CVE-2026-64854.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-64854.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-64858": [
       {
         "method": "nuclei",
@@ -89716,6 +89770,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-94599": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-94599",
+        "name": "NukeViet CMS 4.5.00 - 4.6.01 - Reflected Cross-Site Scripting",
+        "path": "http/cves/2026/CVE-2026-94599.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-94599.yaml",
+        "templateSeverity": "medium",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-9506": [
       {
         "method": "nuclei",
@@ -89726,6 +89798,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-9506.yaml",
         "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-95858": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-95858",
+        "name": "CircleCI MCP Server - Remote Code Execution",
+        "path": "http/cves/2026/CVE-2026-95858.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-95858.yaml",
+        "templateSeverity": "critical",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
