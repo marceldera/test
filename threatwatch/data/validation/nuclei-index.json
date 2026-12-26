@@ -1,8 +1,8 @@
 {
   "repo": "projectdiscovery/nuclei-templates",
-  "commit": "53e4a92",
-  "indexedAt": "2026-12-25T17:25:39Z",
-  "count": 5118,
+  "commit": "9e552cf",
+  "indexedAt": "2026-12-26T16:41:49Z",
+  "count": 5119,
   "templates": {
     "CVE-2014-0160": [
       {
@@ -77559,6 +77559,24 @@
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-126997.yaml",
         "templateSeverity": "high",
         "upstreamVerified": false,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-127006": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-127006",
+        "name": "Nexi XPay - Cross-Site Scripting",
+        "path": "http/cves/2026/CVE-2026-127006.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-127006.yaml",
+        "templateSeverity": "high",
+        "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
