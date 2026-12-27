@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "month": "2026-07",
   "complete": true,
-  "updatedAt": "2026-12-26T16:41:48Z",
+  "updatedAt": "2026-12-27T17:09:00Z",
   "metrics": [
     {
       "id": "kev_added",
@@ -11,7 +11,7 @@
       "rule": "CVE entries whose CISA dateAdded falls in the month.",
       "source": "CISA KEV",
       "window": "2026-07-01 to 2026-07-31 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-26T16:41:48Z"
+      "updatedAt": "2026-12-27T17:09:00Z"
     },
     {
       "id": "vendors",
@@ -20,7 +20,7 @@
       "rule": "Unique vendorProject values among the month’s KEV entries.",
       "source": "CISA KEV",
       "window": "2026-07-01 to 2026-07-31 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-26T16:41:48Z"
+      "updatedAt": "2026-12-27T17:09:00Z"
     },
     {
       "id": "ransomware",
@@ -29,16 +29,16 @@
       "rule": "Month’s KEV entries where CISA sets knownRansomwareCampaignUse = Known.",
       "source": "CISA KEV",
       "window": "2026-07-01 to 2026-07-31 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-26T16:41:48Z"
+      "updatedAt": "2026-12-27T17:09:00Z"
     },
     {
       "id": "epss90",
       "label": "EPSS ≥ 90th percentile",
       "value": 23,
-      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-26).",
+      "rule": "Month’s KEV entries with EPSS percentile ≥ 0.90 (scores as of 2026-12-27).",
       "source": "FIRST EPSS",
       "window": "2026-07-01 to 2026-07-31 (dateAdded, ET calendar)",
-      "updatedAt": "2026-12-26T16:41:48Z"
+      "updatedAt": "2026-12-27T17:09:00Z"
     }
   ],
   "notice": "These are CISA KEV catalog counts, not a count of total cyber incidents.",
@@ -83,7 +83,7 @@
       "product": "Langflow",
       "concern": "Langflow Authorization Bypass Through User-Controlled Key Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99494,
+      "epssPercentile": 0.99493,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -116,7 +116,7 @@
       "product": "Forms",
       "concern": "Balbooa Forms Unrestricted Upload of File with Dangerous Type Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.99838,
+      "epssPercentile": 0.99837,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -127,7 +127,7 @@
       "product": "IOS",
       "concern": "Cisco IOS Cross-Site Request Forgery Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98525,
+      "epssPercentile": 0.98526,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -160,7 +160,7 @@
       "product": "Active Directory Federation Services",
       "concern": "Microsoft Active Directory Federation Services Insufficient Granularity of Access Control Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.85424,
+      "epssPercentile": 0.85433,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -182,7 +182,7 @@
       "product": "KNX Protocol Connection Authorization Option 1",
       "concern": "KNX Association KNX Protocol Connection Authorization Option 1 Overly Restrictive Account Lockout Mechanism Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.73414,
+      "epssPercentile": 0.73429,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -193,7 +193,7 @@
       "product": "E-Business Suite",
       "concern": "Oracle E-Business Suite Improper Privilege Management Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.9682,
+      "epssPercentile": 0.96822,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -237,7 +237,7 @@
       "product": "DD-WRT",
       "concern": "DD-WRT Stack-Based Buffer Overflow Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.97038,
+      "epssPercentile": 0.9704,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -303,7 +303,7 @@
       "product": "FortiOS",
       "concern": "Fortinet FortiOS Exposure of Sensitive Information to an Unauthorized Actor Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.98278,
+      "epssPercentile": 0.98279,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -314,7 +314,7 @@
       "product": "VeloCloud Orchestrator",
       "concern": "Arista VeloCloud Orchestrator On-Prem OS Command Injection Vulnerability",
       "ransomware": "unknown",
-      "epssPercentile": 0.79348,
+      "epssPercentile": 0.7936,
       "confidence": "Exploitation confirmed (CISA KEV); attribution not assessed",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
@@ -889,6 +889,6 @@
       }
     ],
     "footer": "Enterprise Cyber Threat Intelligence | July 2026",
-    "generatedAt": "2026-12-26T16:44:17Z"
+    "generatedAt": "2026-12-27T17:10:40Z"
   }
 }

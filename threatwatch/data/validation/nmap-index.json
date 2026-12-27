@@ -1,7 +1,7 @@
 {
   "repo": "nmap/nmap",
-  "commit": "690fc63",
-  "indexedAt": "2026-12-26T16:41:49Z",
+  "commit": "8a229ad",
+  "indexedAt": "2026-12-27T17:09:01Z",
   "count": 55,
   "scripts": {
     "CVE-2010-0533": [
