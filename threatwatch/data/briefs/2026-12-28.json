@@ -1,0 +1,922 @@
+{
+  "schemaVersion": 1,
+  "edition": "2026-12-28",
+  "publishedAt": "2026-12-28T21:12:31Z",
+  "window": {
+    "start": "2026-12-27T17:09:00Z",
+    "end": "2026-12-28T21:12:31Z",
+    "note": "KEV additions not present in the previous edition’s catalog snapshot."
+  },
+  "executive": {
+    "summary": "CISA added 3 vulnerabilities to the Known Exploited Vulnerabilities catalog since the previous edition, affecting Six Apart, SonicWall, Rocket Software. 3 meet the emergency criteria (confirmed exploitation plus critical severity or unauthenticated network exposure).",
+    "summarySource": "generated",
+    "counts": {
+      "kevAdded": 3,
+      "kevRansomware": 0,
+      "emergency": 3,
+      "urgent": 0,
+      "criticalHigh": 2,
+      "materialChanges": 0,
+      "kevTotal": 1870
+    },
+    "developments": [
+      "CVE-2026-139968 — Six Apart Movable Type: Six Apart Movable Type Code Injection Vulnerability (emergency)",
+      "CVE-2026-152654 — SonicWall SMA1000 Appliances: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (emergency)",
+      "CVE-2026-155261 — Rocket Software Rocket Terminal Emulator: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability (emergency)"
+    ]
+  },
+  "kevLatest": {
+    "date": "2026-12-28",
+    "dueDate": "2026-12-31",
+    "catalogVersion": "2026.12.28",
+    "released": "2026-12-28T18:50:03.3861Z",
+    "items": [
+      {
+        "cve": "CVE-2026-139968",
+        "vendor": "Six Apart",
+        "product": "Movable Type"
+      },
+      {
+        "cve": "CVE-2026-152654",
+        "vendor": "SonicWall",
+        "product": "SMA1000 Appliances"
+      },
+      {
+        "cve": "CVE-2026-155261",
+        "vendor": "Rocket Software",
+        "product": "Rocket Terminal Emulator"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "rank": 1,
+      "cve": "CVE-2026-139968",
+      "priority": "emergency",
+      "title": "Patch or mitigate Six Apart Movable Type (CVE-2026-139968)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.3; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal Six Apart Movable Type instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-31."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+        "https://www.first.org/epss/"
+      ]
+    },
+    {
+      "rank": 2,
+      "cve": "CVE-2026-152654",
+      "priority": "emergency",
+      "title": "Patch or mitigate SonicWall SMA1000 Appliances (CVE-2026-152654)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.8; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal SonicWall SMA1000 Appliances instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-31."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+        "https://www.first.org/epss/"
+      ]
+    },
+    {
+      "rank": 3,
+      "cve": "CVE-2026-155261",
+      "priority": "emergency",
+      "title": "Patch or mitigate Rocket Software Rocket Terminal Emulator (CVE-2026-155261)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 4.0 6.9; network-reachable without authentication.",
+      "steps": [
+        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Identify internet-facing and internal Rocket Software Rocket Terminal Emulator instances.",
+        "Confirm fixed versions in the vendor advisory before closing the action.",
+        "CISA due date for federal agencies: 2026-12-31."
+      ],
+      "evidence": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+        "https://www.first.org/epss/"
+      ]
+    }
+  ],
+  "cves": [
+    {
+      "cve": "CVE-2026-139968",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Code Injection Vulnerability",
+      "description": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "kev": {
+        "dateAdded": "2026-12-28",
+        "dueDate": "2026-12-31",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "4.0",
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "NONE",
+        "source": "vultures@jpcert.or.jp"
+      },
+      "epss": {
+        "score": 0.02231,
+        "percentile": 0.83826,
+        "date": "2026-12-28"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-94"
+      ],
+      "nvdStatus": "Undergoing Analysis",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.3; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://movabletype.org/news/2026/12/mt-933-released.html"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    },
+    {
+      "cve": "CVE-2026-152654",
+      "vendor": "SonicWall",
+      "product": "SMA1000 Appliances",
+      "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "description": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+      "kev": {
+        "dateAdded": "2026-12-28",
+        "dueDate": "2026-12-31",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "3.1",
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "NONE",
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+      },
+      "epss": {
+        "score": 0.01991,
+        "percentile": 0.81857,
+        "date": "2026-12-28"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-288"
+      ],
+      "nvdStatus": "Undergoing Analysis",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.8; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    },
+    {
+      "cve": "CVE-2026-155261",
+      "vendor": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "description": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+      "kev": {
+        "dateAdded": "2026-12-28",
+        "dueDate": "2026-12-31",
+        "ransomware": "unknown",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+      },
+      "exploitation": {
+        "status": "Confirmed exploited",
+        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
+      },
+      "exploitMaturity": null,
+      "cvss": {
+        "version": "4.0",
+        "score": 6.9,
+        "severity": "MEDIUM",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "attackVector": "NETWORK",
+        "privileges": "NONE",
+        "userInteraction": "NONE",
+        "source": "9119a7d8-5eab-497f-8521-727c672e3725"
+      },
+      "epss": {
+        "score": 0.00584,
+        "percentile": 0.49252,
+        "date": "2026-12-28"
+      },
+      "affectedVersions": null,
+      "fixedVersions": null,
+      "cwes": [
+        "CWE-306",
+        "CWE-441"
+      ],
+      "nvdStatus": "Undergoing Analysis",
+      "priority": "emergency",
+      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 6.9; network-reachable without authentication.",
+      "sources": [
+        {
+          "label": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+        },
+        {
+          "label": "FIRST EPSS",
+          "url": "https://www.first.org/epss/"
+        },
+        {
+          "label": "Vendor advisory",
+          "url": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712"
+        }
+      ],
+      "unknown": [
+        "Affected versions",
+        "Fixed versions",
+        "Exploit maturity"
+      ]
+    }
+  ],
+  "overflow": 0,
+  "campaigns": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "industries": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "actors": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "remediation": {
+    "groups": {
+      "emergency": [
+        "CVE-2026-139968",
+        "CVE-2026-152654",
+        "CVE-2026-155261"
+      ],
+      "urgent": [],
+      "routine": [],
+      "monitor": []
+    },
+    "guidance": {
+      "emergency": "Mitigate exposed instances within 24–72 hours (guidance, not policy).",
+      "urgent": "Remediate within the CISA due date or your next emergency change window.",
+      "routine": "Remediate in the normal patch cycle; prerequisites limit exposure.",
+      "monitor": "Track for exploitation or scope changes."
+    }
+  },
+  "changes": [
+    {
+      "cve": "CVE-2026-139968",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-28."
+    },
+    {
+      "cve": "CVE-2026-152654",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-28."
+    },
+    {
+      "cve": "CVE-2026-155261",
+      "type": "kev_added",
+      "detail": "Added to CISA KEV on 2026-12-28."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CISA Known Exploited Vulnerabilities",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "version": "2026.12.28",
+      "released": "2026-12-28T18:50:03.3861Z",
+      "fetchedAt": "2026-12-28T21:12:31Z",
+      "status": "ok"
+    },
+    {
+      "name": "FIRST EPSS",
+      "url": "https://www.first.org/epss/",
+      "fetchedAt": "2026-12-28T21:12:31Z",
+      "status": "ok",
+      "note": "Probability estimate; not evidence of exploitation."
+    },
+    {
+      "name": "NVD CVE API 2.0",
+      "url": "https://nvd.nist.gov/",
+      "fetchedAt": "2026-12-28T21:12:31Z",
+      "status": "ok",
+      "note": "Enrichment can lag publication by days."
+    }
+  ],
+  "coverage": {
+    "covered": [
+      "CISA KEV additions",
+      "FIRST EPSS",
+      "NVD CVSS and references"
+    ],
+    "notCovered": [
+      "Campaign, threat actor and industry analysis (requires reviewed editorial input)",
+      "Zero-days not yet in CISA KEV",
+      "Vendor-specific fixed-version validation"
+    ],
+    "unknownFields": [
+      "Affected versions",
+      "Exploit maturity",
+      "Fixed versions"
+    ],
+    "editorial": {
+      "present": false,
+      "reviewedBy": null,
+      "reviewedAt": null
+    }
+  },
+  "report": {
+    "version": 1,
+    "title": [
+      "DAILY ENTERPRISE CYBERSECURITY",
+      "THREAT INTELLIGENCE BRIEF"
+    ],
+    "dateLabel": "Monday, December 28, 2026",
+    "window": "Reporting window: December 27-28, 2026",
+    "prepared": "Automated edition, issued 7:00 AM ET",
+    "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
+    "sections": [
+      {
+        "id": "summary",
+        "num": 1,
+        "title": "Executive Intelligence Summary",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The leading newly prioritized issue is **CVE-2026-139968 (Six Apart Movable Type)**, a critical code injection flaw; it is listed in CISA KEV on 2026-12-28 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-28. A fixed release is identified (movable type 2.21). **CVE-2026-152654 (SonicWall SMA1000 Appliances)** is another important newly highlighted issue; it is listed in CISA KEV on 2026-12-28 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-28."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Metric",
+              "Assessment"
+            ],
+            "rows": [
+              [
+                "Newly prioritized CVEs",
+                "8: Six Apart Movable Type, SonicWall SMA1000 Appliances, Rocket Software Rocket Terminal Emulator, CVE-2026-145722, Systancia CyberElements Gate, Mercury MAX1500G and 2 more"
+              ],
+              [
+                "Latest KEV baseline",
+                "1,870 (catalog version 2026.12.28, released 2026-12-28)"
+              ],
+              [
+                "New KEV additions",
+                "CVE-2026-139968 (Six Apart Movable Type), CVE-2026-152654 (SonicWall SMA1000 Appliances) and CVE-2026-155261 (Rocket Software Rocket Terminal Emulator)"
+              ],
+              [
+                "New zero-day / in-the-wild reports",
+                "CVE-2026-139968 (Six Apart Movable Type), CVE-2026-152654 (SonicWall SMA1000 Appliances), CVE-2026-155261 (Rocket Software Rocket Terminal Emulator) and CVE-2026-145722 (CVE-2026-145722)"
+              ],
+              [
+                "Emergency candidates",
+                "4 newly highlighted: exposed Six Apart Movable Type, exposed SonicWall SMA1000 Appliances, exposed Rocket Software Rocket Terminal Emulator and exposed CVE-2026-145722"
+              ],
+              [
+                "Complete worldwide High/Critical count",
+                "Not established; 250 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**Top five actions:** (1) Isolate or patch exposed Six Apart Movable Type (CVE-2026-139968); (2) isolate or patch exposed SonicWall SMA1000 Appliances (CVE-2026-152654); (3) isolate or patch exposed Rocket Software Rocket Terminal Emulator (CVE-2026-155261); (4) close previously reported Broadcom VMware vCenter Server, ONLYOFFICE Workspace, Six Apart Movable Type and Project MONAI MONAI Label KEV exposure; (5) examine Six Apart Movable Type hosts for unexpected child processes and outbound connections."
+          }
+        ]
+      },
+      {
+        "id": "critical",
+        "num": 2,
+        "title": "Critical Vulnerability Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**CVE-2026-139968 - Six Apart Movable Type code injection (CVSS 9.3).** Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code. Affected releases (NVD): movable type < 2.21; movable type < 8.8.9; movable type >= 9.0.0, < 9.0.13; +2 more. Fixed version (first unaffected release per NVD ranges): movable type 2.21, movable type 8.8.9, movable type 9.0.13, movable type 9.3.3. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "2.2% probability / 83rd percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Listed 2026-12-28; federal due date 2026-12-31"
+              ],
+              [
+                "Exploitation",
+                "Listed in CISA KEV on 2026-12-28 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-28; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "Public exploit code referenced: 2 unvetted GitHub repositories; weaponized exploit not verified"
+              ],
+              [
+                "Mitigation",
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-152654 - SonicWall SMA1000 Appliances authentication bypass (CVSS 9.8).** The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. Affected releases (NVD): sma8200v >= 12.4.0, < 12.4.3-03670. Fixed version (first unaffected release per NVD ranges): sma8200v 12.4.3-03670, sma7210 firmware 12.4.3-03670, sma6210 firmware 12.4.3-03670. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "2.0% probability / 81st percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Listed 2026-12-28; federal due date 2026-12-31"
+              ],
+              [
+                "Exploitation",
+                "Listed in CISA KEV on 2026-12-28 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-28; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified"
+              ],
+              [
+                "Mitigation",
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-155261 - Rocket Software Rocket Terminal Emulator missing authentication (CVSS 6.9).** Rocket Terminal Emulator Web Edition (RTE Web) allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected. Affected releases (NVD): rocket terminal emulator >= 10.1.0, < 10.3.1.5. Fixed version (first unaffected release per NVD ranges): rocket terminal emulator 10.3.1.5. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "0.6% probability / 49th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Listed 2026-12-28; federal due date 2026-12-31"
+              ],
+              [
+                "Exploitation",
+                "Listed in CISA KEV on 2026-12-28 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-28; independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-145722 - CVE-2026-145722 vulnerability (CVSS 10).** Local file inclusion in Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A remote attacker could exploit it in order to execute arbitrary commands on the server. When chained with CVE-2026-145723, this leads to arbitrary command execution as root. This vulnerability has been exploited in the wild. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "Not verified"
+              ],
+              [
+                "CISA KEV",
+                "Not listed in latest verified baseline"
+              ],
+              [
+                "Exploitation",
+                "Described in its CVE record as exploited in the wild (not yet corroborated by CISA KEV, Project Zero, EUVD or VulnCheck); independently corroborated victim evidence not established"
+              ],
+              [
+                "Public exploit",
+                "No public exploit or proof-of-concept identified in tracked sources"
+              ],
+              [
+                "Mitigation",
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; investigate for signs of prior compromise"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-145723 - Systancia CyberElements Gate remote code execution (CVSS 8.5).** Incorrect permission assignment vulnerability in Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A script owned by the zope user is executed with root privileges by a systemd service. An attacker controlling the zope account can modify this script to insert arbitrary commands, which are then executed as root. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: local access required; low-privileged authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: Not verified. CISA KEV: Not listed in latest verified baseline. Exploitation: Described in its CVE record as exploited in the wild (not yet corroborated by CISA KEV, Project Zero, EUVD or VulnCheck); independently corroborated victim evidence not established. No public exploit or proof-of-concept identified in tracked sources. Mitigation: Apply the vendor fix or mitigation; investigate for signs of prior compromise."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-160603 - Mercury MAX1500G command injection (CVSS 10).** A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the file /bin/dms of the component dms. The manipulation of the argument cmd with the input JSON results in os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 2.8% probability / 87th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "Also prioritized: CVE-2026-160651 (CVE-2026-160651, urgent); CVE-2026-160567 (CVE-2026-160567, urgent). Details are in the Vulnerability Validation catalog."
+          }
+        ]
+      },
+      {
+        "id": "exploitation",
+        "num": 3,
+        "title": "Active Exploitation and Threat Campaigns",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "CVE-2026-139968 (Six Apart Movable Type): listed in CISA KEV on 2026-12-28 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-28. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-152654 (SonicWall SMA1000 Appliances): listed in CISA KEV on 2026-12-28 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-28. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-155261 (Rocket Software Rocket Terminal Emulator): listed in CISA KEV on 2026-12-28 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-28. No named actor, verified victim count or campaign is established in tracked sources. No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds."
+          },
+          {
+            "type": "p",
+            "text": "CISA added 3 vulnerabilities to the KEV catalog in the reporting window: Six Apart Movable Type, SonicWall SMA1000 Appliances and Rocket Software Rocket Terminal Emulator. The federal remediation deadline is **December 31, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+          },
+          {
+            "type": "p",
+            "text": "**Defensive hunting:** for Six Apart Movable Type (CVE-2026-139968), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for SonicWall SMA1000 Appliances (CVE-2026-152654), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for Rocket Software Rocket Terminal Emulator (CVE-2026-155261), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for CVE-2026-145722 (CVE-2026-145722), review the affected service's logs for unusual requests and changes around the disclosure date."
+          }
+        ]
+      },
+      {
+        "id": "industry",
+        "num": 4,
+        "title": "Industry and Market Threat Landscape",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Industry / market",
+              "Observed activity vs. possible exposure"
+            ],
+            "rows": [
+              [
+                "Healthcare / medical imaging",
+                "Possible CVE-2026-145722, Mercury MAX1500G and Rocket Software Rocket Terminal Emulator exposure; targeting unknown"
+              ],
+              [
+                "Education / research",
+                "Possible CVE-2026-145722, Mercury MAX1500G and Rocket Software Rocket Terminal Emulator exposure; targeting unknown"
+              ],
+              [
+                "Technology / software",
+                "Potential CVE-2026-145722, Mercury MAX1500G, Rocket Software Rocket Terminal Emulator and Six Apart Movable Type dependency exposure"
+              ],
+              [
+                "Government / defense",
+                "Possible CVE-2026-145722, Mercury MAX1500G and Rocket Software Rocket Terminal Emulator exposure; no new sector-specific targeting confirmed"
+              ],
+              [
+                "Financial services",
+                "Possible CVE-2026-145722, Mercury MAX1500G and Rocket Software Rocket Terminal Emulator exposure; targeting unknown"
+              ],
+              [
+                "Manufacturing / energy / utilities",
+                "Possible CVE-2026-145722, Mercury MAX1500G and Rocket Software Rocket Terminal Emulator exposure; targeting unknown"
+              ],
+              [
+                "Retail / transportation",
+                "Possible CVE-2026-145722, Mercury MAX1500G and Rocket Software Rocket Terminal Emulator exposure; targeting unknown"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Geography and organization-size targeting were not reliably established. Product use indicates possible exposure, not observed attacker selection."
+          }
+        ]
+      },
+      {
+        "id": "actors",
+        "num": 5,
+        "title": "Threat Actor Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Actor / cluster",
+              "Attribution and activity"
+            ],
+            "rows": [
+              [
+                "Six Apart Movable Type operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "SonicWall SMA1000 Appliances operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "Rocket Software Rocket Terminal Emulator operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "CVE-2026-145722 operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "Systancia CyberElements Gate operators",
+                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+              ],
+              [
+                "Mercury MAX1500G operators",
+                "No confirmed malicious exploitation or attribution."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Six Apart Movable Type, SonicWall SMA1000 Appliances, Rocket Software Rocket Terminal Emulator and CVE-2026-145722 services. These mappings support defensive detection and do not establish actor attribution."
+          }
+        ]
+      },
+      {
+        "id": "remediation",
+        "num": 6,
+        "title": "Enterprise Risk and Remediation Decisions",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Priority",
+              "Scenario",
+              "Suggested window"
+            ],
+            "rows": [
+              [
+                "Emergency",
+                "Six Apart Movable Type (CVE-2026-139968) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "SonicWall SMA1000 Appliances (CVE-2026-152654) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "Rocket Software Rocket Terminal Emulator (CVE-2026-155261) reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "CVE-2026-145722 reachable from untrusted networks",
+                "Isolate immediately; investigate and mitigate within 24 hours"
+              ],
+              [
+                "Emergency",
+                "Unremediated confirmed-exploited ADOdb, Acronis Backup, Adobe Experience Manager, Apache HTTP Server or Apache Tomcat exposure",
+                "Immediate containment and applicable forensic triage"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Systancia CyberElements Gate (CVE-2026-145723)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Mercury MAX1500G (CVE-2026-160603)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Routine",
+                "Affected but effectively restricted software",
+                "Controlled maintenance window"
+              ],
+              [
+                "Monitor",
+                "Verified fixed or nonaffected software",
+                "Watch for material new evidence"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Response windows are recommendations, not mandatory policy. No organization-specific exposure, compromise, asset criticality or patch status was established."
+          }
+        ]
+      },
+      {
+        "id": "changes",
+        "num": 7,
+        "title": "Significant Changes to Previously Reported Issues",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Issue",
+              "Material development"
+            ],
+            "rows": [
+              [
+                "Volumio CVE-2026-160415",
+                "No significant new development established since December 27"
+              ],
+              [
+                "Parse CVE-2026-160093",
+                "No significant new development established since December 27"
+              ],
+              [
+                "XMLSecurityKey CVE-2026-160417",
+                "No significant new development established since December 27"
+              ],
+              [
+                "CVE-2026-160086 CVE-2026-160086",
+                "No significant new development established since December 26"
+              ],
+              [
+                "OAuth2 CVE-2026-160087",
+                "No significant new development established since December 26"
+              ],
+              [
+                "AppleStrategy CVE-2026-160088",
+                "No significant new development established since December 26"
+              ],
+              [
+                "Dokploy CVE-2026-159640",
+                "No significant new development established since December 25"
+              ],
+              [
+                "CVE-2026-159278 CVE-2026-159278",
+                "No significant new development established since December 25"
+              ],
+              [
+                "ValidateHttpRequest CVE-2026-159159",
+                "No significant new development established since December 25"
+              ],
+              [
+                "Six Apart Movable Type CVE-2026-144980",
+                "No significant new development established since December 24"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Six Apart Movable Type vendor advisory",
+        "url": "https://movabletype.org/news/2026/12/mt-933-released.html"
+      },
+      {
+        "label": "CVE-2026-139968 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+      },
+      {
+        "label": "SonicWall SMA1000 Appliances vendor advisory",
+        "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
+      },
+      {
+        "label": "CVE-2026-152654 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+      },
+      {
+        "label": "Rocket Software Rocket Terminal Emulator vendor advisory",
+        "url": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712"
+      },
+      {
+        "label": "CVE-2026-155261 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+      },
+      {
+        "label": "CVE-2026-145722 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145722"
+      },
+      {
+        "label": "CVE-2026-145723 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145723"
+      },
+      {
+        "label": "CVE-2026-160603 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160603"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "FIRST EPSS",
+        "url": "https://www.first.org/epss/"
+      }
+    ],
+    "footer": "Enterprise Cyber Threat Intelligence | 28 Dec 2026",
+    "reviewedBy": null,
+    "generatedAt": "2026-12-28T21:15:07Z",
+    "prioritized": [
+      "CVE-2026-139968",
+      "CVE-2026-152654",
+      "CVE-2026-155261",
+      "CVE-2026-145722",
+      "CVE-2026-145723",
+      "CVE-2026-160603",
+      "CVE-2026-160651",
+      "CVE-2026-160567"
+    ]
+  }
+}
