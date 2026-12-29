@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 1,
+  "edition": "2026-12-29",
+  "publishedAt": "2026-12-29T18:20:58Z",
+  "window": {
+    "start": "2026-12-28T21:12:31Z",
+    "end": "2026-12-29T18:20:58Z",
+    "note": "KEV additions not present in the previous edition’s catalog snapshot."
+  },
+  "executive": {
+    "summary": "CISA published no new Known Exploited Vulnerabilities since the previous edition. That does not mean no new threats emerged — KEV is one confirmed-exploitation source, and campaigns or zero-days outside it are not covered by today’s automated feeds.",
+    "summarySource": "generated",
+    "counts": {
+      "kevAdded": 0,
+      "kevRansomware": 0,
+      "emergency": 0,
+      "urgent": 0,
+      "criticalHigh": 0,
+      "materialChanges": 1,
+      "kevTotal": 1870
+    },
+    "developments": [
+      "CVE-2026-90436: EPSS rose from 0.72 to 0.99 (score date 2026-12-29)."
+    ]
+  },
+  "kevLatest": {
+    "date": "2026-12-28",
+    "dueDate": "2026-12-31",
+    "catalogVersion": "2026.12.28",
+    "released": "2026-12-28T18:50:03.3861Z",
+    "items": [
+      {
+        "cve": "CVE-2026-139968",
+        "vendor": "Six Apart",
+        "product": "Movable Type"
+      },
+      {
+        "cve": "CVE-2026-152654",
+        "vendor": "SonicWall",
+        "product": "SMA1000 Appliances"
+      },
+      {
+        "cve": "CVE-2026-155261",
+        "vendor": "Rocket Software",
+        "product": "Rocket Terminal Emulator"
+      }
+    ]
+  },
+  "actions": [],
+  "cves": [],
+  "overflow": 0,
+  "campaigns": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "industries": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "actors": {
+    "status": "not_covered",
+    "items": [],
+    "note": "No reviewed, source-linked intelligence for this section in today’s edition."
+  },
+  "remediation": {
+    "groups": {
+      "emergency": [],
+      "urgent": [],
+      "routine": [],
+      "monitor": []
+    },
+    "guidance": {
+      "emergency": "Mitigate exposed instances within 24–72 hours (guidance, not policy).",
+      "urgent": "Remediate within the CISA due date or your next emergency change window.",
+      "routine": "Remediate in the normal patch cycle; prerequisites limit exposure.",
+      "monitor": "Track for exploitation or scope changes."
+    }
+  },
+  "changes": [
+    {
+      "cve": "CVE-2026-90436",
+      "type": "epss_change",
+      "detail": "EPSS rose from 0.72 to 0.99 (score date 2026-12-29)."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CISA Known Exploited Vulnerabilities",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "version": "2026.12.28",
+      "released": "2026-12-28T18:50:03.3861Z",
+      "fetchedAt": "2026-12-29T18:20:58Z",
+      "status": "ok"
+    },
+    {
+      "name": "FIRST EPSS",
+      "url": "https://www.first.org/epss/",
+      "fetchedAt": "2026-12-29T18:20:58Z",
+      "status": "ok",
+      "note": "Probability estimate; not evidence of exploitation."
+    },
+    {
+      "name": "NVD CVE API 2.0",
+      "url": "https://nvd.nist.gov/",
+      "fetchedAt": "2026-12-29T18:20:58Z",
+      "status": "no data",
+      "note": "Enrichment can lag publication by days."
+    }
+  ],
+  "coverage": {
+    "covered": [
+      "CISA KEV additions",
+      "FIRST EPSS",
+      "NVD CVSS and references"
+    ],
+    "notCovered": [
+      "Campaign, threat actor and industry analysis (requires reviewed editorial input)",
+      "Zero-days not yet in CISA KEV",
+      "Vendor-specific fixed-version validation"
+    ],
+    "unknownFields": [],
+    "editorial": {
+      "present": false,
+      "reviewedBy": null,
+      "reviewedAt": null
+    }
+  },
+  "report": {
+    "version": 1,
+    "title": [
+      "DAILY ENTERPRISE CYBERSECURITY",
+      "THREAT INTELLIGENCE BRIEF"
+    ],
+    "dateLabel": "Tuesday, December 29, 2026",
+    "window": "Reporting window: December 28-29, 2026",
+    "prepared": "Automated edition, issued 7:00 AM ET",
+    "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
+    "sections": [
+      {
+        "id": "summary",
+        "num": 1,
+        "title": "Executive Intelligence Summary",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The leading newly prioritized issue is **CVE-2026-161211 (CVE-2026-161211)**, a critical arbitrary file write flaw. Malicious exploitation was not confirmed by tracked sources. No fixed release is mapped in NVD data yet. **CVE-2026-160697 (LeedRSS Leed)** is another important newly highlighted issue; malicious exploitation was not confirmed."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Metric",
+              "Assessment"
+            ],
+            "rows": [
+              [
+                "Newly prioritized CVEs",
+                "3: CVE-2026-161211, LeedRSS Leed and CVE-2026-160619"
+              ],
+              [
+                "Latest KEV baseline",
+                "1,870 (catalog version 2026.12.28, released 2026-12-28)"
+              ],
+              [
+                "New KEV additions",
+                "None verified in reporting window"
+              ],
+              [
+                "Emergency candidates",
+                "None newly highlighted"
+              ],
+              [
+                "Complete worldwide High/Critical count",
+                "Not established; 328 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**Top five actions:** (1) Apply the vendor fix for CVE-2026-161211 (CVE-2026-161211); (2) apply the vendor fix for LeedRSS Leed (CVE-2026-160697); (3) apply the vendor fix for CVE-2026-160619 (CVE-2026-160619); (4) close previously reported Broadcom VMware vCenter Server, ONLYOFFICE Workspace, Six Apart Movable Type and Project MONAI MONAI Label KEV exposure; (5) examine CVE-2026-161211 hosts for unexpected file writes and persistence."
+          }
+        ]
+      },
+      {
+        "id": "critical",
+        "num": 2,
+        "title": "Critical Vulnerability Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "**CVE-2026-161211 - CVE-2026-161211 arbitrary file write (CVSS 9.8).** The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Field",
+              "Status"
+            ],
+            "rows": [
+              [
+                "EPSS / percentile",
+                "3.0% probability / 87th percentile (FIRST EPSS)"
+              ],
+              [
+                "CISA KEV",
+                "Not listed in latest verified baseline"
+              ],
+              [
+                "Exploitation",
+                "No malicious exploitation confirmed by tracked sources"
+              ],
+              [
+                "Public exploit",
+                "Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified"
+              ],
+              [
+                "Mitigation",
+                "Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-160697 - LeedRSS Leed missing authentication (CVSS 9.3).** LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in action.php omits an authentication check, allowing a remote user to invoke Plugin::install() in Plugin.class.php with an arbitrary archive URL that is extracted into the plugins/ directory and automatically included via common.php when declared with @type component. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 1.3% probability / 72nd percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-160619 - CVE-2026-160619 unsafe deserialization (CVSS 9.2).** Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 1.2% probability / 71st percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          }
+        ]
+      },
+      {
+        "id": "exploitation",
+        "num": 3,
+        "title": "Active Exploitation and Threat Campaigns",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "No new zero-day or in-the-wild exploitation reports beyond CISA KEV were identified for newly prioritized CVEs in tracked sources (Google Project Zero, ENISA EUVD, VulnCheck KEV). No reliable campaign-specific IP addresses, hashes or domains were identified."
+          },
+          {
+            "type": "p",
+            "text": "No new CISA KEV additions were verified in the reporting window. The latest additions remain the 3 entries added December 28, 2026: Six Apart Movable Type, SonicWall SMA1000 Appliances and Rocket Software Rocket Terminal Emulator. The federal remediation deadline for those entries is **December 31, 2026**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+          },
+          {
+            "type": "p",
+            "text": "**Defensive hunting:** for CVE-2026-161211 (CVE-2026-161211), inspect unexpected file writes outside the application's data directories, new web-accessible files, modified application code, altered SSH authorized_keys files and suspicious scheduled jobs; for LeedRSS Leed (CVE-2026-160697), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for CVE-2026-160619 (CVE-2026-160619), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host."
+          }
+        ]
+      },
+      {
+        "id": "industry",
+        "num": 4,
+        "title": "Industry and Market Threat Landscape",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Industry / market",
+              "Observed activity vs. possible exposure"
+            ],
+            "rows": [
+              [
+                "Healthcare / medical imaging",
+                "Possible CVE-2026-160619, CVE-2026-161211 and LeedRSS Leed exposure; targeting unknown"
+              ],
+              [
+                "Education / research",
+                "Possible CVE-2026-160619, CVE-2026-161211 and LeedRSS Leed exposure; targeting unknown"
+              ],
+              [
+                "Technology / software",
+                "Potential CVE-2026-160619, CVE-2026-161211 and LeedRSS Leed dependency exposure"
+              ],
+              [
+                "Government / defense",
+                "Possible CVE-2026-160619, CVE-2026-161211 and LeedRSS Leed exposure; no new sector-specific targeting confirmed"
+              ],
+              [
+                "Financial services",
+                "Possible CVE-2026-160619, CVE-2026-161211 and LeedRSS Leed exposure; targeting unknown"
+              ],
+              [
+                "Manufacturing / energy / utilities",
+                "Possible CVE-2026-160619, CVE-2026-161211 and LeedRSS Leed exposure; targeting unknown"
+              ],
+              [
+                "Retail / transportation",
+                "Possible CVE-2026-160619, CVE-2026-161211 and LeedRSS Leed exposure; targeting unknown"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Geography and organization-size targeting were not reliably established. Product use indicates possible exposure, not observed attacker selection."
+          }
+        ]
+      },
+      {
+        "id": "actors",
+        "num": 5,
+        "title": "Threat Actor Intelligence",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Actor / cluster",
+              "Attribution and activity"
+            ],
+            "rows": [
+              [
+                "CVE-2026-161211 operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "LeedRSS Leed operators",
+                "No confirmed malicious exploitation or attribution."
+              ],
+              [
+                "CVE-2026-160619 operators",
+                "No confirmed malicious exploitation or attribution."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed CVE-2026-161211, LeedRSS Leed and CVE-2026-160619 services. These mappings support defensive detection and do not establish actor attribution."
+          }
+        ]
+      },
+      {
+        "id": "remediation",
+        "num": 6,
+        "title": "Enterprise Risk and Remediation Decisions",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Priority",
+              "Scenario",
+              "Suggested window"
+            ],
+            "rows": [
+              [
+                "Emergency",
+                "Unremediated confirmed-exploited ADOdb, Acronis Backup, Adobe Experience Manager, Apache HTTP Server or Apache Tomcat exposure",
+                "Immediate containment and applicable forensic triage"
+              ],
+              [
+                "Urgent",
+                "Vulnerable CVE-2026-161211 (CVE-2026-161211)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable LeedRSS Leed (CVE-2026-160697)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable CVE-2026-160619 (CVE-2026-160619)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Routine",
+                "Affected but effectively restricted software",
+                "Controlled maintenance window"
+              ],
+              [
+                "Monitor",
+                "Verified fixed or nonaffected software",
+                "Watch for material new evidence"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Response windows are recommendations, not mandatory policy. No organization-specific exposure, compromise, asset criticality or patch status was established."
+          }
+        ]
+      },
+      {
+        "id": "changes",
+        "num": 7,
+        "title": "Significant Changes to Previously Reported Issues",
+        "source": "generated",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Issue",
+              "Material development"
+            ],
+            "rows": [
+              [
+                "SonicWall SMA1000 Appliances CVE-2026-152654",
+                "No significant new development established since December 28"
+              ],
+              [
+                "Rocket Software Rocket Terminal Emulator CVE-2026-155261",
+                "No significant new development established since December 28"
+              ],
+              [
+                "CVE-2026-145722 CVE-2026-145722",
+                "Exploitation now reported by ENISA EUVD"
+              ],
+              [
+                "Systancia CyberElements Gate CVE-2026-145723",
+                "Exploitation now reported by ENISA EUVD"
+              ],
+              [
+                "Mercury MAX1500G CVE-2026-160603",
+                "No significant new development established since December 28"
+              ],
+              [
+                "CVE-2026-160651 CVE-2026-160651",
+                "No significant new development established since December 28"
+              ],
+              [
+                "CVE-2026-160567 CVE-2026-160567",
+                "No significant new development established since December 28"
+              ],
+              [
+                "Volumio CVE-2026-160415",
+                "No significant new development established since December 27"
+              ],
+              [
+                "Parse CVE-2026-160093",
+                "No significant new development established since December 27"
+              ],
+              [
+                "XMLSecurityKey CVE-2026-160417",
+                "No significant new development established since December 27"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "CVE-2026-161211 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+      },
+      {
+        "label": "CVE-2026-160697 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160697"
+      },
+      {
+        "label": "CVE-2026-160619 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "label": "FIRST EPSS",
+        "url": "https://www.first.org/epss/"
+      }
+    ],
+    "footer": "Enterprise Cyber Threat Intelligence | 29 Dec 2026",
+    "reviewedBy": null,
+    "generatedAt": "2026-12-29T18:23:34Z",
+    "prioritized": [
+      "CVE-2026-161211",
+      "CVE-2026-160697",
+      "CVE-2026-160619"
+    ]
+  }
+}

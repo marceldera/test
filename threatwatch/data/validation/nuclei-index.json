@@ -1,8 +1,8 @@
 {
   "repo": "projectdiscovery/nuclei-templates",
-  "commit": "243ea17",
-  "indexedAt": "2026-12-28T21:12:36Z",
-  "count": 5119,
+  "commit": "38ca652",
+  "indexedAt": "2026-12-29T18:21:06Z",
+  "count": 5124,
   "templates": {
     "CVE-2014-0160": [
       {
@@ -75028,6 +75028,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-102738": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-102738",
+        "name": "NPMplus - Path Traversal",
+        "path": "http/cves/2026/CVE-2026-102738.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-102738.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-102764": [
       {
         "method": "nuclei",
@@ -75488,6 +75506,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-107844.yaml",
         "templateSeverity": "medium",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-108107": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-108107",
+        "name": "PHPNuxBill - SQL Injection",
+        "path": "http/cves/2026/CVE-2026-108107.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-108107.yaml",
+        "templateSeverity": "critical",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
@@ -76731,6 +76767,24 @@
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-119495.yaml",
         "templateSeverity": "medium",
         "upstreamVerified": false,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-11964": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-11964",
+        "name": "User Registration & Membership WordPress plugin - Authentication Bypass",
+        "path": "http/cves/2026/CVE-2026-11964.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-11964.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
         "reviewStatus": "unreviewed",
@@ -78772,6 +78826,24 @@
         "reviewNote": null
       }
     ],
+    "CVE-2026-150156": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-150156",
+        "name": "OpenCloud >= 5.0.0 - Proxy Authentication Bypass to CalDAV/CardDAV",
+        "path": "http/cves/2026/CVE-2026-150156.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-150156.yaml",
+        "templateSeverity": "critical",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
     "CVE-2026-15090": [
       {
         "method": "nuclei",
@@ -78836,6 +78908,24 @@
         "publisher": "ProjectDiscovery nuclei-templates (community)",
         "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-1557.yaml",
         "templateSeverity": "high",
+        "upstreamVerified": true,
+        "invasiveness": "safe-probe",
+        "outOfBand": false,
+        "reviewStatus": "unreviewed",
+        "lastReviewed": null,
+        "reviewNote": null
+      }
+    ],
+    "CVE-2026-156125": [
+      {
+        "method": "nuclei",
+        "id": "CVE-2026-156125",
+        "name": "Grokability Snipe-IT - Authentication Bypass",
+        "path": "http/cves/2026/CVE-2026-156125.yaml",
+        "protocol": "http",
+        "publisher": "ProjectDiscovery nuclei-templates (community)",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-156125.yaml",
+        "templateSeverity": "critical",
         "upstreamVerified": true,
         "invasiveness": "safe-probe",
         "outOfBand": false,
