@@ -1,533 +1,71 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-30",
-  "publishedAt": "2026-12-30T23:15:17Z",
+  "edition": "2026-12-31",
+  "publishedAt": "2026-12-31T18:16:52Z",
   "window": {
-    "start": "2026-12-29T18:20:58Z",
-    "end": "2026-12-30T23:15:17Z",
+    "start": "2026-12-30T23:15:17Z",
+    "end": "2026-12-31T18:16:52Z",
     "note": "KEV additions not present in the previous edition’s catalog snapshot."
   },
   "executive": {
-    "summary": "CISA added 12 vulnerabilities to the Known Exploited Vulnerabilities catalog since the previous edition, affecting PaperCut, Trellix, GLPI Project / Teclib. 7 meet the emergency criteria (confirmed exploitation plus critical severity or unauthenticated network exposure).",
+    "summary": "CISA added 1 vulnerability to the Known Exploited Vulnerabilities catalog since the previous edition, affecting Halo Service Solutions. 1 meet the emergency criteria (confirmed exploitation plus critical severity or unauthenticated network exposure).",
     "summarySource": "generated",
     "counts": {
-      "kevAdded": 12,
+      "kevAdded": 1,
       "kevRansomware": 0,
-      "emergency": 7,
-      "urgent": 2,
-      "criticalHigh": 10,
+      "emergency": 1,
+      "urgent": 0,
+      "criticalHigh": 1,
       "materialChanges": 0,
-      "kevTotal": 1882
+      "kevTotal": 1883
     },
     "developments": [
-      "CVE-2020-15175 — GLPI Project / Teclib GLPI: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability (emergency)",
-      "CVE-2026-161211 — Validator Nu.Validator: Validator Nu.Validator Improper Control of Generation of Code Vulnerability (emergency)",
-      "CVE-2026-160619 — PaperCut MF: PaperCut MF Deserialization of Untrusted Data Vulnerability (emergency)"
+      "CVE-2026-160777 — Halo Service Solutions HaloPSA: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability (emergency)"
     ]
   },
   "kevLatest": {
-    "date": "2026-12-30",
-    "dueDate": "2027-01-02",
-    "catalogVersion": "2026.12.30",
-    "released": "2026-12-30T15:51:05.4745Z",
+    "date": "2026-12-31",
+    "dueDate": "2027-01-03",
+    "catalogVersion": "2026.12.31",
+    "released": "2026-12-31T16:00:17.7836Z",
     "items": [
       {
-        "cve": "CVE-2026-107101",
-        "vendor": "Trellix",
-        "product": "Trellix HX Console"
-      },
-      {
-        "cve": "CVE-2026-107105",
-        "vendor": "Trellix",
-        "product": "Trellix HX Console"
-      },
-      {
-        "cve": "CVE-2026-13403",
-        "vendor": "Trellix",
-        "product": "Trellix HX Console"
-      },
-      {
-        "cve": "CVE-2026-149566",
-        "vendor": "Broadcom",
-        "product": "VMware vCenter"
-      },
-      {
-        "cve": "CVE-2026-160616",
-        "vendor": "PaperCut",
-        "product": "PaperCut NG/MF"
-      },
-      {
-        "cve": "CVE-2026-160618",
-        "vendor": "PaperCut",
-        "product": "NG/MF"
-      },
-      {
-        "cve": "CVE-2026-160619",
-        "vendor": "PaperCut",
-        "product": "MF"
-      },
-      {
-        "cve": "CVE-2026-94182",
-        "vendor": "PaperCut",
-        "product": "PaperCut NG/MF"
+        "cve": "CVE-2026-160777",
+        "vendor": "Halo Service Solutions",
+        "product": "HaloPSA"
       }
     ]
   },
   "actions": [
     {
       "rank": 1,
-      "cve": "CVE-2020-15175",
+      "cve": "CVE-2026-160777",
       "priority": "emergency",
-      "title": "Patch or mitigate GLPI Project / Teclib GLPI (CVE-2020-15175)",
-      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.1; network-reachable without authentication.",
+      "title": "Patch or mitigate Halo Service Solutions HaloPSA (CVE-2026-160777)",
+      "why": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.3; network-reachable without authentication.",
       "steps": [
         "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Identify internet-facing and internal GLPI Project / Teclib GLPI instances.",
+        "Identify internet-facing and internal Halo Service Solutions HaloPSA instances.",
         "Confirm fixed versions in the vendor advisory before closing the action.",
-        "CISA due date for federal agencies: 2027-01-01."
+        "CISA due date for federal agencies: 2027-01-03."
       ],
       "evidence": [
         "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
-        "https://www.first.org/epss/"
-      ]
-    },
-    {
-      "rank": 2,
-      "cve": "CVE-2026-161211",
-      "priority": "emergency",
-      "title": "Patch or mitigate Validator Nu.Validator (CVE-2026-161211)",
-      "why": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.8; network-reachable without authentication.",
-      "steps": [
-        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Identify internet-facing and internal Validator Nu.Validator instances.",
-        "Confirm fixed versions in the vendor advisory before closing the action.",
-        "CISA due date for federal agencies: 2027-01-01."
-      ],
-      "evidence": [
-        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
-        "https://www.first.org/epss/"
-      ]
-    },
-    {
-      "rank": 3,
-      "cve": "CVE-2026-160619",
-      "priority": "emergency",
-      "title": "Patch or mitigate PaperCut MF (CVE-2026-160619)",
-      "why": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.2; network-reachable without authentication.",
-      "steps": [
-        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Identify internet-facing and internal PaperCut MF instances.",
-        "Confirm fixed versions in the vendor advisory before closing the action.",
-        "CISA due date for federal agencies: 2027-01-02."
-      ],
-      "evidence": [
-        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
-        "https://www.first.org/epss/"
-      ]
-    },
-    {
-      "rank": 4,
-      "cve": "CVE-2026-107101",
-      "priority": "emergency",
-      "title": "Patch or mitigate Trellix Trellix HX Console (CVE-2026-107101)",
-      "why": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.2; network-reachable without authentication.",
-      "steps": [
-        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Identify internet-facing and internal Trellix Trellix HX Console instances.",
-        "Confirm fixed versions in the vendor advisory before closing the action.",
-        "CISA due date for federal agencies: 2027-01-02."
-      ],
-      "evidence": [
-        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
-        "https://www.first.org/epss/"
-      ]
-    },
-    {
-      "rank": 5,
-      "cve": "CVE-2026-107105",
-      "priority": "emergency",
-      "title": "Patch or mitigate Trellix Trellix HX Console (CVE-2026-107105)",
-      "why": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.2; network-reachable without authentication.",
-      "steps": [
-        "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Identify internet-facing and internal Trellix Trellix HX Console instances.",
-        "Confirm fixed versions in the vendor advisory before closing the action.",
-        "CISA due date for federal agencies: 2027-01-02."
-      ],
-      "evidence": [
-        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
         "https://www.first.org/epss/"
       ]
     }
   ],
   "cves": [
     {
-      "cve": "CVE-2020-15175",
-      "vendor": "GLPI Project / Teclib",
-      "product": "GLPI",
-      "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-      "description": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+      "cve": "CVE-2026-160777",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "description": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
       "kev": {
-        "dateAdded": "2026-12-29",
-        "dueDate": "2027-01-01",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "3.1",
-        "score": 9.1,
-        "severity": "CRITICAL",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-        "attackVector": "NETWORK",
-        "privileges": "NONE",
-        "userInteraction": "NONE",
-        "source": "nvd@nist.gov"
-      },
-      "epss": {
-        "score": 0.69753,
-        "percentile": 0.994,
-        "date": "2026-12-30"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-552"
-      ],
-      "nvdStatus": "Analyzed",
-      "priority": "emergency",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.1; network-reachable without authentication.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "Vendor advisory",
-          "url": "https://github.com/glpi-project/glpi/commit/6ca9a0e77299a755c356d758344a23278df67f65"
-        },
-        {
-          "label": "Vendor advisory",
-          "url": "https://github.com/glpi-project/glpi/commit/6ca9a0e77299a755c356d758344a23278df67f65"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://www.glpi-project.org/en/glpi-9-5-2"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://github.com/glpi-project/glpi/security"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-161211",
-      "vendor": "Validator",
-      "product": "Nu.Validator",
-      "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
-      "description": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
-      "kev": {
-        "dateAdded": "2026-12-29",
-        "dueDate": "2027-01-01",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "3.1",
-        "score": 9.8,
-        "severity": "CRITICAL",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-        "attackVector": "NETWORK",
-        "privileges": "NONE",
-        "userInteraction": "NONE",
-        "source": "security-advisories@github.com"
-      },
-      "epss": {
-        "score": 0.06258,
-        "percentile": 0.9396,
-        "date": "2026-12-30"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-73",
-        "CWE-94"
-      ],
-      "nvdStatus": "Analyzed",
-      "priority": "emergency",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 9.8; network-reachable without authentication.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "Vendor advisory",
-          "url": "https://github.com/validator/validator/commit/cf8fa88594121556003c3cd852aab6e014b925c1"
-        },
-        {
-          "label": "Vendor advisory",
-          "url": "https://github.com/validator/validator/commit/d604c23c94a5430b094d41c2497657cb58ce3671"
-        },
-        {
-          "label": "Vendor advisory",
-          "url": "https://github.com/validator/validator/commit/f180e4c48fecf49e4d19f5d87a5f93d16fc4abba"
-        },
-        {
-          "label": "Vendor advisory",
-          "url": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://github.com/validator/validator/releases/tag/26.12.22"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-160619",
-      "vendor": "PaperCut",
-      "product": "MF",
-      "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
-      "description": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
-      "kev": {
-        "dateAdded": "2026-12-30",
-        "dueDate": "2027-01-02",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "4.0",
-        "score": 9.2,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-        "attackVector": "NETWORK",
-        "privileges": "NONE",
-        "userInteraction": "NONE",
-        "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4"
-      },
-      "epss": {
-        "score": 0.01479,
-        "percentile": 0.75516,
-        "date": "2026-12-30"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-502"
-      ],
-      "nvdStatus": "Analyzed",
-      "priority": "emergency",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.2; network-reachable without authentication.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "Vendor advisory",
-          "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-107101",
-      "vendor": "Trellix",
-      "product": "Trellix HX Console",
-      "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
-      "description": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
-      "kev": {
-        "dateAdded": "2026-12-30",
-        "dueDate": "2027-01-02",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "4.0",
-        "score": 9.2,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-        "attackVector": "NETWORK",
-        "privileges": "NONE",
-        "userInteraction": "NONE",
-        "source": "trellixpsirt@trellix.com"
-      },
-      "epss": {
-        "score": 0.00808,
-        "percentile": 0.58717,
-        "date": "2026-12-30"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-290"
-      ],
-      "nvdStatus": "Analyzed",
-      "priority": "emergency",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.2; network-reachable without authentication.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-107105",
-      "vendor": "Trellix",
-      "product": "Trellix HX Console",
-      "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "description": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
-      "kev": {
-        "dateAdded": "2026-12-30",
-        "dueDate": "2027-01-02",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "4.0",
-        "score": 9.2,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-        "attackVector": "NETWORK",
-        "privileges": "NONE",
-        "userInteraction": "NONE",
-        "source": "trellixpsirt@trellix.com"
-      },
-      "epss": {
-        "score": 0.00798,
-        "percentile": 0.58412,
-        "date": "2026-12-30"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-288"
-      ],
-      "nvdStatus": "Analyzed",
-      "priority": "emergency",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.2; network-reachable without authentication.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://www.trellix.com/trust/information-security/security-advisory/"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-94182",
-      "vendor": "PaperCut",
-      "product": "PaperCut NG/MF",
-      "name": "PaperCut NG/MF Weak Authentication Vulnerability",
-      "description": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
-      "kev": {
-        "dateAdded": "2026-12-30",
-        "dueDate": "2027-01-02",
+        "dateAdded": "2026-12-31",
+        "dueDate": "2027-01-03",
         "ransomware": "unknown",
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
       },
@@ -540,23 +78,23 @@
         "version": "4.0",
         "score": 9.3,
         "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
         "attackVector": "NETWORK",
         "privileges": "NONE",
         "userInteraction": "NONE",
-        "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4"
+        "source": "disclosure@vulncheck.com"
       },
       "epss": {
-        "score": 0.0076,
-        "percentile": 0.5711,
-        "date": "2026-12-30"
+        "score": 0.01446,
+        "percentile": 0.74947,
+        "date": "2026-12-31"
       },
       "affectedVersions": null,
       "fixedVersions": null,
       "cwes": [
-        "CWE-1390"
+        "CWE-288"
       ],
-      "nvdStatus": "Analyzed",
+      "nvdStatus": "Undergoing Analysis",
       "priority": "emergency",
       "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 9.3; network-reachable without authentication.",
       "sources": [
@@ -566,75 +104,7 @@
         },
         {
           "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "Vendor advisory",
-          "url": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-13403",
-      "vendor": "Trellix",
-      "product": "Trellix HX Console",
-      "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
-      "description": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
-      "kev": {
-        "dateAdded": "2026-12-30",
-        "dueDate": "2027-01-02",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "4.0",
-        "score": 10.0,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-        "attackVector": "NETWORK",
-        "privileges": "NONE",
-        "userInteraction": "NONE",
-        "source": "trellixpsirt@trellix.com"
-      },
-      "epss": {
-        "score": 0.00679,
-        "percentile": 0.54019,
-        "date": "2026-12-30"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-918"
-      ],
-      "nvdStatus": "Analyzed",
-      "priority": "emergency",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 10.0; network-reachable without authentication.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
         },
         {
           "label": "FIRST EPSS",
@@ -642,321 +112,11 @@
         },
         {
           "label": "KEV reference",
-          "url": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-160616",
-      "vendor": "PaperCut",
-      "product": "PaperCut NG/MF",
-      "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
-      "description": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
-      "kev": {
-        "dateAdded": "2026-12-30",
-        "dueDate": "2027-01-13",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "4.0",
-        "score": 7.1,
-        "severity": "HIGH",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-        "attackVector": "NETWORK",
-        "privileges": "LOW",
-        "userInteraction": "NONE",
-        "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4"
-      },
-      "epss": {
-        "score": 0.0054,
-        "percentile": 0.46749,
-        "date": "2026-12-30"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-1220"
-      ],
-      "nvdStatus": "Analyzed",
-      "priority": "urgent",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 7.1.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "Vendor advisory",
-          "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+          "url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
         },
         {
           "label": "KEV reference",
-          "url": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-149358",
-      "vendor": "CAREL",
-      "product": "boss Supervisors",
-      "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
-      "description": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
-      "kev": {
-        "dateAdded": "2026-12-29",
-        "dueDate": "2027-01-01",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": null,
-      "epss": null,
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-1391"
-      ],
-      "nvdStatus": null,
-      "priority": "urgent",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS not yet available from NVD.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
-        },
-        {
-          "label": "KEV reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
-        }
-      ],
-      "unknown": [
-        "CVSS",
-        "EPSS",
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-52728",
-      "vendor": "pluginsGLPI",
-      "product": "GenericObject",
-      "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
-      "description": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
-      "kev": {
-        "dateAdded": "2026-12-29",
-        "dueDate": "2027-01-01",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "4.0",
-        "score": 8.9,
-        "severity": "HIGH",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-        "attackVector": "NETWORK",
-        "privileges": "HIGH",
-        "userInteraction": "NONE",
-        "source": "security-advisories@github.com"
-      },
-      "epss": {
-        "score": 0.02113,
-        "percentile": 0.82953,
-        "date": "2026-12-30"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-78",
-        "CWE-94"
-      ],
-      "nvdStatus": "Analyzed",
-      "priority": "routine",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 8.9; requires local access or high privileges.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "Vendor advisory",
-          "url": "https://github.com/pluginsGLPI/genericobject/commit/0da1bdac3a087d1562863936b8886f4bcaea51c6"
-        },
-        {
-          "label": "Vendor advisory",
-          "url": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-149566",
-      "vendor": "Broadcom",
-      "product": "VMware vCenter",
-      "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
-      "description": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
-      "kev": {
-        "dateAdded": "2026-12-30",
-        "dueDate": "2027-01-02",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "3.1",
-        "score": 7.2,
-        "severity": "HIGH",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-        "attackVector": "NETWORK",
-        "privileges": "HIGH",
-        "userInteraction": "NONE",
-        "source": "security@vmware.com"
-      },
-      "epss": {
-        "score": 0.01263,
-        "percentile": 0.71444,
-        "date": "2026-12-30"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-78"
-      ],
-      "nvdStatus": "Analyzed",
-      "priority": "routine",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 3.1 7.2; requires local access or high privileges.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "Vendor advisory",
-          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
-        }
-      ],
-      "unknown": [
-        "Affected versions",
-        "Fixed versions",
-        "Exploit maturity"
-      ]
-    },
-    {
-      "cve": "CVE-2026-160618",
-      "vendor": "PaperCut",
-      "product": "NG/MF",
-      "name": "PaperCut MF External Control of File Name or Path Vulnerability",
-      "description": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
-      "kev": {
-        "dateAdded": "2026-12-30",
-        "dueDate": "2027-01-13",
-        "ransomware": "unknown",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-      },
-      "exploitation": {
-        "status": "Confirmed exploited",
-        "basis": "Listed in CISA KEV (dateAdded is the listing date, not first exploitation)."
-      },
-      "exploitMaturity": null,
-      "cvss": {
-        "version": "4.0",
-        "score": 5.9,
-        "severity": "MEDIUM",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-        "attackVector": "NETWORK",
-        "privileges": "HIGH",
-        "userInteraction": "NONE",
-        "source": "eb41dac7-0af8-4f84-9f6d-0272772514f4"
-      },
-      "epss": {
-        "score": 0.00613,
-        "percentile": 0.5077,
-        "date": "2026-12-30"
-      },
-      "affectedVersions": null,
-      "fixedVersions": null,
-      "cwes": [
-        "CWE-73"
-      ],
-      "nvdStatus": "Analyzed",
-      "priority": "routine",
-      "rationale": "Exploitation confirmed by CISA KEV; CVSS 4.0 5.9; requires local access or high privileges.",
-      "sources": [
-        {
-          "label": "CISA KEV",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618"
-        },
-        {
-          "label": "FIRST EPSS",
-          "url": "https://www.first.org/epss/"
-        },
-        {
-          "label": "Vendor advisory",
-          "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+          "url": "https://www.usehalo.com/checking-for-a-halo2shell-exploit"
         }
       ],
       "unknown": [
@@ -985,23 +145,10 @@
   "remediation": {
     "groups": {
       "emergency": [
-        "CVE-2020-15175",
-        "CVE-2026-161211",
-        "CVE-2026-160619",
-        "CVE-2026-107101",
-        "CVE-2026-107105",
-        "CVE-2026-94182",
-        "CVE-2026-13403"
+        "CVE-2026-160777"
       ],
-      "urgent": [
-        "CVE-2026-160616",
-        "CVE-2026-149358"
-      ],
-      "routine": [
-        "CVE-2026-52728",
-        "CVE-2026-149566",
-        "CVE-2026-160618"
-      ],
+      "urgent": [],
+      "routine": [],
       "monitor": []
     },
     "guidance": {
@@ -1013,86 +160,31 @@
   },
   "changes": [
     {
-      "cve": "CVE-2020-15175",
+      "cve": "CVE-2026-160777",
       "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-29."
-    },
-    {
-      "cve": "CVE-2026-161211",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-29."
-    },
-    {
-      "cve": "CVE-2026-160619",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-30."
-    },
-    {
-      "cve": "CVE-2026-107101",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-30."
-    },
-    {
-      "cve": "CVE-2026-107105",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-30."
-    },
-    {
-      "cve": "CVE-2026-94182",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-30."
-    },
-    {
-      "cve": "CVE-2026-13403",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-30."
-    },
-    {
-      "cve": "CVE-2026-160616",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-30."
-    },
-    {
-      "cve": "CVE-2026-149358",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-29."
-    },
-    {
-      "cve": "CVE-2026-52728",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-29."
-    },
-    {
-      "cve": "CVE-2026-149566",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-30."
-    },
-    {
-      "cve": "CVE-2026-160618",
-      "type": "kev_added",
-      "detail": "Added to CISA KEV on 2026-12-30."
+      "detail": "Added to CISA KEV on 2026-12-31."
     }
   ],
   "sources": [
     {
       "name": "CISA Known Exploited Vulnerabilities",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "version": "2026.12.30",
-      "released": "2026-12-30T15:51:05.4745Z",
-      "fetchedAt": "2026-12-30T23:15:17Z",
+      "version": "2026.12.31",
+      "released": "2026-12-31T16:00:17.7836Z",
+      "fetchedAt": "2026-12-31T18:16:53Z",
       "status": "ok"
     },
     {
       "name": "FIRST EPSS",
       "url": "https://www.first.org/epss/",
-      "fetchedAt": "2026-12-30T23:15:17Z",
+      "fetchedAt": "2026-12-31T18:16:53Z",
       "status": "ok",
       "note": "Probability estimate; not evidence of exploitation."
     },
     {
       "name": "NVD CVE API 2.0",
       "url": "https://nvd.nist.gov/",
-      "fetchedAt": "2026-12-30T23:15:17Z",
+      "fetchedAt": "2026-12-31T18:16:53Z",
       "status": "ok",
       "note": "Enrichment can lag publication by days."
     }
@@ -1110,8 +202,6 @@
     ],
     "unknownFields": [
       "Affected versions",
-      "CVSS",
-      "EPSS",
       "Exploit maturity",
       "Fixed versions"
     ],
@@ -1127,8 +217,8 @@
       "DAILY ENTERPRISE CYBERSECURITY",
       "THREAT INTELLIGENCE BRIEF"
     ],
-    "dateLabel": "Wednesday, December 30, 2026",
-    "window": "Reporting window: December 29-30, 2026",
+    "dateLabel": "Thursday, December 31, 2026",
+    "window": "Reporting window: December 30-31, 2026",
     "prepared": "Automated edition, issued 7:00 AM ET",
     "sourceNote": "This brief is compiled automatically from public sources (CISA KEV, NVD, FIRST EPSS, Google Project Zero, ENISA EUVD, Metasploit, Exploit-DB, PoC-in-GitHub, MITRE ATT&CK). Exploitation statuses reflect what those sources report; anything they do not establish is stated as not established or not verified.",
     "sections": [
@@ -1140,7 +230,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "The leading newly prioritized issue is **CVE-2020-15175 (GLPI Project / Teclib GLPI)**, a critical security flaw; it is listed in CISA KEV on 2026-12-29 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-29. A fixed release is identified (glpi 9.5.2). **CVE-2026-161211 (Validator Nu.Validator)** is another important newly highlighted issue; it is listed in CISA KEV on 2026-12-29 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-29."
+            "text": "The leading newly prioritized issue is **CVE-2026-160777 (Halo Service Solutions HaloPSA)**, a critical authentication bypass flaw; it is listed in CISA KEV on 2026-12-31 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-31. No fixed release is mapped in NVD data yet. **CVE-2026-162129 (Vantiva SBG10)** is another important newly highlighted issue; malicious exploitation was not confirmed."
           },
           {
             "type": "table",
@@ -1151,33 +241,33 @@
             "rows": [
               [
                 "Newly prioritized CVEs",
-                "16: GLPI Project / Teclib GLPI, Validator Nu.Validator, PaperCut MF, PaperCut NG/MF, pluginsGLPI GenericObject, Broadcom VMware vCenter and 10 more"
+                "4: Halo Service Solutions HaloPSA, Vantiva SBG10, Pangolin and UniFi OS"
               ],
               [
                 "Latest KEV baseline",
-                "1,882 (catalog version 2026.12.30, released 2026-12-30)"
+                "1,883 (catalog version 2026.12.31, released 2026-12-31)"
               ],
               [
                 "New KEV additions",
-                "CVE-2020-15175 (GLPI Project / Teclib GLPI), CVE-2026-161211 (Validator Nu.Validator), CVE-2026-160619 (PaperCut MF), CVE-2026-94182 (PaperCut NG/MF), CVE-2026-52728 (pluginsGLPI GenericObject) and 7 more"
+                "CVE-2026-160777 (Halo Service Solutions HaloPSA)"
               ],
               [
                 "New zero-day / in-the-wild reports",
-                "CVE-2020-15175 (GLPI Project / Teclib GLPI), CVE-2026-161211 (Validator Nu.Validator), CVE-2026-160619 (PaperCut MF) and CVE-2026-94182 (PaperCut NG/MF)"
+                "CVE-2026-160777 (Halo Service Solutions HaloPSA)"
               ],
               [
                 "Emergency candidates",
-                "12 newly highlighted: exposed GLPI Project / Teclib GLPI, exposed Validator Nu.Validator, exposed PaperCut MF and exposed PaperCut NG/MF"
+                "1 newly highlighted: exposed Halo Service Solutions HaloPSA"
               ],
               [
                 "Complete worldwide High/Critical count",
-                "Not established; 512 High/Critical CVEs published to NVD in the window (NVD-scored only)"
+                "Not established; 422 High/Critical CVEs published to NVD in the window (NVD-scored only)"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**Top five actions:** (1) Isolate or patch exposed GLPI Project / Teclib GLPI (CVE-2020-15175); (2) isolate or patch exposed Validator Nu.Validator (CVE-2026-161211); (3) isolate or patch exposed PaperCut MF (CVE-2026-160619); (4) close previously reported Vercel Next.js, Grafana, Fortinet FortiWeb and Apache HTTP Server KEV exposure; (5) examine GLPI Project / Teclib GLPI hosts for unusual requests and changes."
+            "text": "**Top five actions:** (1) Isolate or patch exposed Halo Service Solutions HaloPSA (CVE-2026-160777); (2) apply the vendor fix for Vantiva SBG10 (CVE-2026-162129); (3) apply the vendor fix for Pangolin (CVE-2026-162435); (4) close previously reported Microsoft Windows, Trellix HX Console, Trellix HX Console and Project MONAI MONAI Label KEV exposure; (5) examine Halo Service Solutions HaloPSA hosts for unauthorized administrative access and configuration changes."
           }
         ]
       },
@@ -1189,7 +279,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "**CVE-2020-15175 - GLPI Project / Teclib GLPI Teclib GLPI Files or Directories Accessible to External Parties Vulnerability (CVSS 9.1).** In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. Affected releases (NVD): glpi >= 0.70, < 9.5.2. Fixed version (first unaffected release per NVD ranges): glpi 9.5.2. Attack path: network-accessible; no authentication required; no user interaction required."
+            "text": "**CVE-2026-160777 - Halo Service Solutions HaloPSA authentication bypass (CVSS 9.3).** HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "table",
@@ -1200,114 +290,15 @@
             "rows": [
               [
                 "EPSS / percentile",
-                "69.8% probability / 99th percentile (FIRST EPSS)"
+                "1.4% probability / 74th percentile (FIRST EPSS)"
               ],
               [
                 "CISA KEV",
-                "Listed 2026-12-29; federal due date 2027-01-01"
+                "Listed 2026-12-31; federal due date 2027-01-03"
               ],
               [
                 "Exploitation",
-                "Listed in CISA KEV on 2026-12-29 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-29; independently corroborated victim evidence not established"
-              ],
-              [
-                "Public exploit",
-                "Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified"
-              ],
-              [
-                "Mitigation",
-                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "**CVE-2026-161211 - Validator Nu.Validator arbitrary file write (CVSS 9.8).** The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. Affected releases (NVD): the nu html checker < 26.12.22. Fixed version (first unaffected release per NVD ranges): the nu html checker 26.12.22. Attack path: network-accessible; no authentication required; no user interaction required."
-          },
-          {
-            "type": "table",
-            "columns": [
-              "Field",
-              "Status"
-            ],
-            "rows": [
-              [
-                "EPSS / percentile",
-                "6.3% probability / 93rd percentile (FIRST EPSS)"
-              ],
-              [
-                "CISA KEV",
-                "Listed 2026-12-29; federal due date 2027-01-01"
-              ],
-              [
-                "Exploitation",
-                "Listed in CISA KEV on 2026-12-29 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-29; independently corroborated victim evidence not established"
-              ],
-              [
-                "Public exploit",
-                "Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified"
-              ],
-              [
-                "Mitigation",
-                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "**CVE-2026-160619 - PaperCut MF unsafe deserialization (CVSS 9.2).** Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server. Affected releases (NVD): papercut mf < 25.0.15; papercut mf >= 26.0.2, < 26.0.8; papercut ng < 25.0.15; +1 more. Fixed version (first unaffected release per NVD ranges): papercut mf 25.0.15, papercut mf 26.0.8, papercut ng 25.0.15, papercut ng 26.0.8. Attack path: network-accessible; no authentication required; no user interaction required."
-          },
-          {
-            "type": "table",
-            "columns": [
-              "Field",
-              "Status"
-            ],
-            "rows": [
-              [
-                "EPSS / percentile",
-                "1.5% probability / 75th percentile (FIRST EPSS)"
-              ],
-              [
-                "CISA KEV",
-                "Listed 2026-12-30; federal due date 2027-01-02"
-              ],
-              [
-                "Exploitation",
-                "Listed in CISA KEV on 2026-12-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-30; independently corroborated victim evidence not established"
-              ],
-              [
-                "Public exploit",
-                "Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified"
-              ],
-              [
-                "Mitigation",
-                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "**CVE-2026-94182 - PaperCut NG/MF PaperCut NG/MF Weak Authentication Vulnerability (CVSS 9.3).** A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality. Affected releases (NVD): papercut mf < 25.0.14; papercut mf >= 26.0.2, < 26.0.7; papercut ng < 25.0.14; +1 more. Fixed version (first unaffected release per NVD ranges): papercut mf 25.0.14, papercut mf 26.0.7, papercut ng 25.0.14, papercut ng 26.0.7. Attack path: network-accessible; no authentication required; no user interaction required."
-          },
-          {
-            "type": "table",
-            "columns": [
-              "Field",
-              "Status"
-            ],
-            "rows": [
-              [
-                "EPSS / percentile",
-                "0.8% probability / 57th percentile (FIRST EPSS)"
-              ],
-              [
-                "CISA KEV",
-                "Listed 2026-12-30; federal due date 2027-01-02"
-              ],
-              [
-                "Exploitation",
-                "Listed in CISA KEV on 2026-12-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-30; independently corroborated victim evidence not established"
+                "Listed in CISA KEV on 2026-12-31 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-31; independently corroborated victim evidence not established"
               ],
               [
                 "Public exploit",
@@ -1321,73 +312,27 @@
           },
           {
             "type": "p",
-            "text": "**CVE-2026-52728 - pluginsGLPI GenericObject OS command injection (CVSS 8.9).** GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. Affected releases (NVD): genericobject >= 2.12.0, < 2.14.15. Fixed version (first unaffected release per NVD ranges): genericobject 2.14.15. Attack path: network-accessible; high-privileged authentication required; no user interaction required."
-          },
-          {
-            "type": "table",
-            "columns": [
-              "Field",
-              "Status"
-            ],
-            "rows": [
-              [
-                "EPSS / percentile",
-                "2.1% probability / 82nd percentile (FIRST EPSS)"
-              ],
-              [
-                "CISA KEV",
-                "Listed 2026-12-29; federal due date 2027-01-01"
-              ],
-              [
-                "Exploitation",
-                "Listed in CISA KEV on 2026-12-29 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-29; independently corroborated victim evidence not established"
-              ],
-              [
-                "Public exploit",
-                "No public exploit or proof-of-concept identified in tracked sources"
-              ],
-              [
-                "Mitigation",
-                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
-              ]
-            ]
+            "text": "**CVE-2026-162129 - Vantiva SBG10 memory corruption (CVSS 9.3).** A security flaw has been discovered in Vantiva SBG10 9.1.103AA72. This issue affects the function cmWEB_ValidCredential in the library libarris_web.so of the component CM Web UI credential handler. Performing a manipulation of the argument credential results in stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
           },
           {
             "type": "p",
-            "text": "**CVE-2026-149566 - Broadcom VMware vCenter OS command injection (CVSS 7.2).** VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter. Affected releases (NVD): vcenter server >= 9.0, < 9.0.2.0400; vcenter server >= 9.1, < 9.1.2.0100; vcenter server = 8.0; +3 more. Fixed version (first unaffected release per NVD ranges): vcenter server 9.0.2.0400, vcenter server 9.1.2.0100. Attack path: network-accessible; high-privileged authentication required; no user interaction required."
-          },
-          {
-            "type": "table",
-            "columns": [
-              "Field",
-              "Status"
-            ],
-            "rows": [
-              [
-                "EPSS / percentile",
-                "1.3% probability / 71st percentile (FIRST EPSS)"
-              ],
-              [
-                "CISA KEV",
-                "Listed 2026-12-30; federal due date 2027-01-02"
-              ],
-              [
-                "Exploitation",
-                "Listed in CISA KEV on 2026-12-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-30; independently corroborated victim evidence not established"
-              ],
-              [
-                "Public exploit",
-                "No public exploit or proof-of-concept identified in tracked sources"
-              ],
-              [
-                "Mitigation",
-                "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable."
-              ]
-            ]
+            "text": "EPSS: 1.5% probability / 75th percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
           },
           {
             "type": "p",
-            "text": "Also prioritized: CVE-2026-107101 (Trellix HX Console, emergency); CVE-2026-107105 (Trellix HX Console, emergency); CVE-2026-13403 (Trellix HX Console, emergency); CVE-2026-160618 (PaperCut NG/MF, emergency); CVE-2026-160616 (PaperCut NG/MF, emergency); CVE-2026-149358 (CAREL boss Supervisors, emergency); CVE-2026-145930 (CVE-2026-145930, urgent); CVE-2026-161950 (AuthService, urgent); CVE-2026-161355 (Tunarr, urgent); CVE-2026-161581 (Mercury B360G, urgent). Details are in the Vulnerability Validation catalog."
+            "text": "**CVE-2026-162435 - Pangolin authentication bypass (CVSS 9.2).** Pangolin before 1.29.0 contains an authentication bypass vulnerability in isPathAllowed() path rule matching that allows unauthenticated attackers to evade resource authentication by using ..; path segments. Attackers can request paths like /public/..;/admin/ that match a Bypass Auth rule while servlet containers such as Tomcat route them to protected backend resources. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 1.3% probability / 71st percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 1 unvetted GitHub repository; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
+          },
+          {
+            "type": "p",
+            "text": "**CVE-2026-162357 - UniFi OS authentication bypass (CVSS 9).** A malicious actor with access to the network could, under certain conditions, exploit a Session Isolation vulnerability found in UniFi OS to bypass authentication and gain unauthorized access to the host device. Affected releases: not yet published in NVD configuration data. Fixed package release: none identified in tracked sources. Attack path: network-accessible; no authentication required; no user interaction required."
+          },
+          {
+            "type": "p",
+            "text": "EPSS: 0.9% probability / 63rd percentile (FIRST EPSS). CISA KEV: Not listed in latest verified baseline. Exploitation: No malicious exploitation confirmed by tracked sources. Public exploit code referenced: 2 unvetted GitHub repositories; weaponized exploit not verified. Mitigation: Apply the vendor fix or mitigation; remove untrusted network reachability until patched; place the service behind authentication or a VPN; monitor for exploitation."
           }
         ]
       },
@@ -1399,15 +344,15 @@
         "blocks": [
           {
             "type": "p",
-            "text": "CVE-2020-15175 (GLPI Project / Teclib GLPI): listed in CISA KEV on 2026-12-29 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-29. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-161211 (Validator Nu.Validator): listed in CISA KEV on 2026-12-29 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-29. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-160619 (PaperCut MF): listed in CISA KEV on 2026-12-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-30. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-94182 (PaperCut NG/MF): listed in CISA KEV on 2026-12-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-30. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-52728 (pluginsGLPI GenericObject): listed in CISA KEV on 2026-12-29 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-29. No named actor, verified victim count or campaign is established in tracked sources. CVE-2026-149566 (Broadcom VMware vCenter): listed in CISA KEV on 2026-12-30 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-30. No named actor, verified victim count or campaign is established in tracked sources. No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds."
+            "text": "CVE-2026-160777 (Halo Service Solutions HaloPSA): listed in CISA KEV on 2026-12-31 (exploitation confirmed by CISA) and reported exploited by ENISA EUVD since 2026-12-31. No named actor, verified victim count or campaign is established in tracked sources. No campaign-specific IP addresses, hashes or domains are collected by ThreatWatch's automated feeds."
           },
           {
             "type": "p",
-            "text": "CISA added 12 vulnerabilities to the KEV catalog in the reporting window: GLPI Project / Teclib GLPI, Validator Nu.Validator, PaperCut MF, Trellix Trellix HX Console, Trellix Trellix HX Console and PaperCut PaperCut NG/MF and others. The federal remediation deadline is **January 1, 2027** (latest January 13, 2027). This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
+            "text": "CISA added 1 vulnerability to the KEV catalog in the reporting window: Halo Service Solutions HaloPSA. The federal remediation deadline is **January 3, 2027**. This deadline applies to covered federal agencies under applicable requirements; it is not a universal private-sector mandate."
           },
           {
             "type": "p",
-            "text": "**Defensive hunting:** for GLPI Project / Teclib GLPI (CVE-2020-15175), review the affected service's logs for unusual requests and changes around the disclosure date; for Validator Nu.Validator (CVE-2026-161211), inspect unexpected file writes outside the application's data directories, new web-accessible files, modified application code, altered SSH authorized_keys files and suspicious scheduled jobs; for PaperCut MF (CVE-2026-160619), inspect unexpected child processes of the service, new scheduled jobs or services, and unusual outbound connections from the host; for PaperCut NG/MF (CVE-2026-94182), review the affected service's logs for unusual requests and changes around the disclosure date."
+            "text": "**Defensive hunting:** for Halo Service Solutions HaloPSA (CVE-2026-160777), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for Vantiva SBG10 (CVE-2026-162129), investigate crashes, restarts or core dumps of the affected component associated with crafted input, while avoiding attribution based solely on a crash; for Pangolin (CVE-2026-162435), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record; for UniFi OS (CVE-2026-162357), review administrative logins, newly created accounts or API tokens, and configuration changes made without a matching change record."
           }
         ]
       },
@@ -1426,31 +371,31 @@
             "rows": [
               [
                 "Healthcare / medical imaging",
-                "Possible Broadcom VMware vCenter, GLPI Project / Teclib GLPI and PaperCut MF exposure; targeting unknown"
+                "Possible Halo Service Solutions HaloPSA, Pangolin and UniFi OS exposure; targeting unknown"
               ],
               [
                 "Education / research",
-                "Possible Broadcom VMware vCenter, GLPI Project / Teclib GLPI and PaperCut MF exposure; targeting unknown"
+                "Possible Halo Service Solutions HaloPSA, Pangolin and UniFi OS exposure; targeting unknown"
               ],
               [
                 "Technology / software",
-                "Potential Broadcom VMware vCenter, GLPI Project / Teclib GLPI, PaperCut MF and PaperCut NG/MF dependency exposure"
+                "Potential Halo Service Solutions HaloPSA, Pangolin, UniFi OS and Vantiva SBG10 dependency exposure"
               ],
               [
                 "Government / defense",
-                "Possible Broadcom VMware vCenter, GLPI Project / Teclib GLPI and PaperCut MF exposure; no new sector-specific targeting confirmed"
+                "Possible Halo Service Solutions HaloPSA, Pangolin and UniFi OS exposure; no new sector-specific targeting confirmed"
               ],
               [
                 "Financial services",
-                "Possible Broadcom VMware vCenter, GLPI Project / Teclib GLPI and PaperCut MF exposure; targeting unknown"
+                "Possible Halo Service Solutions HaloPSA, Pangolin and UniFi OS exposure; targeting unknown"
               ],
               [
                 "Manufacturing / energy / utilities",
-                "Possible Broadcom VMware vCenter, GLPI Project / Teclib GLPI and PaperCut MF exposure; targeting unknown"
+                "Possible Halo Service Solutions HaloPSA, Pangolin and UniFi OS exposure; targeting unknown"
               ],
               [
                 "Retail / transportation",
-                "Possible Broadcom VMware vCenter, GLPI Project / Teclib GLPI and PaperCut MF exposure; targeting unknown"
+                "Vantiva SBG10 relevant to this sector; confirmed sector targeting not established"
               ]
             ]
           },
@@ -1474,34 +419,26 @@
             ],
             "rows": [
               [
-                "GLPI Project / Teclib GLPI operators",
+                "Halo Service Solutions HaloPSA operators",
                 "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
               ],
               [
-                "Validator Nu.Validator operators",
-                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+                "Vantiva SBG10 operators",
+                "No confirmed malicious exploitation or attribution."
               ],
               [
-                "PaperCut MF operators",
-                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+                "Pangolin operators",
+                "No confirmed malicious exploitation or attribution."
               ],
               [
-                "PaperCut NG/MF operators",
-                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
-              ],
-              [
-                "pluginsGLPI GenericObject operators",
-                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
-              ],
-              [
-                "Broadcom VMware vCenter operators",
-                "Unknown. Exploitation reported; identity, motivation and geographic targeting not established."
+                "UniFi OS operators",
+                "No confirmed malicious exploitation or attribution."
               ]
             ]
           },
           {
             "type": "p",
-            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed GLPI Project / Teclib GLPI, Validator Nu.Validator, PaperCut MF and PaperCut NG/MF services. These mappings support defensive detection and do not establish actor attribution."
+            "text": "**MITRE ATT&CK defensive mapping:** T1190 (Exploit Public-Facing Application) may be relevant to exposed Halo Service Solutions HaloPSA, Vantiva SBG10, Pangolin and UniFi OS services. These mappings support defensive detection and do not establish actor attribution."
           }
         ]
       },
@@ -1521,38 +458,28 @@
             "rows": [
               [
                 "Emergency",
-                "GLPI Project / Teclib GLPI (CVE-2020-15175) reachable from untrusted networks",
-                "Isolate immediately; investigate and mitigate within 24 hours"
-              ],
-              [
-                "Emergency",
-                "Validator Nu.Validator (CVE-2026-161211) reachable from untrusted networks",
-                "Isolate immediately; investigate and mitigate within 24 hours"
-              ],
-              [
-                "Emergency",
-                "PaperCut MF (CVE-2026-160619) reachable from untrusted networks",
-                "Isolate immediately; investigate and mitigate within 24 hours"
-              ],
-              [
-                "Emergency",
-                "PaperCut NG/MF (CVE-2026-94182) reachable from untrusted networks",
-                "Isolate immediately; investigate and mitigate within 24 hours"
-              ],
-              [
-                "Emergency",
-                "pluginsGLPI GenericObject (CVE-2026-52728) reachable from untrusted networks",
-                "Isolate immediately; investigate and mitigate within 24 hours"
-              ],
-              [
-                "Emergency",
-                "Broadcom VMware vCenter (CVE-2026-149566) reachable from untrusted networks",
+                "Halo Service Solutions HaloPSA (CVE-2026-160777) reachable from untrusted networks",
                 "Isolate immediately; investigate and mitigate within 24 hours"
               ],
               [
                 "Emergency",
                 "Unremediated confirmed-exploited ADOdb, Acronis Backup, Adobe Experience Manager, Apache HTTP Server or Apache Tomcat exposure",
                 "Immediate containment and applicable forensic triage"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Vantiva SBG10 (CVE-2026-162129)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable Pangolin (CVE-2026-162435)",
+                "Apply applicable vendor fix in 24-72 hours"
+              ],
+              [
+                "Urgent",
+                "Vulnerable UniFi OS (CVE-2026-162357)",
+                "Apply applicable vendor fix in 24-72 hours"
               ],
               [
                 "Routine",
@@ -1586,44 +513,44 @@
             ],
             "rows": [
               [
-                "Validator Nu.Validator CVE-2026-161211",
-                "Added to CISA KEV on 2026-12-29; exploitation now reported by ENISA EUVD; fixed-version or patch reference added"
+                "GLPI Project / Teclib GLPI CVE-2020-15175",
+                "No significant new development established since December 30"
               ],
               [
-                "LeedRSS Leed CVE-2026-160697",
-                "No significant new development established since December 29"
+                "PaperCut NG/MF CVE-2026-94182",
+                "No significant new development established since December 30"
               ],
               [
-                "PaperCut MF CVE-2026-160619",
-                "Added to CISA KEV on 2026-12-30; exploitation now reported by ENISA EUVD; fixed-version or patch reference added"
+                "pluginsGLPI GenericObject CVE-2026-52728",
+                "No significant new development established since December 30"
               ],
               [
-                "SonicWall SMA1000 Appliances CVE-2026-152654",
-                "No significant new development established since December 28"
+                "Broadcom VMware vCenter CVE-2026-149566",
+                "No significant new development established since December 30"
               ],
               [
-                "Rocket Software Rocket Terminal Emulator CVE-2026-155261",
-                "No significant new development established since December 28"
+                "PaperCut NG/MF CVE-2026-160618",
+                "No significant new development established since December 30"
               ],
               [
-                "CVE-2026-145722 CVE-2026-145722",
-                "No significant new development established since December 28"
+                "PaperCut NG/MF CVE-2026-160616",
+                "No significant new development established since December 30"
               ],
               [
-                "Systancia CyberElements Gate CVE-2026-145723",
-                "No significant new development established since December 28"
+                "CAREL boss Supervisors CVE-2026-149358",
+                "Public exploit code now referenced"
               ],
               [
-                "Mercury MAX1500G CVE-2026-160603",
-                "No significant new development established since December 28"
+                "CVE-2026-145930 CVE-2026-145930",
+                "No significant new development established since December 30"
               ],
               [
-                "CVE-2026-160651 CVE-2026-160651",
-                "No significant new development established since December 28"
+                "AuthService CVE-2026-161950",
+                "No significant new development established since December 30"
               ],
               [
-                "CVE-2026-160567 CVE-2026-160567",
-                "No significant new development established since December 28"
+                "Tunarr CVE-2026-161355",
+                "No significant new development established since December 30"
               ]
             ]
           }
@@ -1632,52 +559,20 @@
     ],
     "references": [
       {
-        "label": "GLPI Project / Teclib GLPI vendor advisory",
-        "url": "https://github.com/glpi-project/glpi/commit/6ca9a0e77299a755c356d758344a23278df67f65"
+        "label": "CVE-2026-160777 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
       },
       {
-        "label": "CVE-2020-15175 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+        "label": "CVE-2026-162129 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162129"
       },
       {
-        "label": "Validator Nu.Validator vendor advisory",
-        "url": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr"
+        "label": "CVE-2026-162435 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162435"
       },
       {
-        "label": "CVE-2026-161211 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
-      },
-      {
-        "label": "PaperCut MF vendor advisory",
-        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
-      },
-      {
-        "label": "CVE-2026-160619 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619"
-      },
-      {
-        "label": "PaperCut NG/MF vendor advisory",
-        "url": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
-      },
-      {
-        "label": "CVE-2026-94182 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182"
-      },
-      {
-        "label": "pluginsGLPI GenericObject vendor advisory",
-        "url": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5"
-      },
-      {
-        "label": "CVE-2026-52728 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
-      },
-      {
-        "label": "Broadcom VMware vCenter vendor advisory",
-        "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
-      },
-      {
-        "label": "CVE-2026-149566 NVD record",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
+        "label": "CVE-2026-162357 NVD record",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162357"
       },
       {
         "label": "CISA KEV catalog",
@@ -1688,26 +583,14 @@
         "url": "https://www.first.org/epss/"
       }
     ],
-    "footer": "Enterprise Cyber Threat Intelligence | 30 Dec 2026",
+    "footer": "Enterprise Cyber Threat Intelligence | 31 Dec 2026",
     "reviewedBy": null,
-    "generatedAt": "2026-12-30T23:18:09Z",
+    "generatedAt": "2026-12-31T18:19:26Z",
     "prioritized": [
-      "CVE-2020-15175",
-      "CVE-2026-161211",
-      "CVE-2026-160619",
-      "CVE-2026-94182",
-      "CVE-2026-52728",
-      "CVE-2026-149566",
-      "CVE-2026-107101",
-      "CVE-2026-107105",
-      "CVE-2026-13403",
-      "CVE-2026-160618",
-      "CVE-2026-160616",
-      "CVE-2026-149358",
-      "CVE-2026-145930",
-      "CVE-2026-161950",
-      "CVE-2026-161355",
-      "CVE-2026-161581"
+      "CVE-2026-160777",
+      "CVE-2026-162129",
+      "CVE-2026-162435",
+      "CVE-2026-162357"
     ]
   }
 }
