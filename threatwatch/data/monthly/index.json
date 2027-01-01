@@ -1,9 +1,14 @@
 {
   "months": [
     {
+      "month": "2027-01",
+      "kevAdded": 0,
+      "complete": false
+    },
+    {
       "month": "2026-12",
       "kevAdded": 73,
-      "complete": false
+      "complete": true
     },
     {
       "month": "2026-11",
@@ -23,11 +28,6 @@
     {
       "month": "2026-08",
       "kevAdded": 31,
-      "complete": true
-    },
-    {
-      "month": "2026-07",
-      "kevAdded": 26,
       "complete": true
     }
   ]
